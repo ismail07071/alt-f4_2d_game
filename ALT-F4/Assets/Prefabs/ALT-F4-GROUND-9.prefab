@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 233339858053492859}
   - component: {fileID: 7020773333366529788}
   - component: {fileID: 4893751772917964129}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: ALT-F4-GROUND-9
   m_TagString: Untagged
   m_Icon: {fileID: 0}

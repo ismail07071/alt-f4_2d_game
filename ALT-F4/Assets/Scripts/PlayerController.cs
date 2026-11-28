@@ -10,11 +10,34 @@ public class PlayerController : MonoBehaviour
 
     [Header("Hareket ve Zýplama Ayarlarý")]
     public float hareketHizi = 6f;
-    public float ziplamaGucu = 12f;
+    public float ziplamaGucu = 11f;
+
+    [Header("Tepki Hýzý ve Havada Kalma Ayarlarý")]
+    [Tooltip("Yere deðmeden kaç saniye önce zýplamaya basýlýrsa hafýzada tutulsun")]
+    public float ziplamaTamponSuresi = 0.15f;
+    [Tooltip("Platform kenarýndan ayrýldýktan sonra kaç saniye daha zýplanabilsin")]
+    public float kenarToleransSuresi = 0.1f;
+    [Tooltip("Aþaðý düþerken yerçekimi çarpaný (1 = normal, 2.5 = hýzlý ve tok düþüþ)")]
+    public float dusmeCarpani = 2.5f;
+
+    [Header("Saldýrý ve Hasar Ayarlarý")]
+    [Tooltip("Yerde yapýlan normal saldýrýlarýn vereceði temel hasar")]
+    public int normalSaldiriHasari = 25;
+    [Tooltip("Havada yapýlan seri saldýrýlarýn vereceði hasar (daha düþük ve dengeli)")]
+    public int havadaSaldiriHasari = 15;
+    [Tooltip("Yerdeki 2. kombo vuruþunun ekstra hasar bonusu (0 = bonus yok)")]
+    public int ikinciKomboEkstraHasar = 5;
+
+    [Header("Havada Saldýrý Ayarlarý")]
+    public bool havadaSaldiriAktif = true;
+    [Tooltip("Havada saldýrýrken animasyonun kaç kat hýzlý oynayacaðý (1 = normal, 1.8 = %80 daha hýzlý)")]
+    public float havadaSaldiriAnimHizi = 1.8f;
+    [Tooltip("Havada kýlýç sallarken düþüþ hýzýný anlýk frenler (0 = kapalý)")]
+    public float havadaSaldiriSekmesi = 0f;
 
     [Header("Zemin Kontrolü (Ground Check)")]
     public Transform zeminKontrolNoktasi;
-    public float kontrolYaricapi = 0.2f;
+    public float kontrolYaricapi = 0.22f;
     public LayerMask zeminKatmani;
 
     private Rigidbody2D rb;
@@ -23,6 +46,11 @@ public class PlayerController : MonoBehaviour
     private float yatayGirdi;
     private bool yerdeMi;
     private bool sagaBakiyor = true;
+
+    private float ziplamaTamponSayaci;
+    private float kenarToleransSayaci;
+    private bool havadaSaldirdiMi = false;
+    private int sonSaldiriHasari;
 
     void Start()
     {
@@ -62,32 +90,73 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // 3. Zýplama
+        if (yerdeMi)
+        {
+            kenarToleransSayaci = kenarToleransSuresi;
+            havadaSaldirdiMi = false;
+        }
+        else
+        {
+            kenarToleransSayaci -= Time.deltaTime;
+        }
+
+        // 3. Zýplama Hafýzasý (Jump Buffering) ve Zýplama
         bool ziplamaBasildi = Keyboard.current.spaceKey.wasPressedThisFrame ||
                               Keyboard.current.wKey.wasPressedThisFrame ||
                               Keyboard.current.upArrowKey.wasPressedThisFrame;
 
-        if (ziplamaBasildi && yerdeMi && rb.linearVelocity.y <= 0.1f)
+        if (ziplamaBasildi)
         {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, ziplamaGucu);
+            ziplamaTamponSayaci = ziplamaTamponSuresi;
+        }
+        else
+        {
+            ziplamaTamponSayaci -= Time.deltaTime;
         }
 
-        // 4. Kombo Saldýrý (Yalnýzca Fare Sol Týk)
+        if (ziplamaTamponSayaci > 0f && kenarToleransSayaci > 0f && rb.linearVelocity.y <= 1f)
+        {
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, ziplamaGucu);
+            ziplamaTamponSayaci = 0f;
+            kenarToleransSayaci = 0f;
+
+            if (anim != null)
+            {
+                anim.ResetTrigger("Attack1");
+                anim.ResetTrigger("Attack2");
+            }
+        }
+
+        // 4. Kombo ve Havada Saldýrý
         bool saldiriBasildi = Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame;
 
         if (saldiriBasildi && anim != null)
         {
+            if (!yerdeMi && !havadaSaldiriAktif) return;
+
             AnimatorStateInfo durum = anim.GetCurrentAnimatorStateInfo(0);
 
             if (durum.IsName("Attack1") && durum.normalizedTime < 0.95f)
             {
                 anim.ResetTrigger("Attack1");
                 anim.SetTrigger("Attack2");
+
+                // 2. kombo vuruþu hasarýný hesapla
+                sonSaldiriHasari = yerdeMi ? (normalSaldiriHasari + ikinciKomboEkstraHasar) : havadaSaldiriHasari;
             }
             else if (!durum.IsName("Attack2") || durum.normalizedTime >= 0.8f)
             {
                 anim.ResetTrigger("Attack2");
                 anim.SetTrigger("Attack1");
+
+                // 1. vuruþ hasarýný yer/hava durumuna göre belirle
+                sonSaldiriHasari = yerdeMi ? normalSaldiriHasari : havadaSaldiriHasari;
+
+                if (!yerdeMi && !havadaSaldirdiMi && havadaSaldiriSekmesi > 0f && rb.linearVelocity.y < 0f)
+                {
+                    rb.linearVelocity = new Vector2(rb.linearVelocity.x, havadaSaldiriSekmesi);
+                    havadaSaldirdiMi = true;
+                }
             }
         }
 
@@ -101,13 +170,31 @@ public class PlayerController : MonoBehaviour
             YonuCevir();
         }
 
-        // 6. Animator parametrelerini güncelle
+        // 6. Animator parametreleri ve Havada Saldýrý Hýzý Kontrolü
         if (anim != null)
         {
             anim.SetFloat("Speed", Mathf.Abs(yatayGirdi));
             anim.SetBool("IsGrounded", yerdeMi);
             anim.SetFloat("VerticalVelocity", rb.linearVelocity.y);
+
+            AnimatorStateInfo aktifDurum = anim.GetCurrentAnimatorStateInfo(0);
+            bool saldiriOynuyor = aktifDurum.IsName("Attack1") || aktifDurum.IsName("Attack2");
+
+            if (!yerdeMi && saldiriOynuyor)
+            {
+                anim.speed = havadaSaldiriAnimHizi;
+            }
+            else
+            {
+                anim.speed = 1f;
+            }
         }
+    }
+
+    // Düþmana hasar verileceði an (Hitbox / Animation Event) bu metot çaðrýlacak
+    public int GuncelSaldiriHasariniAl()
+    {
+        return sonSaldiriHasari;
     }
 
     void FixedUpdate()
@@ -117,7 +204,13 @@ public class PlayerController : MonoBehaviour
             rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
             return;
         }
+
         rb.linearVelocity = new Vector2(yatayGirdi * hareketHizi, rb.linearVelocity.y);
+
+        if (rb.linearVelocity.y < 0f && dusmeCarpani > 1f)
+        {
+            rb.linearVelocity += Vector2.up * Physics2D.gravity.y * (dusmeCarpani - 1f) * Time.fixedDeltaTime;
+        }
     }
 
     public void HasarAl(int hasar)
@@ -131,11 +224,19 @@ public class PlayerController : MonoBehaviour
             mevcutCan = 0;
             olduMu = true;
             yatayGirdi = 0f;
-            if (anim != null) anim.SetBool("IsDead", true);
+            if (anim != null)
+            {
+                anim.speed = 1f;
+                anim.SetBool("IsDead", true);
+            }
         }
         else
         {
-            if (anim != null) anim.SetTrigger("Hurt");
+            if (anim != null)
+            {
+                anim.speed = 1f;
+                anim.SetTrigger("Hurt");
+            }
         }
     }
 
