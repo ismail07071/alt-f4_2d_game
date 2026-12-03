@@ -10,6 +10,8 @@ public class Dusman : MonoBehaviour
 
     [Header("Hareket ve Devriye Ayarları")]
     public float devriyeHizi = 2f;
+    public float devriyeMesafesi = 3f;
+    public float duvarKontrolMesafesi = 0.8f;
     public float kovalamaHizi = 3.8f;
     public Transform kenarKontrolNoktasi;
     public float kenarIsinMesafesi = 0.6f;
@@ -38,6 +40,7 @@ public class Dusman : MonoBehaviour
     private Collider2D kendiCollider;
     private Transform oyuncuHedef;
 
+    private Vector2 baslangicNoktasi;
     private Color orijinalRenk;
     private bool sagaBakiyor = true;
     private float sonSaldiriZamani = -10f;
@@ -46,6 +49,7 @@ public class Dusman : MonoBehaviour
     void Start()
     {
         mevcutCan = maksimumCan;
+        baslangicNoktasi = transform.position;
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponentInChildren<Animator>();
         sr = GetComponentInChildren<SpriteRenderer>();
@@ -64,12 +68,11 @@ public class Dusman : MonoBehaviour
         float mesafe = (oyuncuHedef != null) ? Vector2.Distance(transform.position, oyuncuHedef.position) : Mathf.Infinity;
         float dikeyFark = (oyuncuHedef != null) ? Mathf.Abs(transform.position.y - oyuncuHedef.position.y) : Mathf.Infinity;
 
-        // Oyuncu görüş menzilinde ve aynı kat/yükseklikteyse
-        if (oyuncuHedef != null && mesafe <= gorusMenzili && dikeyFark < 2.2f)
+        // Sadece aynı zemin hizasındaki (dikeyFark < 1.0f) oyuncuyu kovalar
+        if (oyuncuHedef != null && mesafe <= gorusMenzili && dikeyFark < 1.0f)
         {
             if (mesafe <= saldiriMenzili)
             {
-                // Saldırı menzilinde: Dur ve saldır
                 rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
                 YuzunuOyuncuyaDon();
 
@@ -80,24 +83,24 @@ public class Dusman : MonoBehaviour
             }
             else if (!saldiriyorMu)
             {
-                // Kovalama modu
                 YuzunuOyuncuyaDon();
-                if (OndeZeminVarMi())
+                if (OndeZeminVarMi() && !OndeDuvarVarMi())
                 {
                     float yon = sagaBakiyor ? 1f : -1f;
                     rb.linearVelocity = new Vector2(yon * kovalamaHizi, rb.linearVelocity.y);
                 }
                 else
                 {
-                    // Platform ucuna geldiyse aşağı atlamayıp beklesin
                     rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
                 }
             }
         }
         else if (!saldiriyorMu)
         {
-            // Devriye modu
-            if (!OndeZeminVarMi())
+            bool sagSiniraUlasti = sagaBakiyor && transform.position.x >= baslangicNoktasi.x + devriyeMesafesi;
+            bool solSiniraUlasti = !sagaBakiyor && transform.position.x <= baslangicNoktasi.x - devriyeMesafesi;
+
+            if (!OndeZeminVarMi() || OndeDuvarVarMi() || sagSiniraUlasti || solSiniraUlasti)
             {
                 YonuCevir();
             }
@@ -106,10 +109,11 @@ public class Dusman : MonoBehaviour
             rb.linearVelocity = new Vector2(yon * devriyeHizi, rb.linearVelocity.y);
         }
 
-        // Animator hız parametresini güncelle
+        // Küsuratlı hız titremesini engelleyip temiz Idle/Run geçişi sağlar
         if (anim != null)
         {
-            anim.SetFloat("Speed", Mathf.Abs(rb.linearVelocity.x));
+            float temizHiz = Mathf.Abs(rb.linearVelocity.x) < 0.1f ? 0f : Mathf.Abs(rb.linearVelocity.x);
+            anim.SetFloat("Speed", temizHiz);
         }
     }
 
@@ -120,6 +124,13 @@ public class Dusman : MonoBehaviour
         return zeminBilgisi.collider != null;
     }
 
+    bool OndeDuvarVarMi()
+    {
+        Vector2 yon = sagaBakiyor ? Vector2.right : Vector2.left;
+        RaycastHit2D duvarBilgisi = Physics2D.Raycast(transform.position, yon, duvarKontrolMesafesi, zeminKatmani);
+        return duvarBilgisi.collider != null;
+    }
+
     void SaldiriBaslat()
     {
         saldiriyorMu = true;
@@ -128,7 +139,6 @@ public class Dusman : MonoBehaviour
         {
             anim.SetTrigger("Attack");
         }
-        // Animasyon Event eklenmezse veya iptal olursa kilidi 0.8 sn sonra aç
         Invoke(nameof(SaldiriKilidiniAc), 0.8f);
     }
 
@@ -137,7 +147,6 @@ public class Dusman : MonoBehaviour
         saldiriyorMu = false;
     }
 
-    // Goblin'in Attack1 klibindeki vuruş karesine Animation Event olarak bağlanacak
     public void DusmanVurusunuUygula()
     {
         if (olduMu || saldiriNoktasi == null) return;
@@ -241,5 +250,13 @@ public class Dusman : MonoBehaviour
             Gizmos.color = Color.green;
             Gizmos.DrawLine(kenarKontrolNoktasi.position, kenarKontrolNoktasi.position + Vector3.down * kenarIsinMesafesi);
         }
+
+        Gizmos.color = new Color(1f, 0.5f, 0f);
+        Vector3 bakisYonu = sagaBakiyor ? Vector3.right : Vector3.left;
+        Gizmos.DrawLine(transform.position, transform.position + bakisYonu * duvarKontrolMesafesi);
+
+        Vector3 merkez = Application.isPlaying ? (Vector3)baslangicNoktasi : transform.position;
+        Gizmos.color = Color.cyan;
+        Gizmos.DrawLine(merkez + Vector3.left * devriyeMesafesi, merkez + Vector3.right * devriyeMesafesi);
     }
 }

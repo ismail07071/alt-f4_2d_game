@@ -123,7 +123,7 @@ TextureImporter:
         width: 298
         height: 277
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -132,6 +132,28 @@ TextureImporter:
       bones: []
       spriteID: 7fedb3c142f48d000800000000000000
       internalID: 60885611480604407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ALT-F4-GROUND-1_1-FILLER
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 298
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 984f321b42ca54543bd3253ab7ae4524
+      internalID: 461420845
       vertices: []
       indices: 
       edges: []
@@ -151,6 +173,7 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       ALT-F4-GROUND-1_0: 60885611480604407
+      ALT-F4-GROUND-1_1-FILLER: 461420845
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
