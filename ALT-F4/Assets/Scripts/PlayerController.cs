@@ -26,7 +26,7 @@ public class PlayerController : MonoBehaviour
 
     [Header("Saldýrý ve Hitbox Ayarlarý")]
     public Transform saldiriNoktasi;
-    public Vector2 saldiriAlaniBoyutu = new Vector2(1.8f, 1.4f);
+    public Vector2 saldiriAlaniBoyutu = new Vector2(2.2f, 1.4f);
     public LayerMask dusmanKatmani;
     [Tooltip("Yerde yapýlan normal saldýrýlarýn vereceði temel hasar")]
     public int normalSaldiriHasari = 25;
@@ -155,12 +155,14 @@ public class PlayerController : MonoBehaviour
                 anim.ResetTrigger("Attack1");
                 anim.SetTrigger("Attack2");
                 sonSaldiriHasari = yerdeMi ? (normalSaldiriHasari + ikinciKomboEkstraHasar) : havadaSaldiriHasari;
+                YakindakiDusmanlariUyar();
             }
             else if (!durum.IsName("Attack2") || durum.normalizedTime >= 0.8f)
             {
                 anim.ResetTrigger("Attack2");
                 anim.SetTrigger("Attack1");
                 sonSaldiriHasari = yerdeMi ? normalSaldiriHasari : havadaSaldiriHasari;
+                YakindakiDusmanlariUyar();
 
                 if (!yerdeMi && !havadaSaldirdiMi && havadaSaldiriSekmesi > 0f && rb.linearVelocity.y < 0f)
                 {
@@ -200,6 +202,20 @@ public class PlayerController : MonoBehaviour
             else
             {
                 anim.speed = 1f;
+            }
+        }
+    }
+
+    // Saldýrý baþlatýldýðý an yakýndaki kalkanlý düþmanlara tepki vermeleri için haber gönderir
+    void YakindakiDusmanlariUyar()
+    {
+        Collider2D[] yakindakiDusmanlar = Physics2D.OverlapCircleAll(transform.position, 4f, dusmanKatmani);
+        foreach (Collider2D col in yakindakiDusmanlar)
+        {
+            Dusman dusman = col.GetComponent<Dusman>();
+            if (dusman != null)
+            {
+                dusman.OyuncuSaldiriyaBasladi(transform.position);
             }
         }
     }
@@ -286,6 +302,8 @@ public class PlayerController : MonoBehaviour
             mevcutCan = 0;
             olduMu = true;
             yatayGirdi = 0f;
+            gameObject.tag = "Untagged";
+
             if (anim != null)
             {
                 anim.speed = 1f;
