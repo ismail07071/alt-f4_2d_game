@@ -34,6 +34,8 @@ public class PlayerController : MonoBehaviour
     public int havadaSaldiriHasari = 15;
     [Tooltip("Yerdeki 2. kombo vuruþunun ekstra hasar bonusu (0 = bonus yok)")]
     public int ikinciKomboEkstraHasar = 5;
+    [Tooltip("2'li kombo bittikten sonra tekrar saldýrmak için gereken kýsa bekleme süresi")]
+    public float komboBeklemeSuresi = 0.4f;
 
     [Header("Havada Saldýrý Ayarlarý")]
     public bool havadaSaldiriAktif = true;
@@ -59,6 +61,7 @@ public class PlayerController : MonoBehaviour
     private float kenarToleransSayaci;
     private bool havadaSaldirdiMi = false;
     private int sonSaldiriHasari;
+    private float sonrakiSaldiriZamani = 0f;
 
     void Start()
     {
@@ -144,7 +147,7 @@ public class PlayerController : MonoBehaviour
         // 4. Kombo ve Havada Saldýrý
         bool saldiriBasildi = Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame;
 
-        if (saldiriBasildi && anim != null)
+        if (saldiriBasildi && anim != null && Time.time >= sonrakiSaldiriZamani)
         {
             if (!yerdeMi && !havadaSaldiriAktif) return;
 
@@ -155,6 +158,7 @@ public class PlayerController : MonoBehaviour
                 anim.ResetTrigger("Attack1");
                 anim.SetTrigger("Attack2");
                 sonSaldiriHasari = yerdeMi ? (normalSaldiriHasari + ikinciKomboEkstraHasar) : havadaSaldiriHasari;
+                sonrakiSaldiriZamani = Time.time + komboBeklemeSuresi;
                 YakindakiDusmanlariUyar();
             }
             else if (!durum.IsName("Attack2") || durum.normalizedTime >= 0.8f)
@@ -173,7 +177,14 @@ public class PlayerController : MonoBehaviour
         }
 
         // 5. Yön çevirme
-        if (geriSekmeKontrolKilidi <= 0f)
+        bool saldiriOynuyorSuAn = false;
+        if (anim != null)
+        {
+            AnimatorStateInfo guncelDurum = anim.GetCurrentAnimatorStateInfo(0);
+            saldiriOynuyorSuAn = guncelDurum.IsName("Attack1") || guncelDurum.IsName("Attack2");
+        }
+
+        if (geriSekmeKontrolKilidi <= 0f && !saldiriOynuyorSuAn)
         {
             if (yatayGirdi > 0 && !sagaBakiyor)
             {
@@ -206,7 +217,6 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    // Saldýrý baþlatýldýðý an yakýndaki kalkanlý düþmanlara tepki vermeleri için haber gönderir
     void YakindakiDusmanlariUyar()
     {
         Collider2D[] yakindakiDusmanlar = Physics2D.OverlapCircleAll(transform.position, 4f, dusmanKatmani);
@@ -220,7 +230,6 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    // Animation Event tarafýndan tam kýlýç savurma karesinde çaðrýlacak metot
     public void SaldiriVurusunuUygula()
     {
         if (saldiriNoktasi == null) return;

@@ -26,12 +26,16 @@ public class Dusman : MonoBehaviour
     public float saldiriAlaniYaricapi = 0.7f;
     public LayerMask oyuncuKatmani;
     public bool ikinciSaldiriVarMi = false;
+    [Tooltip("Düşman saldırı animasyonundayken darbe alırsa saldırısı iptal olmasın")]
+    public bool saldiridaSersemlemez = true;
 
     [Header("Kalkan (Skeleton) Ayarları")]
     public bool kalkanVarMi = false;
     [Range(0f, 1f)] public float blokIhtimali = 0.45f;
     public float kalkanSuresi = 2f;
     public float kalkanBeklemeSuresi = 3.5f;
+    [Tooltip("Kalkan süresi bittiği an oyuncu menzildeyse hemen karşı saldırı yapsın")]
+    public bool kalkanSonrasiKarsiSaldiri = true;
     public Color blokRengi = new Color(0.6f, 0.85f, 1f);
 
     [Header("Uçan Düşman (Flying Eye) Ayarları")]
@@ -225,7 +229,6 @@ public class Dusman : MonoBehaviour
         }
     }
 
-    // Oyuncu saldırı tuşuna bastığı an tetiklenir: Skeleton belirli oranla 2 sn kalkan açar
     public void OyuncuSaldiriyaBasladi(Vector2 oyuncuKonumu)
     {
         if (olduMu || !kalkanVarMi || kalkanAcikMi || saldiriyorMu) return;
@@ -264,12 +267,25 @@ public class Dusman : MonoBehaviour
     void KalkanKapat()
     {
         kalkanAcikMi = false;
-        sonSaldiriZamani = Time.time - (saldiriBeklemeSuresi * 0.5f);
 
         if (anim != null)
         {
             anim.SetBool("IsBlocking", false);
         }
+
+        // Kalkan indirdiği an oyuncu hâlâ menzildeyse anında karşı saldırıya geç
+        if (!olduMu && kalkanSonrasiKarsiSaldiri && oyuncuHedef != null && oyuncuHedef.CompareTag("Player"))
+        {
+            float mesafe = Vector2.Distance(transform.position, oyuncuHedef.position);
+            if (mesafe <= saldiriMenzili + 0.3f)
+            {
+                YuzunuOyuncuyaDon();
+                SaldiriBaslat();
+                return;
+            }
+        }
+
+        sonSaldiriZamani = Time.time - (saldiriBeklemeSuresi * 0.5f);
     }
 
     void UcanDalisBaslat()
@@ -377,13 +393,6 @@ public class Dusman : MonoBehaviour
         }
 
         mevcutCan -= hasar;
-        saldiriyorMu = false;
-        dalisYapiyorMu = false;
-        dalisVurusuTetiklendi = false;
-        CancelInvoke(nameof(UcanSaldiriyiBitir));
-        CancelInvoke(nameof(SaldiriKilidiniAc));
-
-        sonSaldiriZamani = Time.time;
 
         if (sr != null)
         {
@@ -395,15 +404,28 @@ public class Dusman : MonoBehaviour
         {
             mevcutCan = 0;
             Ol();
+            return;
         }
-        else
+
+        // Düşman zaten saldırıyorsa ve saldiridaSersemlemez açıksa saldırısı kesilmez!
+        if (saldiriyorMu && saldiridaSersemlemez)
         {
-            if (anim != null)
-            {
-                anim.ResetTrigger("Attack");
-                anim.ResetTrigger("Attack2");
-                anim.SetTrigger("Hurt");
-            }
+            return;
+        }
+
+        saldiriyorMu = false;
+        dalisYapiyorMu = false;
+        dalisVurusuTetiklendi = false;
+        CancelInvoke(nameof(UcanSaldiriyiBitir));
+        CancelInvoke(nameof(SaldiriKilidiniAc));
+
+        sonSaldiriZamani = Time.time;
+
+        if (anim != null)
+        {
+            anim.ResetTrigger("Attack");
+            anim.ResetTrigger("Attack2");
+            anim.SetTrigger("Hurt");
         }
     }
 
@@ -438,7 +460,7 @@ public class Dusman : MonoBehaviour
 
         if (anim != null)
         {
-            anim.SetBool("IsBlocking", false);
+            if (kalkanVarMi) anim.SetBool("IsBlocking", false);
             anim.ResetTrigger("Hurt");
             anim.ResetTrigger("Attack");
             anim.ResetTrigger("Attack2");
