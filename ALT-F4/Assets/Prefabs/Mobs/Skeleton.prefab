@@ -62,7 +62,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -7.56, y: -2.51, z: 0}
-  m_LocalScale: {x: 2.8668, y: 2.8668, z: 2.8668}
+  m_LocalScale: {x: 3.256679, y: 3.256679, z: 3.256679}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5265684163701586656}
@@ -206,7 +206,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Dusman
   maksimumCan: 200
-  olumYokOlmaSuresi: 0.8
+  olumYokOlmaSuresi: 1
   mevcutCan: 0
   devriyeHizi: 2
   devriyeMesafesi: 3
@@ -219,17 +219,19 @@ MonoBehaviour:
     m_Bits: 8
   gorusMenzili: 4
   saldiriMenzili: 1.9
-  saldiriBeklemeSuresi: 1.4
+  saldiriBeklemeSuresi: 1.2
   saldiriNoktasi: {fileID: 7895514993194808421}
   saldiriAlaniYaricapi: 0.7
   oyuncuKatmani:
     serializedVersion: 2
     m_Bits: 128
   ikinciSaldiriVarMi: 1
+  saldiridaSersemlemez: 1
   kalkanVarMi: 1
   blokIhtimali: 0.45
   kalkanSuresi: 2
   kalkanBeklemeSuresi: 3.5
+  kalkanSonrasiKarsiSaldiri: 1
   blokRengi: {r: 0.6, g: 0.85, b: 1, a: 1}
   ucanDusmanMi: 0
   dalisHizi: 11

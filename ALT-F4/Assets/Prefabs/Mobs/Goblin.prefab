@@ -60,9 +60,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3905259340353669456}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.19, y: -2.34, z: 0}
-  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -64.36629, y: 0.63514733, z: 0}
+  m_LocalScale: {x: 3.6363, y: 3.6363, z: 3.6363}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2196668116676998589}
@@ -206,7 +206,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Dusman
   maksimumCan: 100
-  olumYokOlmaSuresi: 0.8
+  olumYokOlmaSuresi: 1
   mevcutCan: 0
   devriyeHizi: 2
   devriyeMesafesi: 3
@@ -219,13 +219,20 @@ MonoBehaviour:
     m_Bits: 8
   gorusMenzili: 5.5
   saldiriMenzili: 1.7
-  saldiriBeklemeSuresi: 1.4
+  saldiriBeklemeSuresi: 1.2
   saldiriNoktasi: {fileID: 3451241801215215357}
   saldiriAlaniYaricapi: 1
   oyuncuKatmani:
     serializedVersion: 2
     m_Bits: 128
   ikinciSaldiriVarMi: 1
+  saldiridaSersemlemez: 1
+  kalkanVarMi: 0
+  blokIhtimali: 0.45
+  kalkanSuresi: 2
+  kalkanBeklemeSuresi: 3.5
+  kalkanSonrasiKarsiSaldiri: 1
+  blokRengi: {r: 0.6, g: 0.85, b: 1, a: 1}
   ucanDusmanMi: 0
   dalisHizi: 11
   yukselmeHizi: 5
