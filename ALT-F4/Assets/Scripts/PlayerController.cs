@@ -1,10 +1,11 @@
-using System.Collections;
+ï»¿using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
-    [Header("Can ve Dokunulmazlýk Ayarlarý")]
+    [Header("Can ve Dokunulmazlï¿½k Ayarlarï¿½")]
     public int maksimumCan = 100;
     [SerializeField] private int mevcutCan;
     public float dokunulmazlikSuresi = 1f;
@@ -12,42 +13,48 @@ public class PlayerController : MonoBehaviour
     private bool dokunulmazMi = false;
     private float geriSekmeKontrolKilidi = 0f;
 
-    [Header("Hareket ve Zýplama Ayarlarý")]
+    [Header("Hareket ve Zï¿½plama Ayarlarï¿½")]
     public float hareketHizi = 6f;
     public float ziplamaGucu = 9f;
 
-    [Header("Tepki Hýzý ve Havada Kalma Ayarlarý")]
-    [Tooltip("Yere deðmeden kaç saniye önce zýplamaya basýlýrsa hafýzada tutulsun")]
+    [Header("Tepki Hï¿½zï¿½ ve Havada Kalma Ayarlarï¿½")]
+    [Tooltip("Yere deï¿½meden kaï¿½ saniye ï¿½nce zï¿½plamaya basï¿½lï¿½rsa hafï¿½zada tutulsun")]
     public float ziplamaTamponSuresi = 0.15f;
-    [Tooltip("Platform kenarýndan ayrýldýktan sonra kaç saniye daha zýplanabilsin")]
+    [Tooltip("Platform kenarï¿½ndan ayrï¿½ldï¿½ktan sonra kaï¿½ saniye daha zï¿½planabilsin")]
     public float kenarToleransSuresi = 0.1f;
-    [Tooltip("Aþaðý düþerken yerçekimi çarpaný (1 = normal, 3.5 = hýzlý ve tok düþüþ)")]
+    [Tooltip("Aï¿½aï¿½ï¿½ dï¿½ï¿½erken yerï¿½ekimi ï¿½arpanï¿½ (1 = normal, 3.5 = hï¿½zlï¿½ ve tok dï¿½ï¿½ï¿½ï¿½)")]
     public float dusmeCarpani = 3.5f;
 
-    [Header("Saldýrý ve Hitbox Ayarlarý")]
+    [Header("Saldï¿½rï¿½ ve Hitbox Ayarlarï¿½")]
     public Transform saldiriNoktasi;
     public Vector2 saldiriAlaniBoyutu = new Vector2(2.2f, 1.4f);
     public LayerMask dusmanKatmani;
-    [Tooltip("Yerde yapýlan normal saldýrýlarýn vereceði temel hasar")]
+    [Tooltip("Yerde yapï¿½lan normal saldï¿½rï¿½larï¿½n vereceï¿½i temel hasar")]
     public int normalSaldiriHasari = 25;
-    [Tooltip("Havada yapýlan seri saldýrýlarýn vereceði hasar (daha düþük ve dengeli)")]
+    [Tooltip("Havada yapï¿½lan seri saldï¿½rï¿½larï¿½n vereceï¿½i hasar (daha dï¿½ï¿½ï¿½k ve dengeli)")]
     public int havadaSaldiriHasari = 15;
-    [Tooltip("Yerdeki 2. kombo vuruþunun ekstra hasar bonusu (0 = bonus yok)")]
+    [Tooltip("Yerdeki 2. kombo vuruï¿½unun ekstra hasar bonusu (0 = bonus yok)")]
     public int ikinciKomboEkstraHasar = 5;
-    [Tooltip("2'li kombo bittikten sonra tekrar saldýrmak için gereken kýsa bekleme süresi")]
+    [Tooltip("2'li kombo bittikten sonra tekrar saldï¿½rmak iï¿½in gereken kï¿½sa bekleme sï¿½resi")]
     public float komboBeklemeSuresi = 0.4f;
 
-    [Header("Havada Saldýrý Ayarlarý")]
+    [Header("Havada Saldï¿½rï¿½ Ayarlarï¿½")]
     public bool havadaSaldiriAktif = true;
-    [Tooltip("Havada saldýrýrken animasyonun kaç kat hýzlý oynayacaðý (1 = normal, 1.5 = %50 daha hýzlý)")]
+    [Tooltip("Havada saldï¿½rï¿½rken animasyonun kaï¿½ kat hï¿½zlï¿½ oynayacaï¿½ï¿½ (1 = normal, 1.5 = %50 daha hï¿½zlï¿½)")]
     public float havadaSaldiriAnimHizi = 1.5f;
-    [Tooltip("Havada kýlýç sallarken düþüþ hýzýný anlýk frenler (0 = kapalý)")]
+    [Tooltip("Havada kï¿½lï¿½ï¿½ sallarken dï¿½ï¿½ï¿½ï¿½ hï¿½zï¿½nï¿½ anlï¿½k frenler (0 = kapalï¿½)")]
     public float havadaSaldiriSekmesi = 0f;
 
-    [Header("Zemin Kontrolü (Ground Check)")]
+    [Header("Zemin Kontrolï¿½ (Ground Check)")]
     public Transform zeminKontrolNoktasi;
     public float kontrolYaricapi = 0.2f;
     public LayerMask zeminKatmani;
+
+    [Header("Dash Skilli")]
+    public bool dashAktifMi = false;
+    public float dashHizi = 18f;
+    public float dashSuresi = 0.18f;
+    public float dashBeklemeSuresi = 0.8f;
 
     private Rigidbody2D rb;
     private Collider2D kendiCollider;
@@ -62,19 +69,43 @@ public class PlayerController : MonoBehaviour
     private bool havadaSaldirdiMi = false;
     private int sonSaldiriHasari;
     private float sonrakiSaldiriZamani = 0f;
+    private bool dashYapiyorMu = false;
+    private float sonDashZamani = -10f;
+    private float varsayilanGravity;
+
+    private struct AktifGolge
+    {
+        public SpriteRenderer sr;
+        public float kalanSure;
+    }
+    private readonly Queue<SpriteRenderer> golgeHavuzu = new Queue<SpriteRenderer>();
+    private readonly List<AktifGolge> aktifGolgeler = new List<AktifGolge>();
+    private const float golgeOmru = 0.2f;
+    private static readonly Color golgeRenk = new Color(0.6f, 0.9f, 1f, 0.55f);
 
     void Start()
     {
         mevcutCan = maksimumCan;
         rb = GetComponent<Rigidbody2D>();
+        if (rb != null) varsayilanGravity = rb.gravityScale;
         kendiCollider = GetComponent<Collider2D>();
         anim = GetComponentInChildren<Animator>();
         sr = GetComponentInChildren<SpriteRenderer>();
+        GolgeHavuzuHazirla(6);
     }
 
     void Update()
     {
         if (Keyboard.current == null || olduMu) return;
+
+        AktifGolgeleriGuncelle();
+
+        if (dashAktifMi && !dashYapiyorMu && Time.time >= sonDashZamani + dashBeklemeSuresi && (Keyboard.current.leftShiftKey.wasPressedThisFrame || Keyboard.current.rightShiftKey.wasPressedThisFrame))
+        {
+            StartCoroutine(DashSekansi());
+        }
+
+        if (dashYapiyorMu) return;
 
         if (geriSekmeKontrolKilidi > 0f)
         {
@@ -92,7 +123,7 @@ public class PlayerController : MonoBehaviour
             yatayGirdi = 1f;
         }
 
-        // 2. Zemin kontrolü
+        // 2. Zemin kontrolï¿½
         yerdeMi = false;
         if (zeminKontrolNoktasi != null)
         {
@@ -117,7 +148,7 @@ public class PlayerController : MonoBehaviour
             kenarToleransSayaci -= Time.deltaTime;
         }
 
-        // 3. Zýplama Hafýzasý (Jump Buffering) ve Zýplama
+        // 3. Zï¿½plama Hafï¿½zasï¿½ (Jump Buffering) ve Zï¿½plama
         bool ziplamaBasildi = Keyboard.current.spaceKey.wasPressedThisFrame ||
                               Keyboard.current.wKey.wasPressedThisFrame ||
                               Keyboard.current.upArrowKey.wasPressedThisFrame;
@@ -144,7 +175,7 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // 4. Kombo ve Havada Saldýrý
+        // 4. Kombo ve Havada Saldï¿½rï¿½
         bool saldiriBasildi = Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame;
 
         if (saldiriBasildi && anim != null && Time.time >= sonrakiSaldiriZamani)
@@ -176,7 +207,7 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // 5. Yön çevirme
+        // 5. Yï¿½n ï¿½evirme
         bool saldiriOynuyorSuAn = false;
         if (anim != null)
         {
@@ -196,7 +227,7 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // 6. Animator parametreleri ve Havada Saldýrý Hýzý Kontrolü
+        // 6. Animator parametreleri ve Havada Saldï¿½rï¿½ Hï¿½zï¿½ Kontrolï¿½
         if (anim != null)
         {
             anim.SetFloat("Speed", Mathf.Abs(yatayGirdi));
@@ -259,6 +290,7 @@ public class PlayerController : MonoBehaviour
 
     void FixedUpdate()
     {
+        if (dashYapiyorMu) return;
         if (olduMu)
         {
             rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
@@ -273,6 +305,169 @@ public class PlayerController : MonoBehaviour
         if (rb.linearVelocity.y < 0f && dusmeCarpani > 1f)
         {
             rb.linearVelocity += Vector2.up * Physics2D.gravity.y * (dusmeCarpani - 1f) * Time.fixedDeltaTime;
+        }
+    }
+
+        public void DashAc()
+    {
+        dashAktifMi = true;
+        StartCoroutine(ParlamaEfekti());
+        StartCoroutine(DashOgreticiBaloncuk());
+    }
+
+    IEnumerator DashOgreticiBaloncuk()
+    {
+        GameObject baloncuk = new GameObject("DashOgreticiBaloncuk");
+        Canvas canvas = baloncuk.AddComponent<Canvas>();
+        canvas.renderMode = RenderMode.WorldSpace;
+        canvas.sortingOrder = 50;
+
+        RectTransform cRt = canvas.GetComponent<RectTransform>();
+        cRt.sizeDelta = new Vector2(3.6f, 0.85f);
+        baloncuk.transform.localScale = Vector3.one * 0.012f;
+        cRt.sizeDelta = new Vector2(320f, 75f);
+
+        GameObject bg = new GameObject("ArkaPlan");
+        bg.transform.SetParent(baloncuk.transform, false);
+        var bgImg = bg.AddComponent<UnityEngine.UI.Image>();
+        bgImg.color = new Color(0.08f, 0.08f, 0.14f, 0.9f);
+        RectTransform bgRt = bgImg.rectTransform;
+        bgRt.anchorMin = Vector2.zero;
+        bgRt.anchorMax = Vector2.one;
+        bgRt.offsetMin = Vector2.zero;
+        bgRt.offsetMax = Vector2.zero;
+
+        GameObject txtObj = new GameObject("Yazi");
+        txtObj.transform.SetParent(bg.transform, false);
+        var txt = txtObj.AddComponent<UnityEngine.UI.Text>();
+        txt.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        txt.text = "Dash AÃ§Ä±ldÄ±! [SHIFT] ile AtÄ±l";
+        txt.alignment = TextAnchor.MiddleCenter;
+        txt.fontSize = 22;
+        txt.fontStyle = FontStyle.Bold;
+        txt.color = new Color(0.45f, 0.95f, 1f, 1f);
+        RectTransform txtRt = txt.rectTransform;
+        txtRt.anchorMin = Vector2.zero;
+        txtRt.anchorMax = Vector2.one;
+        txtRt.offsetMin = new Vector2(8f, 4f);
+        txtRt.offsetMax = new Vector2(-8f, -4f);
+
+        float sure = 3.5f;
+        float t = 0f;
+        while (t < sure)
+        {
+            t += Time.deltaTime;
+            if (baloncuk != null)
+            {
+                baloncuk.transform.position = transform.position + new Vector3(0f, 1.85f + (t * 0.08f), 0f);
+                if (t > sure - 0.6f)
+                {
+                    float a = Mathf.Lerp(1f, 0f, (t - (sure - 0.6f)) / 0.6f);
+                    bgImg.color = new Color(0.08f, 0.08f, 0.14f, 0.9f * a);
+                    txt.color = new Color(0.45f, 0.95f, 1f, a);
+                }
+            }
+            yield return null;
+        }
+
+        if (baloncuk != null) Destroy(baloncuk);
+    }
+
+    IEnumerator ParlamaEfekti()
+    {
+        if (sr == null) yield break;
+        Color orijinal = sr.color;
+        sr.color = new Color(0.5f, 0.95f, 1f, 1f);
+        yield return new WaitForSeconds(0.15f);
+        sr.color = Color.white;
+        yield return new WaitForSeconds(0.12f);
+        sr.color = orijinal;
+    }
+
+    IEnumerator DashSekansi()
+    {
+        dashYapiyorMu = true;
+        dokunulmazMi = true;
+        sonDashZamani = Time.time;
+
+        int dusmanLayer = LayerMask.NameToLayer("Enemy");
+        LayerMask eskiExclude = rb.excludeLayers;
+        if (dusmanLayer != -1) rb.excludeLayers = eskiExclude | (1 << dusmanLayer);
+
+        rb.gravityScale = 0f;
+        float yon = sagaBakiyor ? 1f : -1f;
+        rb.linearVelocity = new Vector2(yon * dashHizi, 0f);
+
+        float gecen = 0f;
+        float golgeAraligi = 0.045f;
+        float sonrakiGolge = 0f;
+        while (gecen < dashSuresi)
+        {
+            if (gecen >= sonrakiGolge)
+            {
+                DashGolgesiOlustur();
+                sonrakiGolge += golgeAraligi;
+            }
+            gecen += Time.deltaTime;
+            yield return null;
+        }
+
+        rb.gravityScale = varsayilanGravity;
+        rb.excludeLayers = eskiExclude;
+        dokunulmazMi = false;
+        dashYapiyorMu = false;
+    }
+
+    void GolgeHavuzuHazirla(int adet)
+    {
+        for (int i = 0; i < adet; i++)
+        {
+            GameObject golge = new GameObject("DashGolge");
+            golge.SetActive(false);
+            SpriteRenderer gSr = golge.AddComponent<SpriteRenderer>();
+            golgeHavuzu.Enqueue(gSr);
+        }
+    }
+
+    void DashGolgesiOlustur()
+    {
+        if (sr == null || sr.sprite == null || golgeHavuzu.Count == 0) return;
+
+        SpriteRenderer gSr = golgeHavuzu.Dequeue();
+        Transform gt = gSr.transform;
+        gt.position = sr.transform.position;
+        gt.rotation = sr.transform.rotation;
+        gt.localScale = sr.transform.lossyScale;
+
+        gSr.sprite = sr.sprite;
+        gSr.flipX = sr.flipX;
+        gSr.sortingLayerID = sr.sortingLayerID;
+        gSr.sortingOrder = sr.sortingOrder - 1;
+        gSr.color = golgeRenk;
+        gSr.gameObject.SetActive(true);
+
+        aktifGolgeler.Add(new AktifGolge { sr = gSr, kalanSure = golgeOmru });
+    }
+
+    void AktifGolgeleriGuncelle()
+    {
+        for (int i = aktifGolgeler.Count - 1; i >= 0; i--)
+        {
+            AktifGolge g = aktifGolgeler[i];
+            g.kalanSure -= Time.deltaTime;
+            if (g.kalanSure <= 0f)
+            {
+                g.sr.gameObject.SetActive(false);
+                golgeHavuzu.Enqueue(g.sr);
+                aktifGolgeler.RemoveAt(i);
+            }
+            else
+            {
+                Color c = golgeRenk;
+                c.a = golgeRenk.a * (g.kalanSure / golgeOmru);
+                g.sr.color = c;
+                aktifGolgeler[i] = g;
+            }
         }
     }
 
