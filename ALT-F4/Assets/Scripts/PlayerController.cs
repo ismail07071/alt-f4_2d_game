@@ -243,6 +243,12 @@ public class PlayerController : MonoBehaviour
             {
                 dusman.HasarAl(sonSaldiriHasari, transform.position);
             }
+
+            BossKontrol boss = col.GetComponent<BossKontrol>();
+            if (boss != null)
+            {
+                boss.HasarAl(sonSaldiriHasari, transform.position);
+            }
         }
     }
 

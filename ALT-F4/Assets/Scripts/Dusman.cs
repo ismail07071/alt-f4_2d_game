@@ -17,6 +17,10 @@ public class Dusman : MonoBehaviour
     public Transform kenarKontrolNoktasi;
     public float kenarIsinMesafesi = 0.6f;
     public LayerMask zeminKatmani;
+    [Tooltip("Sprite çizimi varsayılan olarak sola bakıyorsa (örn. Bringer of Death) işaretleyin")]
+    public bool varsayilanSolaBakiyor = false;
+    [Tooltip("Boss oyuncu yakına gelene kadar devriye gezmesin, yerinde beklesin")]
+    public bool devriyeGezmesin = false;
 
     [Header("Algılama ve Saldırı Ayarları")]
     public float gorusMenzili = 5.5f;
@@ -34,7 +38,6 @@ public class Dusman : MonoBehaviour
     [Range(0f, 1f)] public float blokIhtimali = 0.45f;
     public float kalkanSuresi = 2f;
     public float kalkanBeklemeSuresi = 3.5f;
-    [Tooltip("Kalkan süresi bittiği an oyuncu menzildeyse hemen karşı saldırı yapsın")]
     public bool kalkanSonrasiKarsiSaldiri = true;
     public Color blokRengi = new Color(0.6f, 0.85f, 1f);
 
@@ -43,7 +46,6 @@ public class Dusman : MonoBehaviour
     public float dalisHizi = 11f;
     public float yukselmeHizi = 5f;
     public float maxDikeyAlgilama = 3.5f;
-    [Tooltip("Dalış sırasında oyuncuya kaç birim kala saldırı animasyonu tetiklensin")]
     public float dalisSaldiriMesafesi = 1.3f;
 
     [Header("Hasar Ayarları")]
@@ -66,14 +68,14 @@ public class Dusman : MonoBehaviour
     private Color orijinalRenk;
     private bool sagaBakiyor = true;
     private float sonSaldiriZamani = -10f;
+    private float sonDonusZamani = -10f;
     private bool saldiriyorMu = false;
     private bool siradakiIkinciSaldiri = false;
+    private float saldiriNoktasiBaslangicX;
 
-    // Kalkan durum takibi
     private bool kalkanAcikMi = false;
     private float sonKalkanZamani = -10f;
 
-    // Uçan düşman durum takibi
     private bool oyuncuGorulduMu = false;
     private bool dalisYapiyorMu = false;
     private bool dalisVurusuTetiklendi = false;
@@ -90,6 +92,13 @@ public class Dusman : MonoBehaviour
         kendiCollider = GetComponent<Collider2D>();
 
         if (sr != null) orijinalRenk = sr.color;
+        if (saldiriNoktasi != null) saldiriNoktasiBaslangicX = Mathf.Abs(saldiriNoktasi.localPosition.x);
+
+        if (varsayilanSolaBakiyor)
+        {
+            sagaBakiyor = false;
+            NoktalariYoneGoreGuncelle();
+        }
 
         GameObject oyuncuObj = GameObject.FindGameObjectWithTag("Player");
         if (oyuncuObj != null)
@@ -103,7 +112,6 @@ public class Dusman : MonoBehaviour
     {
         if (olduMu) return;
 
-        // Kalkan açıksa 2 saniye boyunca yerinde sabit durup kalkanı tutar
         if (kalkanAcikMi)
         {
             rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
@@ -120,7 +128,7 @@ public class Dusman : MonoBehaviour
             : Mathf.Infinity;
 
         float dikeyFark = oyuncuHayatta ? Mathf.Abs(transform.position.y - oyuncuHedef.position.y) : Mathf.Infinity;
-        float izinVerilenDikeyFark = ucanDusmanMi ? maxDikeyAlgilama : 1.0f;
+        float izinVerilenDikeyFark = ucanDusmanMi ? maxDikeyAlgilama : 2.5f;
 
         if (oyuncuHayatta && mesafe <= gorusMenzili && dikeyFark < izinVerilenDikeyFark)
         {
@@ -203,6 +211,13 @@ public class Dusman : MonoBehaviour
         }
         else if (!saldiriyorMu && !dalisYapiyorMu)
         {
+            if (devriyeGezmesin)
+            {
+                rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+                if (anim != null) anim.SetFloat("Speed", 0f);
+                return;
+            }
+
             if (ucanDusmanMi)
             {
                 oyuncuGorulduMu = false;
@@ -213,7 +228,7 @@ public class Dusman : MonoBehaviour
             bool sagSiniraUlasti = sagaBakiyor && transform.position.x >= baslangicNoktasi.x + devriyeMesafesi;
             bool solSiniraUlasti = !sagaBakiyor && transform.position.x <= baslangicNoktasi.x - devriyeMesafesi;
 
-            if (!OndeZeminVarMi() || OndeDuvarVarMi() || sagSiniraUlasti || solSiniraUlasti)
+            if ((!OndeZeminVarMi() || OndeDuvarVarMi() || sagSiniraUlasti || solSiniraUlasti) && Time.time >= sonDonusZamani + 0.35f)
             {
                 YonuCevir();
             }
@@ -273,7 +288,6 @@ public class Dusman : MonoBehaviour
             anim.SetBool("IsBlocking", false);
         }
 
-        // Kalkan indirdiği an oyuncu hâlâ menzildeyse anında karşı saldırıya geç
         if (!olduMu && kalkanSonrasiKarsiSaldiri && oyuncuHedef != null && oyuncuHedef.CompareTag("Player"))
         {
             float mesafe = Vector2.Distance(transform.position, oyuncuHedef.position);
@@ -375,7 +389,6 @@ public class Dusman : MonoBehaviour
     {
         if (olduMu) return;
 
-        // Kalkan 2 saniyelik savunma modundaysa ve darbe önden geliyorsa hasarı engelle
         if (kalkanAcikMi)
         {
             bool saldiriOndenGeliyor = (sagaBakiyor && saldiranKonumu.x >= transform.position.x)
@@ -407,7 +420,6 @@ public class Dusman : MonoBehaviour
             return;
         }
 
-        // Düşman zaten saldırıyorsa ve saldiridaSersemlemez açıksa saldırısı kesilmez!
         if (saldiriyorMu && saldiridaSersemlemez)
         {
             return;
@@ -500,16 +512,40 @@ public class Dusman : MonoBehaviour
     void YuzunuOyuncuyaDon()
     {
         if (oyuncuHedef == null) return;
-        if (oyuncuHedef.position.x > transform.position.x && !sagaBakiyor) YonuCevir();
-        else if (oyuncuHedef.position.x < transform.position.x && sagaBakiyor) YonuCevir();
+        float xFarki = oyuncuHedef.position.x - transform.position.x;
+        if (Mathf.Abs(xFarki) < 0.35f) return;
+
+        if (xFarki > 0f && !sagaBakiyor) YonuCevir();
+        else if (xFarki < 0f && sagaBakiyor) YonuCevir();
     }
 
     void YonuCevir()
     {
+        sonDonusZamani = Time.time;
         sagaBakiyor = !sagaBakiyor;
-        Vector3 olcek = transform.localScale;
-        olcek.x *= -1;
-        transform.localScale = olcek;
+
+        if (varsayilanSolaBakiyor && sr != null)
+        {
+            sr.flipX = sagaBakiyor;
+            NoktalariYoneGoreGuncelle();
+        }
+        else
+        {
+            Vector3 olcek = transform.localScale;
+            olcek.x *= -1;
+            transform.localScale = olcek;
+        }
+    }
+
+    void NoktalariYoneGoreGuncelle()
+    {
+        if (saldiriNoktasi != null)
+        {
+            float yon = sagaBakiyor ? 1f : -1f;
+            Vector3 pos = saldiriNoktasi.localPosition;
+            pos.x = yon * saldiriNoktasiBaslangicX;
+            saldiriNoktasi.localPosition = pos;
+        }
     }
 
     void OnDrawGizmosSelected()
