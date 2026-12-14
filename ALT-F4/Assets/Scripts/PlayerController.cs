@@ -263,7 +263,7 @@ public class PlayerController : MonoBehaviour
 
     public void SaldiriVurusunuUygula()
     {
-        if (saldiriNoktasi == null) return;
+        if (dashYapiyorMu || saldiriNoktasi == null) return;
 
         Collider2D[] vurulanDusmanlar = Physics2D.OverlapBoxAll(saldiriNoktasi.position, saldiriAlaniBoyutu, 0f, dusmanKatmani);
 
@@ -390,12 +390,33 @@ public class PlayerController : MonoBehaviour
         dokunulmazMi = true;
         sonDashZamani = Time.time;
 
+        if (anim != null)
+        {
+            anim.ResetTrigger("Attack1");
+            anim.ResetTrigger("Attack2");
+            anim.speed = 1f;
+            anim.Play("Idle", 0, 0f);
+        }
+
         int dusmanLayer = LayerMask.NameToLayer("Enemy");
         LayerMask eskiExclude = rb.excludeLayers;
         if (dusmanLayer != -1) rb.excludeLayers = eskiExclude | (1 << dusmanLayer);
 
         rb.gravityScale = 0f;
-        float yon = sagaBakiyor ? 1f : -1f;
+        float yatayYon = 0f;
+        if (Keyboard.current != null)
+        {
+            if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed) yatayYon += 1f;
+            if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed) yatayYon -= 1f;
+        }
+        float yon = yatayYon != 0f ? Mathf.Sign(yatayYon) : (sagaBakiyor ? 1f : -1f);
+        if ((yon > 0f && !sagaBakiyor) || (yon < 0f && sagaBakiyor))
+        {
+            sagaBakiyor = yon > 0f;
+            Vector3 scale = transform.localScale;
+            scale.x = Mathf.Abs(scale.x) * (sagaBakiyor ? 1f : -1f);
+            transform.localScale = scale;
+        }
         rb.linearVelocity = new Vector2(yon * dashHizi, 0f);
 
         float gecen = 0f;

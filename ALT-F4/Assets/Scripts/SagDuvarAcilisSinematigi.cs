@@ -52,11 +52,15 @@ public class SagDuvarAcilisSinematigi : MonoBehaviour
         Transform eskiHedef = cam != null ? cam.Target.TrackingTarget : null;
         float eskiZoom = cam != null ? cam.Lens.OrthographicSize : 6f;
 
+        Vector3 baslangicOdak = eskiHedef != null ? eskiHedef.position : (oyuncu != null ? oyuncu.transform.position : Vector3.zero);
+        Vector3 duvarHedef = baslangicOdak;
         GameObject duvarOdak = null;
         if (cam != null && duvarParcalari != null && duvarParcalari.Length > 0 && duvarParcalari[0] != null)
         {
+            float yon = baslangicOdak.x <= duvarParcalari[0].position.x ? -1f : 1f;
+            duvarHedef = duvarParcalari[0].position + Vector3.right * (yon * 2.5f);
             duvarOdak = new GameObject("DuvarOdak");
-            duvarOdak.transform.position = duvarParcalari[0].position + Vector3.left * 2.5f;
+            duvarOdak.transform.position = baslangicOdak;
             cam.Target.TrackingTarget = duvarOdak.transform;
         }
 
@@ -67,6 +71,7 @@ public class SagDuvarAcilisSinematigi : MonoBehaviour
             float oran = Mathf.SmoothStep(0f, 1f, t / gecisSuresi);
             ustBar.sizeDelta = new Vector2(0f, Mathf.Lerp(0f, 100f, oran));
             altBar.sizeDelta = new Vector2(0f, Mathf.Lerp(0f, 100f, oran));
+            if (duvarOdak != null) duvarOdak.transform.position = Vector3.Lerp(baslangicOdak, duvarHedef, oran);
             if (cam != null) cam.Lens.OrthographicSize = Mathf.Lerp(eskiZoom, sinematikZoom, oran);
             yield return null;
         }
@@ -99,8 +104,6 @@ public class SagDuvarAcilisSinematigi : MonoBehaviour
 
         yield return new WaitForSeconds(0.5f);
 
-        if (cam != null && eskiHedef != null) cam.Target.TrackingTarget = eskiHedef;
-
         t = 0f;
         while (t < gecisSuresi)
         {
@@ -108,9 +111,16 @@ public class SagDuvarAcilisSinematigi : MonoBehaviour
             float oran = Mathf.SmoothStep(0f, 1f, t / gecisSuresi);
             ustBar.sizeDelta = new Vector2(0f, Mathf.Lerp(100f, 0f, oran));
             altBar.sizeDelta = new Vector2(0f, Mathf.Lerp(100f, 0f, oran));
+            if (duvarOdak != null)
+            {
+                Vector3 donusHedef = eskiHedef != null ? eskiHedef.position : baslangicOdak;
+                duvarOdak.transform.position = Vector3.Lerp(duvarHedef, donusHedef, oran);
+            }
             if (cam != null) cam.Lens.OrthographicSize = Mathf.Lerp(sinematikZoom, eskiZoom, oran);
             yield return null;
         }
+
+        if (cam != null && eskiHedef != null) cam.Target.TrackingTarget = eskiHedef;
 
         Destroy(canvasObj);
         if (duvarOdak != null) Destroy(duvarOdak);

@@ -29,9 +29,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3047321457357031119}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.52, y: -0.04, z: 0}
-  m_LocalScale: {x: 3.5173, y: 3.5173, z: 3.5173}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -74.81, y: 3.4277835, z: 0}
+  m_LocalScale: {x: 4, y: 4, z: 4}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5884914639203090917}
@@ -186,9 +186,11 @@ MonoBehaviour:
   zeminKatmani:
     serializedVersion: 2
     m_Bits: 0
+  varsayilanSolaBakiyor: 0
+  devriyeGezmesin: 0
   gorusMenzili: 5.5
   saldiriMenzili: 1.7
-  saldiriBeklemeSuresi: 1
+  saldiriBeklemeSuresi: 0.8
   saldiriNoktasi: {fileID: 1864509123186677403}
   saldiriAlaniYaricapi: 0.7
   oyuncuKatmani:

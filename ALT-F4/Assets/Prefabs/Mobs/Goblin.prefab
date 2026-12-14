@@ -62,7 +62,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -64.36629, y: 0.63514733, z: 0}
-  m_LocalScale: {x: 3.6363, y: 3.6363, z: 3.6363}
+  m_LocalScale: {x: 4, y: 4, z: 4}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2196668116676998589}
@@ -116,7 +116,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4723107735738678597, guid: c1cdd26cc09ad224884556bc4d8296ae, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -217,6 +217,8 @@ MonoBehaviour:
   zeminKatmani:
     serializedVersion: 2
     m_Bits: 8
+  varsayilanSolaBakiyor: 0
+  devriyeGezmesin: 0
   gorusMenzili: 5.5
   saldiriMenzili: 1.7
   saldiriBeklemeSuresi: 1.2

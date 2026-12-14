@@ -81,12 +81,21 @@ public class BossOlumSinematigi : MonoBehaviour
         drop.transform.localScale = new Vector3(0.6f, 0.6f, 1f);
 
         var sr = drop.AddComponent<SpriteRenderer>();
-        Texture2D tex = new Texture2D(16, 16);
-        Color[] cols = new Color[256];
-        for (int i = 0; i < 256; i++) cols[i] = new Color(0.2f, 0.9f, 1f, 1f);
-        tex.SetPixels(cols);
-        tex.Apply();
-        sr.sprite = Sprite.Create(tex, new Rect(0, 0, 16, 16), new Vector2(0.5f, 0.5f), 16f);
+        Texture2D tex = Resources.Load<Texture2D>("DashSkillIcon");
+        if (tex != null)
+        {
+            float ppu = Mathf.Max(tex.width, tex.height);
+            sr.sprite = Sprite.Create(tex, new Rect(0, 0, tex.width, tex.height), new Vector2(0.5f, 0.5f), ppu);
+        }
+        else
+        {
+            tex = new Texture2D(16, 16);
+            Color[] cols = new Color[256];
+            for (int i = 0; i < 256; i++) cols[i] = new Color(0.2f, 0.9f, 1f, 1f);
+            tex.SetPixels(cols);
+            tex.Apply();
+            sr.sprite = Sprite.Create(tex, new Rect(0, 0, 16, 16), new Vector2(0.5f, 0.5f), 16f);
+        }
         sr.sortingOrder = 10;
 
         var col = drop.AddComponent<CircleCollider2D>();

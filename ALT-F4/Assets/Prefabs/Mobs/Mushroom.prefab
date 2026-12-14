@@ -61,8 +61,8 @@ Transform:
   m_GameObject: {fileID: 6897126329191661374}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -61.88, y: 0.72, z: 0}
-  m_LocalScale: {x: 3.9609306, y: 3.9609306, z: 3.9609306}
+  m_LocalPosition: {x: -36.164036, y: 0.60032535, z: 0}
+  m_LocalScale: {x: 4, y: 4, z: 4}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3572885817362389199}
@@ -116,7 +116,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 6
   m_MaskInteraction: 0
   m_Sprite: {fileID: 4723107735738678597, guid: f8b30c2afe165d645b54d500a9c30862, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -217,6 +217,8 @@ MonoBehaviour:
   zeminKatmani:
     serializedVersion: 2
     m_Bits: 8
+  varsayilanSolaBakiyor: 0
+  devriyeGezmesin: 0
   gorusMenzili: 5
   saldiriMenzili: 1.9
   saldiriBeklemeSuresi: 1.5
@@ -226,6 +228,13 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   ikinciSaldiriVarMi: 1
+  saldiridaSersemlemez: 1
+  kalkanVarMi: 0
+  blokIhtimali: 0.45
+  kalkanSuresi: 2
+  kalkanBeklemeSuresi: 3.5
+  kalkanSonrasiKarsiSaldiri: 1
+  blokRengi: {r: 0.6, g: 0.85, b: 1, a: 1}
   ucanDusmanMi: 0
   dalisHizi: 11
   yukselmeHizi: 5

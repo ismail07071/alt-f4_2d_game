@@ -29,6 +29,8 @@ public class Dusman : MonoBehaviour
     public Transform saldiriNoktasi;
     public float saldiriAlaniYaricapi = 0.7f;
     public LayerMask oyuncuKatmani;
+    public GameObject spellPrefab;
+    public Transform spellSpawnPoint;
     public bool ikinciSaldiriVarMi = false;
     [Tooltip("Düşman saldırı animasyonundayken darbe alırsa saldırısı iptal olmasın")]
     public bool saldiridaSersemlemez = true;
@@ -367,6 +369,21 @@ public class Dusman : MonoBehaviour
     void SaldiriKilidiniAc()
     {
         saldiriyorMu = false;
+    }
+
+    public void BuyuFirlat()
+    {
+        if (olduMu || spellPrefab == null) return;
+        Transform nokta = spellSpawnPoint != null ? spellSpawnPoint : (saldiriNoktasi != null ? saldiriNoktasi : transform);
+        GameObject obj = Instantiate(spellPrefab, nokta.position, Quaternion.identity);
+        var spell = obj.GetComponent<ArchDemonSpell>();
+        if (spell != null)
+        {
+            float yon = transform.localScale.x >= 0f ? 1f : -1f;
+            if (varsayilanSolaBakiyor) yon = -yon;
+            spell.YonAyarla(yon);
+            spell.hasar = kilicHasari;
+        }
     }
 
     public void DusmanVurusunuUygula()
