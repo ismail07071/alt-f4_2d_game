@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
-    [Header("Can ve Dokunulmazl�k Ayarlar�")]
+    [Header("Can ve Dokunulmazlık Ayarları")]
     public int maksimumCan = 100;
     [SerializeField] private int mevcutCan;
     public float dokunulmazlikSuresi = 1f;
@@ -13,39 +13,41 @@ public class PlayerController : MonoBehaviour
     private bool dokunulmazMi = false;
     private float geriSekmeKontrolKilidi = 0f;
 
-    [Header("Hareket ve Z�plama Ayarlar�")]
+    [Header("Hareket ve Zıplama Ayarları")]
     public float hareketHizi = 6f;
     public float ziplamaGucu = 9f;
+    [Tooltip("Rampa bitiminde izin verilen çok hafif yukarı çıkış hızı")]
+    public float rampaCikisHizi = 1.6f;
 
-    [Header("Tepki H�z� ve Havada Kalma Ayarlar�")]
-    [Tooltip("Yere de�meden ka� saniye �nce z�plamaya bas�l�rsa haf�zada tutulsun")]
+    [Header("Tepki Hızı ve Havada Kalma Ayarları")]
+    [Tooltip("Yere değmeden kaç saniye önce zıplamaya basılırsa hafızada tutulsun")]
     public float ziplamaTamponSuresi = 0.15f;
-    [Tooltip("Platform kenar�ndan ayr�ld�ktan sonra ka� saniye daha z�planabilsin")]
+    [Tooltip("Platform kenarından ayrıldıktan sonra kaç saniye daha zıplanabilsin")]
     public float kenarToleransSuresi = 0.1f;
-    [Tooltip("A�a�� d��erken yer�ekimi �arpan� (1 = normal, 3.5 = h�zl� ve tok d����)")]
+    [Tooltip("Aşağı düşerken yerçekimi çarpanı (1 = normal, 3.5 = hızlı ve tok düşüş)")]
     public float dusmeCarpani = 3.5f;
 
-    [Header("Sald�r� ve Hitbox Ayarlar�")]
+    [Header("Saldırı ve Hitbox Ayarları")]
     public Transform saldiriNoktasi;
     public Vector2 saldiriAlaniBoyutu = new Vector2(2.2f, 1.4f);
     public LayerMask dusmanKatmani;
-    [Tooltip("Yerde yap�lan normal sald�r�lar�n verece�i temel hasar")]
+    [Tooltip("Yerde yapılan normal saldırıların vereceği temel hasar")]
     public int normalSaldiriHasari = 25;
-    [Tooltip("Havada yap�lan seri sald�r�lar�n verece�i hasar (daha d���k ve dengeli)")]
+    [Tooltip("Havada yapılan seri saldırıların vereceği hasar (daha düşük ve dengeli)")]
     public int havadaSaldiriHasari = 15;
-    [Tooltip("Yerdeki 2. kombo vuru�unun ekstra hasar bonusu (0 = bonus yok)")]
+    [Tooltip("Yerdeki 2. kombo vuruşunun ekstra hasar bonusu (0 = bonus yok)")]
     public int ikinciKomboEkstraHasar = 5;
-    [Tooltip("2'li kombo bittikten sonra tekrar sald�rmak i�in gereken k�sa bekleme s�resi")]
+    [Tooltip("2'li kombo bittikten sonra tekrar saldırmak için gereken kısa bekleme süresi")]
     public float komboBeklemeSuresi = 0.4f;
 
-    [Header("Havada Sald�r� Ayarlar�")]
+    [Header("Havada Saldırı Ayarları")]
     public bool havadaSaldiriAktif = true;
-    [Tooltip("Havada sald�r�rken animasyonun ka� kat h�zl� oynayaca�� (1 = normal, 1.5 = %50 daha h�zl�)")]
+    [Tooltip("Havada saldırırken animasyonun kaç kat hızlı oynayacağı (1 = normal, 1.5 = %50 daha hızlı)")]
     public float havadaSaldiriAnimHizi = 1.5f;
-    [Tooltip("Havada k�l�� sallarken d���� h�z�n� anl�k frenler (0 = kapal�)")]
+    [Tooltip("Havada kılıç sallarken düşüş hızını anlık frenler (0 = kapalı)")]
     public float havadaSaldiriSekmesi = 0f;
 
-    [Header("Zemin Kontrol� (Ground Check)")]
+    [Header("Zemin Kontrolü (Ground Check)")]
     public Transform zeminKontrolNoktasi;
     public float kontrolYaricapi = 0.2f;
     public LayerMask zeminKatmani;
@@ -66,6 +68,7 @@ public class PlayerController : MonoBehaviour
 
     private float ziplamaTamponSayaci;
     private float kenarToleransSayaci;
+    private float ziplamaKorumaSayaci;
     private bool havadaSaldirdiMi = false;
     private int sonSaldiriHasari;
     private float sonrakiSaldiriZamani = 0f;
@@ -112,6 +115,11 @@ public class PlayerController : MonoBehaviour
             geriSekmeKontrolKilidi -= Time.deltaTime;
         }
 
+        if (ziplamaKorumaSayaci > 0f)
+        {
+            ziplamaKorumaSayaci -= Time.deltaTime;
+        }
+
         // 1. Yatay hareket
         yatayGirdi = 0f;
         if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
@@ -123,7 +131,7 @@ public class PlayerController : MonoBehaviour
             yatayGirdi = 1f;
         }
 
-        // 2. Zemin kontrol�
+        // 2. Zemin kontrolü
         yerdeMi = false;
         if (zeminKontrolNoktasi != null)
         {
@@ -148,7 +156,7 @@ public class PlayerController : MonoBehaviour
             kenarToleransSayaci -= Time.deltaTime;
         }
 
-        // 3. Z�plama Haf�zas� (Jump Buffering) ve Z�plama
+        // 3. Zıplama Hafızası (Jump Buffering) ve Zıplama
         bool ziplamaBasildi = Keyboard.current.spaceKey.wasPressedThisFrame ||
                               Keyboard.current.wKey.wasPressedThisFrame ||
                               Keyboard.current.upArrowKey.wasPressedThisFrame;
@@ -167,6 +175,7 @@ public class PlayerController : MonoBehaviour
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, ziplamaGucu);
             ziplamaTamponSayaci = 0f;
             kenarToleransSayaci = 0f;
+            ziplamaKorumaSayaci = 0.15f;
 
             if (anim != null)
             {
@@ -175,7 +184,7 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // 4. Kombo ve Havada Sald�r�
+        // 4. Kombo ve Havada Saldırı
         bool saldiriBasildi = Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame;
 
         if (saldiriBasildi && anim != null && Time.time >= sonrakiSaldiriZamani)
@@ -207,7 +216,7 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // 5. Y�n �evirme
+        // 5. Yön çevirme
         bool saldiriOynuyorSuAn = false;
         if (anim != null)
         {
@@ -227,7 +236,7 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // 6. Animator parametreleri ve Havada Sald�r� H�z� Kontrol�
+        // 6. Animator parametreleri ve Havada Saldırı Hızı Kontrolü
         if (anim != null)
         {
             anim.SetFloat("Speed", Mathf.Abs(yatayGirdi));
@@ -300,6 +309,12 @@ public class PlayerController : MonoBehaviour
         if (geriSekmeKontrolKilidi <= 0f)
         {
             rb.linearVelocity = new Vector2(yatayGirdi * hareketHizi, rb.linearVelocity.y);
+
+            // Zıplama yapılmıyorsa rampada oluşan yukarı yönlü hızı çok minimal seviyeye sınırla
+            if (yerdeMi && ziplamaKorumaSayaci <= 0f && rb.linearVelocity.y > rampaCikisHizi)
+            {
+                rb.linearVelocity = new Vector2(rb.linearVelocity.x, rampaCikisHizi);
+            }
         }
 
         if (rb.linearVelocity.y < 0f && dusmeCarpani > 1f)
@@ -308,7 +323,7 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-        public void DashAc()
+    public void DashAc()
     {
         dashAktifMi = true;
         StartCoroutine(ParlamaEfekti());
