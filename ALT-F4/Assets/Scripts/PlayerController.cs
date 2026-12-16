@@ -172,6 +172,8 @@ public class PlayerController : MonoBehaviour
 
         if (ziplamaTamponSayaci > 0f && kenarToleransSayaci > 0f && rb.linearVelocity.y <= 1f && geriSekmeKontrolKilidi <= 0f)
         {
+            // Zıplama anında yerçekimini mutlaka geri aç
+            rb.gravityScale = varsayilanGravity;
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, ziplamaGucu);
             ziplamaTamponSayaci = 0f;
             kenarToleransSayaci = 0f;
@@ -300,24 +302,41 @@ public class PlayerController : MonoBehaviour
     void FixedUpdate()
     {
         if (dashYapiyorMu) return;
+
         if (olduMu)
         {
+            rb.gravityScale = varsayilanGravity;
             rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
             return;
         }
 
         if (geriSekmeKontrolKilidi <= 0f)
         {
-            rb.linearVelocity = new Vector2(yatayGirdi * hareketHizi, rb.linearVelocity.y);
-
-            // Zıplama yapılmıyorsa rampada oluşan yukarı yönlü hızı çok minimal seviyeye sınırla
-            if (yerdeMi && ziplamaKorumaSayaci <= 0f && rb.linearVelocity.y > rampaCikisHizi)
+            // Yerdeyken ve hareket tuşuna basılmıyorken (zıplama da yoksa) merdiven/eğimde kaymayı tamamen durdur
+            if (yerdeMi && Mathf.Abs(yatayGirdi) < 0.01f && ziplamaKorumaSayaci <= 0f)
             {
-                rb.linearVelocity = new Vector2(rb.linearVelocity.x, rampaCikisHizi);
+                rb.gravityScale = 0f;
+                rb.linearVelocity = Vector2.zero;
+            }
+            else
+            {
+                rb.gravityScale = varsayilanGravity;
+                rb.linearVelocity = new Vector2(yatayGirdi * hareketHizi, rb.linearVelocity.y);
+
+                // Zıplama yapılmıyorsa rampada oluşan yukarı yönlü hızı çok minimal seviyeye sınırla
+                if (yerdeMi && ziplamaKorumaSayaci <= 0f && rb.linearVelocity.y > rampaCikisHizi)
+                {
+                    rb.linearVelocity = new Vector2(rb.linearVelocity.x, rampaCikisHizi);
+                }
             }
         }
+        else
+        {
+            rb.gravityScale = varsayilanGravity;
+        }
 
-        if (rb.linearVelocity.y < 0f && dusmeCarpani > 1f)
+        // Sadece gerçekten havadayken (!yerdeMi) ekstra düşüş yerçekimi uygula
+        if (!yerdeMi && rb.linearVelocity.y < 0f && dusmeCarpani > 1f)
         {
             rb.linearVelocity += Vector2.up * Physics2D.gravity.y * (dusmeCarpani - 1f) * Time.fixedDeltaTime;
         }
@@ -515,6 +534,7 @@ public class PlayerController : MonoBehaviour
 
         if (!olduMu)
         {
+            rb.gravityScale = varsayilanGravity;
             float sekmeYonu = (transform.position.x >= tehlikeKonumu.x) ? 1f : -1f;
             rb.linearVelocity = new Vector2(sekmeYonu * sekmeGucu, sekmeGucu * 0.6f);
             geriSekmeKontrolKilidi = 0.2f;
