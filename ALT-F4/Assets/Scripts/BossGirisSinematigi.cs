@@ -10,19 +10,70 @@ public class BossGirisSinematigi : MonoBehaviour
     public CinemachineCamera cinemachineKamera;
 
     [Header("Sinematik Ayarları")]
-    public float girisBeklemesi = 2f;
+    public float girisBeklemesi = 1.5f;
     public float barYuksekligi = 110f;
-    public float gecisSuresi = 0.7f;
-    public float beklemeSuresi = 3.2f;
-    public float sinematikZoom = 6.2f;
+    public float gecisSuresi = 0.65f;
+    public float bossBelirmeSuresi = 0.8f;
+    public float beklemeSuresi = 1.8f;
+    public float sinematikZoom = 4.2f;
 
     private bool tetiklendi = false;
+    private SpriteRenderer[] bossRenderers;
+    private Color[] orijinalRenkler;
+    private Collider2D bossCol;
+    private Rigidbody2D bossRb;
+
+    void Start()
+    {
+        if (boss == null)
+        {
+            boss = GetComponentInParent<BossKontrol>();
+        }
+
+        if (boss != null)
+        {
+            boss.enabled = false;
+
+            bossRb = boss.GetComponent<Rigidbody2D>();
+            if (bossRb != null)
+            {
+                bossRb.linearVelocity = Vector2.zero;
+                bossRb.simulated = false;
+            }
+
+            bossCol = boss.GetComponent<Collider2D>();
+            if (bossCol != null) bossCol.enabled = false;
+
+            bossRenderers = boss.GetComponentsInChildren<SpriteRenderer>(true);
+            orijinalRenkler = new Color[bossRenderers.Length];
+            for (int i = 0; i < bossRenderers.Length; i++)
+            {
+                orijinalRenkler[i] = bossRenderers[i].color;
+                Color gizli = orijinalRenkler[i];
+                gizli.a = 0f;
+                bossRenderers[i].color = gizli;
+                bossRenderers[i].enabled = false;
+            }
+        }
+        else
+        {
+            Debug.LogWarning("BossGirisSinematigi: Boss referansı atanmamış!");
+        }
+    }
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (tetiklendi || !other.CompareTag("Player")) return;
+        if (tetiklendi) return;
+
+        PlayerController oyuncu = other.CompareTag("Player")
+            ? other.GetComponent<PlayerController>()
+            : other.GetComponentInParent<PlayerController>();
+
+        if (oyuncu == null && !other.CompareTag("Player")) return;
+
         tetiklendi = true;
-        StartCoroutine(SinematikSekansi(other.GetComponent<PlayerController>()));
+        Debug.Log("Boss arena girişi tetiklendi, sinematik başlıyor...");
+        StartCoroutine(SinematikSekansi(oyuncu));
     }
 
     IEnumerator SinematikSekansi(PlayerController oyuncu)
@@ -32,6 +83,7 @@ public class BossGirisSinematigi : MonoBehaviour
             yield return new WaitForSeconds(girisBeklemesi);
         }
 
+        // Oyuncuyu sinematik boyunca durdur
         if (oyuncu != null)
         {
             oyuncu.enabled = false;
@@ -41,21 +93,7 @@ public class BossGirisSinematigi : MonoBehaviour
             if (anim != null) anim.SetFloat("Speed", 0f);
         }
 
-        if (boss != null)
-        {
-            boss.gameObject.SetActive(true);
-            boss.enabled = false;
-            var bRb = boss.GetComponent<Rigidbody2D>();
-            if (bRb != null) bRb.linearVelocity = Vector2.zero;
-            var bAnim = boss.GetComponentInChildren<Animator>();
-            if (bAnim != null)
-            {
-                bAnim.SetFloat("Speed", 0f);
-                bAnim.SetTrigger("Cast");
-            }
-        }
-
-        // Letterbox UI oluştur
+        // Sinematik siyah barları (Letterbox) oluştur
         GameObject canvasObj = new GameObject("SinematikLetterboxCanvas");
         Canvas canvas = canvasObj.AddComponent<Canvas>();
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
@@ -66,13 +104,13 @@ public class BossGirisSinematigi : MonoBehaviour
         RectTransform altBar = BarOlustur(canvasObj.transform, "AltBar", false);
 
         Transform eskiHedef = cinemachineKamera != null ? cinemachineKamera.Target.TrackingTarget : null;
-        float eskiZoom = cinemachineKamera != null ? cinemachineKamera.Lens.OrthographicSize : 6f;
+        float eskiZoom = cinemachineKamera != null ? cinemachineKamera.Lens.OrthographicSize : 4.8f;
 
         GameObject ortaHedefObj = null;
         if (cinemachineKamera != null && boss != null && oyuncu != null)
         {
             ortaHedefObj = new GameObject("SinematikKameraHedefi");
-            ortaHedefObj.transform.position = Vector3.Lerp(oyuncu.transform.position, boss.transform.position, 0.5f);
+            ortaHedefObj.transform.position = Vector3.Lerp(oyuncu.transform.position, boss.transform.position, 0.55f);
             cinemachineKamera.Target.TrackingTarget = ortaHedefObj.transform;
         }
         else if (cinemachineKamera != null && boss != null)
@@ -80,7 +118,7 @@ public class BossGirisSinematigi : MonoBehaviour
             cinemachineKamera.Target.TrackingTarget = boss.transform;
         }
 
-        // Ekranı daralt ve yakınlaştır
+        // 1. Ekranı daralt ve kamerayı yaklaştır
         float t = 0f;
         while (t < gecisSuresi)
         {
@@ -95,14 +133,67 @@ public class BossGirisSinematigi : MonoBehaviour
             yield return null;
         }
 
+        // 2. Boss'u görünmezlikten aniden/efektli şekilde sahneye çıkar
+        if (boss != null)
+        {
+            if (bossRb != null)
+            {
+                bossRb.simulated = true;
+                bossRb.linearVelocity = Vector2.zero;
+            }
+
+            if (bossRenderers != null)
+            {
+                for (int i = 0; i < bossRenderers.Length; i++)
+                {
+                    bossRenderers[i].enabled = true;
+                }
+            }
+
+            var bAnim = boss.GetComponentInChildren<Animator>();
+            if (bAnim != null)
+            {
+                bAnim.SetFloat("Speed", 0f);
+                bAnim.SetTrigger("Cast");
+            }
+
+            float belirmeT = 0f;
+            float sure = Mathf.Max(0.05f, bossBelirmeSuresi);
+            while (belirmeT < sure)
+            {
+                belirmeT += Time.deltaTime;
+                float alfaOrani = Mathf.SmoothStep(0f, 1f, belirmeT / sure);
+                if (bossRenderers != null)
+                {
+                    for (int i = 0; i < bossRenderers.Length; i++)
+                    {
+                        Color c = orijinalRenkler[i];
+                        c.a = Mathf.Lerp(0f, orijinalRenkler[i].a, alfaOrani);
+                        bossRenderers[i].color = c;
+                    }
+                }
+                yield return null;
+            }
+
+            if (bossRenderers != null)
+            {
+                for (int i = 0; i < bossRenderers.Length; i++)
+                {
+                    bossRenderers[i].color = orijinalRenkler[i];
+                }
+            }
+
+            if (bossCol != null) bossCol.enabled = true;
+        }
+
         yield return new WaitForSeconds(beklemeSuresi);
 
+        // 3. Kamerayı tekrar oyuncuya döndür
         if (cinemachineKamera != null && eskiHedef != null)
         {
             cinemachineKamera.Target.TrackingTarget = eskiHedef;
         }
 
-        // Ekranı aç ve normal zoom'a dön
         t = 0f;
         while (t < gecisSuresi)
         {
@@ -120,9 +211,11 @@ public class BossGirisSinematigi : MonoBehaviour
         Destroy(canvasObj);
         if (ortaHedefObj != null) Destroy(ortaHedefObj);
 
+        // 4. Kontrolü geri ver ve savaşı başlat
         if (oyuncu != null) oyuncu.enabled = true;
         if (boss != null) boss.enabled = true;
-        gameObject.SetActive(false);
+
+        Destroy(this);
     }
 
     RectTransform BarOlustur(Transform parent, string isim, bool ustMu)
