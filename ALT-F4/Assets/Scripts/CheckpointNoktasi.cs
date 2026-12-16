@@ -1,0 +1,174 @@
+using System.Collections;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+public class CheckpointNoktasi : MonoBehaviour
+{
+    [Header("Doğuş Noktası Ayarları")]
+    [Tooltip("Varsa Hierarchy'deki BaslangicNoktasi objesini buraya sürükle (boş bırakırsan otomatik arar)")]
+    public Transform baslangicNoktasiObjesi;
+
+    [Tooltip("Karakterin tam olarak nerede doğacağını belirler (boş bırakırsan tabelanın konumu kullanılır)")]
+    public Transform ozelDogusKonumu;
+
+    [Header("Görsel Geri Bildirim")]
+    public bool yaziGoster = true;
+    public string bildirimMetni = "Checkpoint Kaydedildi";
+    public Color aktifTabelaRengi = new Color(0.75f, 1f, 0.85f, 1f);
+
+    private static bool checkpointAktif = false;
+    private static string kayitliSahneAdi = "";
+    private static Vector3 kayitliDogusKonumu;
+    private static bool oyunIcindenYenidenYukleniyor = false;
+
+    private bool buTabelaTetiklendi = false;
+    private SpriteRenderer sr;
+
+    // Unity Editör'de Play tuşuna her bastığında veya oyun ilk açıldığında hafızayı sıfırlar
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void EditordePlayBaslayincaSifirla()
+    {
+        checkpointAktif = false;
+        kayitliSahneAdi = "";
+        kayitliDogusKonumu = Vector3.zero;
+        oyunIcindenYenidenYukleniyor = false;
+    }
+
+    void Awake()
+    {
+        sr = GetComponent<SpriteRenderer>();
+
+        if (baslangicNoktasiObjesi == null)
+        {
+            GameObject bulunan = GameObject.Find("BaslangicNoktasi");
+            if (bulunan != null) baslangicNoktasiObjesi = bulunan.transform;
+        }
+    }
+
+    void Start()
+    {
+        string aktifSahne = SceneManager.GetActiveScene().name;
+
+        // Yalnızca karakter öldükten sonra sahne yeniden yüklendiyse checkpoint'te başlat
+        if (checkpointAktif && kayitliSahneAdi == aktifSahne)
+        {
+            buTabelaTetiklendi = true;
+            if (sr != null) sr.color = aktifTabelaRengi;
+
+            if (baslangicNoktasiObjesi != null)
+            {
+                baslangicNoktasiObjesi.position = kayitliDogusKonumu;
+            }
+
+            GameObject player = GameObject.FindGameObjectWithTag("Player");
+            if (player != null)
+            {
+                player.transform.position = new Vector3(
+                    kayitliDogusKonumu.x,
+                    kayitliDogusKonumu.y,
+                    player.transform.position.z
+                );
+
+                Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
+                if (rb != null) rb.linearVelocity = Vector2.zero;
+            }
+        }
+    }
+
+    void OnTriggerEnter2D(Collider2D diger)
+    {
+        if (buTabelaTetiklendi || !diger.CompareTag("Player")) return;
+
+        buTabelaTetiklendi = true;
+        checkpointAktif = true;
+        kayitliSahneAdi = SceneManager.GetActiveScene().name;
+        kayitliDogusKonumu = ozelDogusKonumu != null
+            ? ozelDogusKonumu.position
+            : transform.position + new Vector3(0f, 0.3f, 0f);
+
+        if (baslangicNoktasiObjesi != null)
+        {
+            baslangicNoktasiObjesi.position = kayitliDogusKonumu;
+        }
+
+        if (sr != null)
+        {
+            sr.color = aktifTabelaRengi;
+        }
+
+        if (yaziGoster)
+        {
+            StartCoroutine(BildirimGoster());
+        }
+    }
+
+    // UI'daki "Yeniden Başlat" veya "Ana Menü" butonlarının OnClick() olayına bu fonksiyonu bağlayabilirsin
+    public void BolumuSifirlaVeYenidenBaslat()
+    {
+        CheckpointSifirla();
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
+    public static void CheckpointSifirla()
+    {
+        checkpointAktif = false;
+        kayitliSahneAdi = "";
+        kayitliDogusKonumu = Vector3.zero;
+    }
+
+    IEnumerator BildirimGoster()
+    {
+        GameObject canvasObj = new GameObject("CheckpointCanvas");
+        Canvas canvas = canvasObj.AddComponent<Canvas>();
+        canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+        canvas.sortingOrder = 120;
+
+        CanvasScaler scaler = canvasObj.AddComponent<CanvasScaler>();
+        scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+        scaler.referenceResolution = new Vector2(1920, 1080);
+
+        CanvasGroup grup = canvasObj.AddComponent<CanvasGroup>();
+        grup.alpha = 0f;
+
+        GameObject yaziObj = new GameObject("CheckpointYazi");
+        yaziObj.transform.SetParent(canvasObj.transform, false);
+
+        Text txt = yaziObj.AddComponent<Text>();
+        txt.text = bildirimMetni;
+        txt.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        txt.fontSize = 32;
+        txt.fontStyle = FontStyle.Bold;
+        txt.alignment = TextAnchor.MiddleCenter;
+        txt.color = new Color(0.65f, 1f, 0.75f, 1f);
+
+        Shadow golge = yaziObj.AddComponent<Shadow>();
+        golge.effectColor = new Color(0f, 0f, 0f, 0.85f);
+        golge.effectDistance = new Vector2(2f, -2f);
+
+        RectTransform rt = txt.GetComponent<RectTransform>();
+        rt.sizeDelta = new Vector2(800, 80);
+        rt.anchoredPosition = new Vector2(0f, 220f);
+
+        float t = 0f;
+        while (t < 0.35f)
+        {
+            t += Time.deltaTime;
+            grup.alpha = Mathf.Clamp01(t / 0.35f);
+            yield return null;
+        }
+
+        yield return new WaitForSeconds(1.4f);
+
+        t = 0f;
+        while (t < 0.5f)
+        {
+            t += Time.deltaTime;
+            grup.alpha = 1f - Mathf.Clamp01(t / 0.5f);
+            yield return null;
+        }
+
+        Destroy(canvasObj);
+    }
+}
