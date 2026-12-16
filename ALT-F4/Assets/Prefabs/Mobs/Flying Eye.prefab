@@ -196,6 +196,8 @@ MonoBehaviour:
   oyuncuKatmani:
     serializedVersion: 2
     m_Bits: 128
+  spellPrefab: {fileID: 0}
+  spellSpawnPoint: {fileID: 0}
   ikinciSaldiriVarMi: 1
   saldiridaSersemlemez: 1
   kalkanVarMi: 0
@@ -209,7 +211,7 @@ MonoBehaviour:
   yukselmeHizi: 10
   maxDikeyAlgilama: 2.5
   dalisSaldiriMesafesi: 1.4
-  kilicHasari: 20
+  kilicHasari: 15
   temasHasari: 10
   geriSekmeGucu: 6
   hasarRengi: {r: 1, g: 0, b: 0, a: 1}
