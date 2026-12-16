@@ -38,16 +38,22 @@ public class BossKontrol : MonoBehaviour
     [Tooltip("Büyünün oyuncunun ne kadar yukarısında oluşacağı")]
     public float buyuYukseklikOfseti = 1.4f;
 
-    [Header("Işınlanma (Teleport) ve Arena Sınırları")]
+    [Header("Işınlanma (Teleport) ve Sabit Arena Sınırları")]
     public bool isinlanmaVarMi = true;
     public float isinlanmaBeklemeSuresi = 12f;
     [Range(0.05f, 1f)] public float isinlanmaIhtimali = 0.35f;
     public float isinlanmaGecikmesi = 0.85f;
     [Range(0.2f, 1f)] public float isinlanmaAnimHizi = 0.45f;
-    [Tooltip("Boss'un başlangıç noktasından sola en fazla kaç birim ışınlanabileceği")]
+    [Tooltip("Arenanın sol duvarının içindeki sabit sınır objesi (Atanırsa Boss'un konumundan bağımsız çalışır)")]
+    public Transform solSinirNoktasi;
+    [Tooltip("Arenanın sağ duvarının içindeki sabit sınır objesi (Atanırsa Boss'un konumundan bağımsız çalışır)")]
+    public Transform sagSinirNoktasi;
+    [Tooltip("Sınır objesi atanmadıysa başlangıç konumundan sola fallback mesafesi")]
     public float solAlanGenisligi = 5.5f;
-    [Tooltip("Boss'un başlangıç noktasından sağa en fazla kaç birim ışınlanabileceği")]
+    [Tooltip("Sınır objesi atanmadıysa başlangıç konumundan sağa fallback mesafesi")]
     public float sagAlanGenisligi = 5.5f;
+    [Tooltip("Boss'un gövdesinin duvarın içine girmemesi için sınır çizgisinden içeride bırakılacak güvenlik payı")]
+    public float duvarGuvenlikPayi = 0.8f;
 
     [Header("Hasar Ayarları")]
     public int kilicHasari = 25;
@@ -119,6 +125,33 @@ public class BossKontrol : MonoBehaviour
         }
     }
 
+    void ArenaSinirlariniGetir(out float minX, out float maxX)
+    {
+        float hamSol = solSinirNoktasi != null
+            ? solSinirNoktasi.position.x
+            : (Application.isPlaying ? baslangicNoktasi.x : transform.position.x) - solAlanGenisligi;
+
+        float hamSag = sagSinirNoktasi != null
+            ? sagSinirNoktasi.position.x
+            : (Application.isPlaying ? baslangicNoktasi.x : transform.position.x) + sagAlanGenisligi;
+
+        if (hamSol > hamSag)
+        {
+            float gecici = hamSol;
+            hamSol = hamSag;
+            hamSag = gecici;
+        }
+
+        minX = hamSol + duvarGuvenlikPayi;
+        maxX = hamSag - duvarGuvenlikPayi;
+        if (minX > maxX)
+        {
+            float orta = (hamSol + hamSag) * 0.5f;
+            minX = orta;
+            maxX = orta;
+        }
+    }
+
     void Update()
     {
         if (olduMu || isinlaniyorMu || buyuYapiyorMu) return;
@@ -132,7 +165,7 @@ public class BossKontrol : MonoBehaviour
 
         if (oyuncuHayatta && mesafe <= gorusMenzili && dikeyFark < 2.5f)
         {
-            // 1. Nadir ışınlanma kontrolü (Arenanın oyuncuya en uzak ucuna kaçar)
+            // 1. Nadir ışınlanma kontrolü (Mutlak arena sınırları içinde kalır)
             if (isinlanmaVarMi && !saldiriyorMu
                 && Time.time >= sonIsinlanmaZamani + isinlanmaBeklemeSuresi
                 && Time.time >= sonrakiIsinlanmaKontrolZamani)
@@ -224,15 +257,13 @@ public class BossKontrol : MonoBehaviour
 
         if (!olduMu && oyuncuHedef != null)
         {
-            float minX = baslangicNoktasi.x - solAlanGenisligi;
-            float maxX = baslangicNoktasi.x + sagAlanGenisligi;
+            ArenaSinirlariniGetir(out float minX, out float maxX);
             float oyuncuX = oyuncuCollider != null ? oyuncuCollider.bounds.center.x : oyuncuHedef.position.x;
 
             float minMesafe = saldiriMenzili + 1.5f;
             float maxMesafe = Mathf.Max(minMesafe + 0.5f, Mathf.Min(gorusMenzili - 2f, 8.5f));
             float secilenMesafe = Random.Range(minMesafe, maxMesafe);
 
-            // %50 sol, %50 sağ taraf seçimi
             bool solaIsinlan = Random.value < 0.5f;
             float[] yonler = solaIsinlan ? new float[] { -1f, 1f } : new float[] { 1f, -1f };
 
@@ -240,20 +271,31 @@ public class BossKontrol : MonoBehaviour
             {
                 float hedefX = Mathf.Clamp(oyuncuX + (yon * secilenMesafe), minX, maxX);
 
-                // Seçilen tarafta oyuncudan yeterince uzakta yer yoksa diğer tarafı dene
+                // Seçilen tarafta oyuncudan yeterince uzakta alan yoksa diğer tarafı dene
                 if (Mathf.Abs(hedefX - oyuncuX) < 2.2f) continue;
 
-                float merkezdenYon = (hedefX >= baslangicNoktasi.x) ? 1f : -1f;
-                float merkezdenMesafe = Mathf.Abs(hedefX - baslangicNoktasi.x);
-                RaycastHit2D duvarEngeli = Physics2D.Raycast(baslangicNoktasi, Vector2.right * merkezdenYon, merkezdenMesafe, zeminKatmani);
-                if (duvarEngeli.collider != null)
+                // Bulunduğu konumdan hedefe duvar kontrolü (ek güvenlik)
+                float fark = hedefX - transform.position.x;
+                if (Mathf.Abs(fark) > 0.1f)
                 {
-                    hedefX = duvarEngeli.point.x - (merkezdenYon * 1.2f);
+                    Vector2 rayYonu = fark > 0f ? Vector2.right : Vector2.left;
+                    RaycastHit2D duvarEngeli = Physics2D.Raycast(transform.position, rayYonu, Mathf.Abs(fark), zeminKatmani);
+                    if (duvarEngeli.collider != null)
+                    {
+                        hedefX = Mathf.Clamp(duvarEngeli.point.x - (rayYonu.x * duvarGuvenlikPayi), minX, maxX);
+                    }
                 }
 
                 if (Mathf.Abs(hedefX - oyuncuX) < 2.2f) continue;
 
                 Vector2 adayKonum = new Vector2(hedefX, transform.position.y);
+
+                // 1) Hedef noktada duvarın/engelin içine gömülmüyor mu?
+                Vector2 kontrolBoyutu = kendiCollider != null ? (Vector2)kendiCollider.bounds.size * 0.85f : new Vector2(0.8f, 1.8f);
+                Collider2D icerdeEngel = Physics2D.OverlapBox(adayKonum, kontrolBoyutu, 0f, zeminKatmani);
+                if (icerdeEngel != null) continue;
+
+                // 2) Altında basabileceği sağlam zemin var mı?
                 RaycastHit2D altZemin = Physics2D.Raycast(adayKonum, Vector2.down, 3f, zeminKatmani);
                 if (altZemin.collider != null)
                 {
@@ -272,7 +314,6 @@ public class BossKontrol : MonoBehaviour
         }
 
         isinlaniyorMu = false;
-        // Uzak uca ışınlandıktan hemen sonra büyü atabilmesi için bekleme süresini sıfırla
         sonBuyuZamani = Time.time - buyuBeklemeSuresi;
     }
 
@@ -298,7 +339,6 @@ public class BossKontrol : MonoBehaviour
                 ? (oyuncuCollider != null ? oyuncuCollider.bounds.center.x : oyuncuHedef.position.x)
                 : transform.position.x;
 
-            // Spell sprite'ı hücre içinde -0.03 birim sola kayık olduğu için görselin tam oyuncuya denk gelmesini sağla
             hedefX += 0.03f * buyuPrefab.transform.localScale.x;
 
             float oyuncuTabanY = oyuncuHedef != null
@@ -564,10 +604,10 @@ public class BossKontrol : MonoBehaviour
         Vector3 bakisYonu = sagaBakiyor ? Vector3.right : Vector3.left;
         Gizmos.DrawLine(transform.position, transform.position + bakisYonu * duvarKontrolMesafesi);
 
-        Vector3 merkez = Application.isPlaying ? (Vector3)baslangicNoktasi : transform.position;
+        ArenaSinirlariniGetir(out float minX, out float maxX);
         Gizmos.color = Color.cyan;
-        Vector3 solSinir = merkez + Vector3.left * solAlanGenisligi;
-        Vector3 sagSinir = merkez + Vector3.right * sagAlanGenisligi;
+        Vector3 solSinir = new Vector3(minX, transform.position.y, transform.position.z);
+        Vector3 sagSinir = new Vector3(maxX, transform.position.y, transform.position.z);
         Gizmos.DrawLine(solSinir + Vector3.down * 2f, solSinir + Vector3.up * 3f);
         Gizmos.DrawLine(sagSinir + Vector3.down * 2f, sagSinir + Vector3.up * 3f);
         Gizmos.DrawLine(solSinir, sagSinir);

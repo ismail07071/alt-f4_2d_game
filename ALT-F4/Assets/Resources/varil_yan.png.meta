@@ -1,0 +1,1029 @@
+fileFormatVersion: 2
+guid: 2a6ab2795d7e5bd4b9eebb7e2edc6021
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6893981297723851723
+    second: varil_yan_0
+  - first:
+      213: -4118766378102194697
+    second: varil_yan_1
+  - first:
+      213: -4370179784198307754
+    second: varil_yan_2
+  - first:
+      213: -5842557857968434354
+    second: varil_yan_3
+  - first:
+      213: 1555165849797147142
+    second: varil_yan_4
+  - first:
+      213: -185631869099230100
+    second: varil_yan_5
+  - first:
+      213: -8649710554040548131
+    second: varil_yan_6
+  - first:
+      213: -310370012858705163
+    second: varil_yan_7
+  - first:
+      213: 3229683831406147688
+    second: varil_yan_8
+  - first:
+      213: -1814671411266573582
+    second: varil_yan_9
+  - first:
+      213: 3158089281488191602
+    second: varil_yan_10
+  - first:
+      213: -3699345905438348918
+    second: varil_yan_11
+  - first:
+      213: 2503786034488661134
+    second: varil_yan_12
+  - first:
+      213: -8438051051856176452
+    second: varil_yan_13
+  - first:
+      213: -5273452221449026452
+    second: varil_yan_14
+  - first:
+      213: 3148980687868231166
+    second: varil_yan_15
+  - first:
+      213: 7811838519946652393
+    second: varil_yan_16
+  - first:
+      213: -8102535669120988907
+    second: varil_yan_17
+  - first:
+      213: -3013333832418869987
+    second: varil_yan_18
+  - first:
+      213: -8619876652978275068
+    second: varil_yan_19
+  - first:
+      213: 905182882954287956
+    second: varil_yan_20
+  - first:
+      213: -6154594905804701844
+    second: varil_yan_21
+  - first:
+      213: 6764642964863769438
+    second: varil_yan_22
+  - first:
+      213: 328466904881929667
+    second: varil_yan_23
+  - first:
+      213: 9173535707272820720
+    second: varil_yan_24
+  - first:
+      213: 5938121965701720062
+    second: varil_yan_25
+  - first:
+      213: -5498214238373371487
+    second: varil_yan_26
+  - first:
+      213: -3999081618376101095
+    second: varil_yan_27
+  - first:
+      213: 7774493897121391057
+    second: varil_yan_28
+  - first:
+      213: 2361652569952556273
+    second: varil_yan_29
+  - first:
+      213: 5676396539966545029
+    second: varil_yan_30
+  - first:
+      213: 7990070588476057189
+    second: varil_yan_31
+  - first:
+      213: -7381547640817015915
+    second: varil_yan_32
+  - first:
+      213: 3125204184975623141
+    second: varil_yan_33
+  - first:
+      213: 8011393590136970637
+    second: varil_yan_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: varil_yan_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2046
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53cbbfc1988a350a0800000000000000
+      internalID: -6893981297723851723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_1
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2005
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd75602dc337d6c0800000000000000
+      internalID: -4118766378102194697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_2
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 2022
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6504446f3a00a53c0800000000000000
+      internalID: -4370179784198307754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_3
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 2013
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43df1855901beea0800000000000000
+      internalID: -5842557857968434354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_4
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 2040
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a3afbc91f059510800000000000000
+      internalID: 1555165849797147142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_5
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 2036
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c395f6cc08c6df0800000000000000
+      internalID: -185631869099230100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_6
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 2016
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd44778441e06f780800000000000000
+      internalID: -8649710554040548131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_7
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2041
+        width: 30
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa9f922e1851bbf0800000000000000
+      internalID: -310370012858705163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_8
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1954
+        width: 52
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86839c3455422dc20800000000000000
+      internalID: 3229683831406147688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_9
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2039
+        width: 73
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa266b47fdf0d6e0800000000000000
+      internalID: -1814671411266573582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_10
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 2040
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27082102879c3db20800000000000000
+      internalID: 3158089281488191602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_11
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 2019
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a892d0dbf7849acc0800000000000000
+      internalID: -3699345905438348918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_12
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 2033
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84d74bf12c3fb220800000000000000
+      internalID: 2503786034488661134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_13
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 2021
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba5089664506ea80800000000000000
+      internalID: -8438051051856176452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_14
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 2026
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c644980052fe0d6b0800000000000000
+      internalID: -5273452221449026452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_15
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 2009
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd73f8604d63bb20800000000000000
+      internalID: 3148980687868231166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_16
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 2021
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea2228beb9396c60800000000000000
+      internalID: 7811838519946652393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_17
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 2009
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5198c1eecb20e8f80800000000000000
+      internalID: -8102535669120988907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_18
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 2018
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1db10148dc7e26d0800000000000000
+      internalID: -3013333832418869987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_19
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 2018
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40dfb8baadb006880800000000000000
+      internalID: -8619876652978275068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_20
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1881
+        width: 74
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b1143490bdf8c00800000000000000
+      internalID: 905182882954287956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_21
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1996
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ff417aa8c769aa0800000000000000
+      internalID: -6154594905804701844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_22
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1994
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bdc099fe6d0ed50800000000000000
+      internalID: 6764642964863769438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_23
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1983
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd95f1e8e2fe8400800000000000000
+      internalID: 328466904881929667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_24
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1974
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7bb5e4f12fe4f70800000000000000
+      internalID: 9173535707272820720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_25
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1929
+        width: 60
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7689e5772786250800000000000000
+      internalID: 5938121965701720062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_26
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1993
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1a2cee74b62b3b0800000000000000
+      internalID: -5498214238373371487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_27
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1985
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913f5e4c4786088c0800000000000000
+      internalID: -3999081618376101095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_28
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1953
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1ec56220d84eb60800000000000000
+      internalID: 7774493897121391057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_29
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 2002
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f419e2ff7646c020800000000000000
+      internalID: 2361652569952556273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_30
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1977
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c56f8049c96ce40800000000000000
+      internalID: 5676396539966545029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_31
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1937
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5666964fdde62ee60800000000000000
+      internalID: 7990070588476057189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_32
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1949
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593aa70a7897f8990800000000000000
+      internalID: -7381547640817015915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_33
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1943
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e34900f5a4fe5b20800000000000000
+      internalID: 3125204184975623141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: varil_yan_34
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1849
+        width: 59
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d94f726003e2f60800000000000000
+      internalID: 8011393590136970637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      varil_yan_0: -6893981297723851723
+      varil_yan_1: -4118766378102194697
+      varil_yan_10: 3158089281488191602
+      varil_yan_11: -3699345905438348918
+      varil_yan_12: 2503786034488661134
+      varil_yan_13: -8438051051856176452
+      varil_yan_14: -5273452221449026452
+      varil_yan_15: 3148980687868231166
+      varil_yan_16: 7811838519946652393
+      varil_yan_17: -8102535669120988907
+      varil_yan_18: -3013333832418869987
+      varil_yan_19: -8619876652978275068
+      varil_yan_2: -4370179784198307754
+      varil_yan_20: 905182882954287956
+      varil_yan_21: -6154594905804701844
+      varil_yan_22: 6764642964863769438
+      varil_yan_23: 328466904881929667
+      varil_yan_24: 9173535707272820720
+      varil_yan_25: 5938121965701720062
+      varil_yan_26: -5498214238373371487
+      varil_yan_27: -3999081618376101095
+      varil_yan_28: 7774493897121391057
+      varil_yan_29: 2361652569952556273
+      varil_yan_3: -5842557857968434354
+      varil_yan_30: 5676396539966545029
+      varil_yan_31: 7990070588476057189
+      varil_yan_32: -7381547640817015915
+      varil_yan_33: 3125204184975623141
+      varil_yan_34: 8011393590136970637
+      varil_yan_4: 1555165849797147142
+      varil_yan_5: -185631869099230100
+      varil_yan_6: -8649710554040548131
+      varil_yan_7: -310370012858705163
+      varil_yan_8: 3229683831406147688
+      varil_yan_9: -1814671411266573582
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

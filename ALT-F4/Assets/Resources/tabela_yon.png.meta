@@ -1,0 +1,7737 @@
+fileFormatVersion: 2
+guid: 3e337b387d23a38418d23c79993d46db
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4581385808443458005
+    second: tabela_yon_0
+  - first:
+      213: -7177969075104650597
+    second: tabela_yon_1
+  - first:
+      213: -1891925529313192297
+    second: tabela_yon_2
+  - first:
+      213: -1395520222870851718
+    second: tabela_yon_3
+  - first:
+      213: -2500068829890913672
+    second: tabela_yon_4
+  - first:
+      213: -6532776185359673442
+    second: tabela_yon_5
+  - first:
+      213: 3982169150747034900
+    second: tabela_yon_6
+  - first:
+      213: -4351455403180387397
+    second: tabela_yon_7
+  - first:
+      213: 259134226737347294
+    second: tabela_yon_8
+  - first:
+      213: 7382763449589856728
+    second: tabela_yon_9
+  - first:
+      213: -8700230244541020885
+    second: tabela_yon_10
+  - first:
+      213: 1346432422063096650
+    second: tabela_yon_11
+  - first:
+      213: 4932367682907102438
+    second: tabela_yon_12
+  - first:
+      213: -1250732071939647193
+    second: tabela_yon_13
+  - first:
+      213: -2350654699372719248
+    second: tabela_yon_14
+  - first:
+      213: 2206336186327446671
+    second: tabela_yon_15
+  - first:
+      213: 2492606169340056493
+    second: tabela_yon_16
+  - first:
+      213: -8413391266764392813
+    second: tabela_yon_17
+  - first:
+      213: 7046365733813870
+    second: tabela_yon_18
+  - first:
+      213: -3398886188558850556
+    second: tabela_yon_19
+  - first:
+      213: -150314430332292387
+    second: tabela_yon_20
+  - first:
+      213: 8094493258017361337
+    second: tabela_yon_21
+  - first:
+      213: 3464655976111631189
+    second: tabela_yon_22
+  - first:
+      213: 8615596626605970753
+    second: tabela_yon_23
+  - first:
+      213: -7947839208844709970
+    second: tabela_yon_24
+  - first:
+      213: 7012957441249029959
+    second: tabela_yon_25
+  - first:
+      213: 4722353733869343026
+    second: tabela_yon_26
+  - first:
+      213: 335464104196849052
+    second: tabela_yon_27
+  - first:
+      213: 2138083912893705316
+    second: tabela_yon_28
+  - first:
+      213: 5376475202635347568
+    second: tabela_yon_29
+  - first:
+      213: -3087289431609421450
+    second: tabela_yon_30
+  - first:
+      213: 2889168459139957469
+    second: tabela_yon_31
+  - first:
+      213: 8340733900112993371
+    second: tabela_yon_32
+  - first:
+      213: -1105160905890797611
+    second: tabela_yon_33
+  - first:
+      213: -872306275183133585
+    second: tabela_yon_34
+  - first:
+      213: 6114691063316923938
+    second: tabela_yon_35
+  - first:
+      213: -2247228116271345233
+    second: tabela_yon_36
+  - first:
+      213: -5890388777116777879
+    second: tabela_yon_37
+  - first:
+      213: 7235260541659603219
+    second: tabela_yon_38
+  - first:
+      213: -7271998943346421054
+    second: tabela_yon_39
+  - first:
+      213: 2591824329225784906
+    second: tabela_yon_40
+  - first:
+      213: 8352368067511806572
+    second: tabela_yon_41
+  - first:
+      213: 2676368539383900704
+    second: tabela_yon_42
+  - first:
+      213: -2193338062311179127
+    second: tabela_yon_43
+  - first:
+      213: -8782336667631920449
+    second: tabela_yon_44
+  - first:
+      213: -4936792721110050566
+    second: tabela_yon_45
+  - first:
+      213: -7514279430150640166
+    second: tabela_yon_46
+  - first:
+      213: 3707705448364445911
+    second: tabela_yon_47
+  - first:
+      213: -461137558272824395
+    second: tabela_yon_48
+  - first:
+      213: 8834457908699454028
+    second: tabela_yon_49
+  - first:
+      213: -8396142342568334492
+    second: tabela_yon_50
+  - first:
+      213: 107622373365888968
+    second: tabela_yon_51
+  - first:
+      213: -308389979887648591
+    second: tabela_yon_52
+  - first:
+      213: 7418459696164717037
+    second: tabela_yon_53
+  - first:
+      213: -4673585214795648743
+    second: tabela_yon_54
+  - first:
+      213: -4510836144903562307
+    second: tabela_yon_55
+  - first:
+      213: 1593190552288362189
+    second: tabela_yon_56
+  - first:
+      213: -7919190972219192635
+    second: tabela_yon_57
+  - first:
+      213: -7860762074096052241
+    second: tabela_yon_58
+  - first:
+      213: -7247744798570491549
+    second: tabela_yon_59
+  - first:
+      213: 8028053458730158116
+    second: tabela_yon_60
+  - first:
+      213: 5447530217571317563
+    second: tabela_yon_61
+  - first:
+      213: 6690102336231342760
+    second: tabela_yon_62
+  - first:
+      213: -6914496965753807922
+    second: tabela_yon_63
+  - first:
+      213: -8283377008789522015
+    second: tabela_yon_64
+  - first:
+      213: -987235608691210982
+    second: tabela_yon_65
+  - first:
+      213: 5644041462887983709
+    second: tabela_yon_66
+  - first:
+      213: 8746177798849380614
+    second: tabela_yon_67
+  - first:
+      213: -4865788674810763925
+    second: tabela_yon_68
+  - first:
+      213: 1362497561362604779
+    second: tabela_yon_69
+  - first:
+      213: -4922107920922350782
+    second: tabela_yon_70
+  - first:
+      213: 6271601653481434904
+    second: tabela_yon_71
+  - first:
+      213: 4683794170354864613
+    second: tabela_yon_72
+  - first:
+      213: -4274869152795351657
+    second: tabela_yon_73
+  - first:
+      213: 8439956780424364930
+    second: tabela_yon_74
+  - first:
+      213: 5543040555987339469
+    second: tabela_yon_75
+  - first:
+      213: 4744104260290322048
+    second: tabela_yon_76
+  - first:
+      213: -7755381045193925036
+    second: tabela_yon_77
+  - first:
+      213: -9052666580541519204
+    second: tabela_yon_78
+  - first:
+      213: -1886107554676431584
+    second: tabela_yon_79
+  - first:
+      213: 5933603333730175391
+    second: tabela_yon_80
+  - first:
+      213: -1502802470215370362
+    second: tabela_yon_81
+  - first:
+      213: -1675400694044599399
+    second: tabela_yon_82
+  - first:
+      213: -4807008921831135052
+    second: tabela_yon_83
+  - first:
+      213: -8535368816485176021
+    second: tabela_yon_84
+  - first:
+      213: -58547765541577632
+    second: tabela_yon_85
+  - first:
+      213: -4931511583049717692
+    second: tabela_yon_86
+  - first:
+      213: 7583397410652991482
+    second: tabela_yon_87
+  - first:
+      213: 1267504539189966125
+    second: tabela_yon_88
+  - first:
+      213: 5073050058734429824
+    second: tabela_yon_89
+  - first:
+      213: -3163907422828783403
+    second: tabela_yon_90
+  - first:
+      213: 3991564916156660791
+    second: tabela_yon_91
+  - first:
+      213: -3123319105619215967
+    second: tabela_yon_92
+  - first:
+      213: -2919260929805724503
+    second: tabela_yon_93
+  - first:
+      213: -1854036106676537259
+    second: tabela_yon_94
+  - first:
+      213: 4760848816600363458
+    second: tabela_yon_95
+  - first:
+      213: 2664769462212888947
+    second: tabela_yon_96
+  - first:
+      213: -6909689104890139504
+    second: tabela_yon_97
+  - first:
+      213: -5693281545456301473
+    second: tabela_yon_98
+  - first:
+      213: -3947233109587866244
+    second: tabela_yon_99
+  - first:
+      213: -4394210370096314002
+    second: tabela_yon_100
+  - first:
+      213: -6962879724215968202
+    second: tabela_yon_101
+  - first:
+      213: 3409665380451822184
+    second: tabela_yon_102
+  - first:
+      213: 2060854072952402203
+    second: tabela_yon_103
+  - first:
+      213: 3504981803980913506
+    second: tabela_yon_104
+  - first:
+      213: 5452651384184559672
+    second: tabela_yon_105
+  - first:
+      213: -3091514607875205244
+    second: tabela_yon_106
+  - first:
+      213: 1328892709009617878
+    second: tabela_yon_107
+  - first:
+      213: 4854745920340233944
+    second: tabela_yon_108
+  - first:
+      213: 8842054461472615767
+    second: tabela_yon_109
+  - first:
+      213: 2320898430562075330
+    second: tabela_yon_110
+  - first:
+      213: 3187122805205258790
+    second: tabela_yon_111
+  - first:
+      213: -8309160860028252906
+    second: tabela_yon_112
+  - first:
+      213: 8252515167241096120
+    second: tabela_yon_113
+  - first:
+      213: 3542098000507312835
+    second: tabela_yon_114
+  - first:
+      213: -5469482025344963232
+    second: tabela_yon_115
+  - first:
+      213: 8833566023873301094
+    second: tabela_yon_116
+  - first:
+      213: 2304432305545432233
+    second: tabela_yon_117
+  - first:
+      213: 839214266066642766
+    second: tabela_yon_118
+  - first:
+      213: -1057185048567005054
+    second: tabela_yon_119
+  - first:
+      213: -5949635092684809854
+    second: tabela_yon_120
+  - first:
+      213: 6905875605114181105
+    second: tabela_yon_121
+  - first:
+      213: -6240121563024067211
+    second: tabela_yon_122
+  - first:
+      213: 985966513157818180
+    second: tabela_yon_123
+  - first:
+      213: 7240979928866466335
+    second: tabela_yon_124
+  - first:
+      213: 4910837233320367728
+    second: tabela_yon_125
+  - first:
+      213: 6267441316527389546
+    second: tabela_yon_126
+  - first:
+      213: -6318743951521597835
+    second: tabela_yon_127
+  - first:
+      213: -3274573050470052515
+    second: tabela_yon_128
+  - first:
+      213: -2702548583376209889
+    second: tabela_yon_129
+  - first:
+      213: 6821083398292726949
+    second: tabela_yon_130
+  - first:
+      213: -2849733059091358877
+    second: tabela_yon_131
+  - first:
+      213: -3129736088752121841
+    second: tabela_yon_132
+  - first:
+      213: 215545260939221114
+    second: tabela_yon_133
+  - first:
+      213: -7206185715396226644
+    second: tabela_yon_134
+  - first:
+      213: 8267950497773127411
+    second: tabela_yon_135
+  - first:
+      213: -7253156731301298323
+    second: tabela_yon_136
+  - first:
+      213: -9020781139849720088
+    second: tabela_yon_137
+  - first:
+      213: 6183327296478722096
+    second: tabela_yon_138
+  - first:
+      213: 8182500537932850212
+    second: tabela_yon_139
+  - first:
+      213: 2453747330218824258
+    second: tabela_yon_140
+  - first:
+      213: 2423639332180641945
+    second: tabela_yon_141
+  - first:
+      213: 9103218576930142346
+    second: tabela_yon_142
+  - first:
+      213: -8106165422153696511
+    second: tabela_yon_143
+  - first:
+      213: 5163053425324622580
+    second: tabela_yon_144
+  - first:
+      213: 871990300704866120
+    second: tabela_yon_145
+  - first:
+      213: -6257541059543143963
+    second: tabela_yon_146
+  - first:
+      213: -5058021217946012431
+    second: tabela_yon_147
+  - first:
+      213: -8132745309083074484
+    second: tabela_yon_148
+  - first:
+      213: 9133585139367147424
+    second: tabela_yon_149
+  - first:
+      213: 5613614919631789612
+    second: tabela_yon_150
+  - first:
+      213: 6654875347707387728
+    second: tabela_yon_151
+  - first:
+      213: 4137704245022857421
+    second: tabela_yon_152
+  - first:
+      213: 6431520680813427982
+    second: tabela_yon_153
+  - first:
+      213: -5722758264559598304
+    second: tabela_yon_154
+  - first:
+      213: 7672141847058084385
+    second: tabela_yon_155
+  - first:
+      213: -5383401991016493770
+    second: tabela_yon_156
+  - first:
+      213: 4670042655144345748
+    second: tabela_yon_157
+  - first:
+      213: -666675639089713619
+    second: tabela_yon_158
+  - first:
+      213: 5283530260971499206
+    second: tabela_yon_159
+  - first:
+      213: 4960486286593209018
+    second: tabela_yon_160
+  - first:
+      213: 5007543343873634903
+    second: tabela_yon_161
+  - first:
+      213: 1991979387721803323
+    second: tabela_yon_162
+  - first:
+      213: 1478602433049185177
+    second: tabela_yon_163
+  - first:
+      213: -6376173916023910273
+    second: tabela_yon_164
+  - first:
+      213: -5120993509131167716
+    second: tabela_yon_165
+  - first:
+      213: -1244803121578910693
+    second: tabela_yon_166
+  - first:
+      213: -3073116909734219051
+    second: tabela_yon_167
+  - first:
+      213: 7514381130655496514
+    second: tabela_yon_168
+  - first:
+      213: -1527329777641072455
+    second: tabela_yon_169
+  - first:
+      213: -7253161048478885603
+    second: tabela_yon_170
+  - first:
+      213: 6875146012928227240
+    second: tabela_yon_171
+  - first:
+      213: 5145198916607806616
+    second: tabela_yon_172
+  - first:
+      213: -2409935741886546653
+    second: tabela_yon_173
+  - first:
+      213: -6444407823399929611
+    second: tabela_yon_174
+  - first:
+      213: -5408481260614620068
+    second: tabela_yon_175
+  - first:
+      213: -2890327939600309708
+    second: tabela_yon_176
+  - first:
+      213: 6381180149778776567
+    second: tabela_yon_177
+  - first:
+      213: -1667765709410159133
+    second: tabela_yon_178
+  - first:
+      213: -2310463282024186354
+    second: tabela_yon_179
+  - first:
+      213: 5119421396448322790
+    second: tabela_yon_180
+  - first:
+      213: 395856138909454347
+    second: tabela_yon_181
+  - first:
+      213: -751861243122591890
+    second: tabela_yon_182
+  - first:
+      213: -1833155613622615487
+    second: tabela_yon_183
+  - first:
+      213: 7140221534402170234
+    second: tabela_yon_184
+  - first:
+      213: 7927025127704649055
+    second: tabela_yon_185
+  - first:
+      213: 8553407931591040789
+    second: tabela_yon_186
+  - first:
+      213: -5076964988216395106
+    second: tabela_yon_187
+  - first:
+      213: -7709112247448163106
+    second: tabela_yon_188
+  - first:
+      213: -4701800740889362605
+    second: tabela_yon_189
+  - first:
+      213: -7523843021795467120
+    second: tabela_yon_190
+  - first:
+      213: -736147562227542282
+    second: tabela_yon_191
+  - first:
+      213: 1674523938586561373
+    second: tabela_yon_192
+  - first:
+      213: -8594951987897422445
+    second: tabela_yon_193
+  - first:
+      213: -1627920805271701868
+    second: tabela_yon_194
+  - first:
+      213: 4717789846486918971
+    second: tabela_yon_195
+  - first:
+      213: -2253474600798005574
+    second: tabela_yon_196
+  - first:
+      213: 5629274437098224387
+    second: tabela_yon_197
+  - first:
+      213: 2585676261720191207
+    second: tabela_yon_198
+  - first:
+      213: -25179205563327491
+    second: tabela_yon_199
+  - first:
+      213: 4840611364258968032
+    second: tabela_yon_200
+  - first:
+      213: 4390165133143273108
+    second: tabela_yon_201
+  - first:
+      213: -3690550741485485404
+    second: tabela_yon_202
+  - first:
+      213: -4437627963884086960
+    second: tabela_yon_203
+  - first:
+      213: 7740013623548302981
+    second: tabela_yon_204
+  - first:
+      213: 1764104139467978568
+    second: tabela_yon_205
+  - first:
+      213: 4945593310354580938
+    second: tabela_yon_206
+  - first:
+      213: -2332481081913250646
+    second: tabela_yon_207
+  - first:
+      213: 7496472739761866060
+    second: tabela_yon_208
+  - first:
+      213: -8671238942084196972
+    second: tabela_yon_209
+  - first:
+      213: 8232169530100808317
+    second: tabela_yon_210
+  - first:
+      213: -106592168402214254
+    second: tabela_yon_211
+  - first:
+      213: 1976497640112886983
+    second: tabela_yon_212
+  - first:
+      213: -2844621138808883179
+    second: tabela_yon_213
+  - first:
+      213: -2938146413717185245
+    second: tabela_yon_214
+  - first:
+      213: 9011327080160875271
+    second: tabela_yon_215
+  - first:
+      213: 6255048888608842660
+    second: tabela_yon_216
+  - first:
+      213: -8168037858067276306
+    second: tabela_yon_217
+  - first:
+      213: -8316158498206888058
+    second: tabela_yon_218
+  - first:
+      213: -4240072341392230934
+    second: tabela_yon_219
+  - first:
+      213: -5343751152490318107
+    second: tabela_yon_220
+  - first:
+      213: 5865085470488743566
+    second: tabela_yon_221
+  - first:
+      213: 6364440705420785126
+    second: tabela_yon_222
+  - first:
+      213: 3312449100619039193
+    second: tabela_yon_223
+  - first:
+      213: -1696138330241655918
+    second: tabela_yon_224
+  - first:
+      213: -6718838599430475078
+    second: tabela_yon_225
+  - first:
+      213: 2167883983029069188
+    second: tabela_yon_226
+  - first:
+      213: 3664674883239320161
+    second: tabela_yon_227
+  - first:
+      213: -2606108269093749987
+    second: tabela_yon_228
+  - first:
+      213: -8611888775131192851
+    second: tabela_yon_229
+  - first:
+      213: 8267283210845210527
+    second: tabela_yon_230
+  - first:
+      213: -1107487255284244467
+    second: tabela_yon_231
+  - first:
+      213: -4743854087350863782
+    second: tabela_yon_232
+  - first:
+      213: -3137787509282658272
+    second: tabela_yon_233
+  - first:
+      213: 3658990222978993349
+    second: tabela_yon_234
+  - first:
+      213: 931190394000404274
+    second: tabela_yon_235
+  - first:
+      213: 264245677073851540
+    second: tabela_yon_236
+  - first:
+      213: -3751304966985878338
+    second: tabela_yon_237
+  - first:
+      213: -4422812630192408270
+    second: tabela_yon_238
+  - first:
+      213: -2725512565276649862
+    second: tabela_yon_239
+  - first:
+      213: 6521194965255862578
+    second: tabela_yon_240
+  - first:
+      213: 7081078740538033715
+    second: tabela_yon_241
+  - first:
+      213: -2453394647219238429
+    second: tabela_yon_242
+  - first:
+      213: 8936626174212067429
+    second: tabela_yon_243
+  - first:
+      213: 5432158475572783690
+    second: tabela_yon_244
+  - first:
+      213: 5413930951886947463
+    second: tabela_yon_245
+  - first:
+      213: 2233784306932684382
+    second: tabela_yon_246
+  - first:
+      213: -8995004736533110297
+    second: tabela_yon_247
+  - first:
+      213: -5769326609431966978
+    second: tabela_yon_248
+  - first:
+      213: 4720260105009162473
+    second: tabela_yon_249
+  - first:
+      213: -8097297869078555088
+    second: tabela_yon_250
+  - first:
+      213: 2101467880148478959
+    second: tabela_yon_251
+  - first:
+      213: -3966221300774201320
+    second: tabela_yon_252
+  - first:
+      213: 1577932479571768073
+    second: tabela_yon_253
+  - first:
+      213: 216194061384110892
+    second: tabela_yon_254
+  - first:
+      213: 615845913660828299
+    second: tabela_yon_255
+  - first:
+      213: 439265622004509531
+    second: tabela_yon_256
+  - first:
+      213: -8758921411669110934
+    second: tabela_yon_257
+  - first:
+      213: 3235583683493143835
+    second: tabela_yon_258
+  - first:
+      213: 4355782417266091979
+    second: tabela_yon_259
+  - first:
+      213: 98911748710896908
+    second: tabela_yon_260
+  - first:
+      213: 404983224950551697
+    second: tabela_yon_261
+  - first:
+      213: -8882443820668620900
+    second: tabela_yon_262
+  - first:
+      213: -6595207407259139990
+    second: tabela_yon_263
+  - first:
+      213: -5014394897705123306
+    second: tabela_yon_264
+  - first:
+      213: 3032125206780880194
+    second: tabela_yon_265
+  - first:
+      213: 8018949918764952328
+    second: tabela_yon_266
+  - first:
+      213: 2148834207306119871
+    second: tabela_yon_267
+  - first:
+      213: -6532767257083459677
+    second: tabela_yon_268
+  - first:
+      213: 3224398888306620772
+    second: tabela_yon_269
+  - first:
+      213: -8818839240638976842
+    second: tabela_yon_270
+  - first:
+      213: 7599244535376828243
+    second: tabela_yon_271
+  - first:
+      213: -3586901052054627930
+    second: tabela_yon_272
+  - first:
+      213: -3408429921060024411
+    second: tabela_yon_273
+  - first:
+      213: -2522844067936059355
+    second: tabela_yon_274
+  - first:
+      213: -800541624074362109
+    second: tabela_yon_275
+  - first:
+      213: 6809467536475404639
+    second: tabela_yon_276
+  - first:
+      213: 8544582466770561502
+    second: tabela_yon_277
+  - first:
+      213: 5273013414437408584
+    second: tabela_yon_278
+  - first:
+      213: -1131353954663023957
+    second: tabela_yon_279
+  - first:
+      213: -7937722661918508068
+    second: tabela_yon_280
+  - first:
+      213: -444132429237121827
+    second: tabela_yon_281
+  - first:
+      213: -7174907568314602133
+    second: tabela_yon_282
+  - first:
+      213: -8045950130359157413
+    second: tabela_yon_283
+  - first:
+      213: 2491278561614682691
+    second: tabela_yon_284
+  - first:
+      213: -8934400660959383730
+    second: tabela_yon_285
+  - first:
+      213: -736144950090410811
+    second: tabela_yon_286
+  - first:
+      213: -699254213525305025
+    second: tabela_yon_287
+  - first:
+      213: -4741343759583553834
+    second: tabela_yon_288
+  - first:
+      213: 6886207912826750228
+    second: tabela_yon_289
+  - first:
+      213: -993601557059550303
+    second: tabela_yon_290
+  - first:
+      213: -5138348977993360707
+    second: tabela_yon_291
+  - first:
+      213: 1087961114721022619
+    second: tabela_yon_292
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tabela_yon_0
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 2272
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1c94b9e1a549f30800000000000000
+      internalID: 4581385808443458005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_1
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 2279
+        width: 163
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ae5ad182bb26c90800000000000000
+      internalID: -7177969075104650597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_2
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 2258
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7965bc341c78eb5e0800000000000000
+      internalID: -1891925529313192297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1693
+        height: 2244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fa8e640cd12ace0800000000000000
+      internalID: -1395520222870851718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_4
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1347
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a535825a8fd4dd0800000000000000
+      internalID: -2500068829890913672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_5
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1347
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97518aebaae655a0800000000000000
+      internalID: -6532776185359673442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_6
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1330
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415cbc18eb1834730800000000000000
+      internalID: 3982169150747034900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_7
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1337
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb39a75ad568c93c0800000000000000
+      internalID: -4351455403180387397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1320
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda33ddc431a89300800000000000000
+      internalID: 259134226737347294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_9
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1323
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d97a89ed38d47660800000000000000
+      internalID: 7382763449589856728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_10
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25c50a30b2924780800000000000000
+      internalID: -8700230244541020885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_11
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1292
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43c327772d7fa210800000000000000
+      internalID: 1346432422063096650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_12
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec5b49564a437440800000000000000
+      internalID: 4932367682907102438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_13
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1307
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72959d6aec184aee0800000000000000
+      internalID: -1250732071939647193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_14
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1294
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0735946510cc06fd0800000000000000
+      internalID: -2350654699372719248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_15
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1288
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f843321621b7e9e10800000000000000
+      internalID: 2206336186327446671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_16
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1267
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da31678ca14879220800000000000000
+      internalID: 2492606169340056493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_17
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1256
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396722c0831ad3b80800000000000000
+      internalID: -8413391266764392813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_18
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1237
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e758ed1a8091000800000000000000
+      internalID: 7046365733813870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_19
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1243
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406e7f2050bb4d0d0800000000000000
+      internalID: -3398886188558850556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_20
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1245
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2bd6f62d9f9edf0800000000000000
+      internalID: -150314430332292387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1240
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd4be05bba655070800000000000000
+      internalID: 8094493258017361337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_22
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1244
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b6115f04ee41030800000000000000
+      internalID: 3464655976111631189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1216
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14517e80c7fb09770800000000000000
+      internalID: 8615596626605970753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1222
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafa3e8595a93b190800000000000000
+      internalID: -7947839208844709970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_25
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1221
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fa496f2a7035160800000000000000
+      internalID: 7012957441249029959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_26
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1222
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231950b63bb298140800000000000000
+      internalID: 4722353733869343026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1209
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d3c8d43dec7a400800000000000000
+      internalID: 335464104196849052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_28
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1209
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ca100adfffbad10800000000000000
+      internalID: 2138083912893705316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_29
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1180
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 076b6c406b31d9a40800000000000000
+      internalID: 5376475202635347568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_30
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1164
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6715a1e7e9eb725d0800000000000000
+      internalID: -3087289431609421450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_31
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1141
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2cc47f763681820800000000000000
+      internalID: 2889168459139957469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_32
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1115
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c1b428a4d30c370800000000000000
+      internalID: 8340733900112993371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_33
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1125
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7eab0f20ea9a0f0800000000000000
+      internalID: -1105160905890797611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_34
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1115
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c7d5c7012f4e3f0800000000000000
+      internalID: -872306275183133585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_35
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226c244002fbbd450800000000000000
+      internalID: 6114691063316923938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_36
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1105
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa150604fed30d0e0800000000000000
+      internalID: -2247228116271345233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_37
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1108
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962c107ad92214ea0800000000000000
+      internalID: -5890388777116777879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_38
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 1108
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311650be02fc86460800000000000000
+      internalID: 7235260541659603219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1105
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c212de5d7ba41b90800000000000000
+      internalID: -7271998943346421054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_40
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1098
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ec7bfce7208f320800000000000000
+      internalID: 2591824329225784906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_41
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1098
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a6b51318299e370800000000000000
+      internalID: 8352368067511806572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_42
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1097
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a220ea10f542520800000000000000
+      internalID: 2676368539383900704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_43
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1099
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c399337a2bf81e0800000000000000
+      internalID: -2193338062311179127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_44
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1086
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba59e3e45fde1680800000000000000
+      internalID: -8782336667631920449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_45
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1093
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af850882d2dfc7bb0800000000000000
+      internalID: -4936792721110050566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_46
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1092
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adda8deabaae7b790800000000000000
+      internalID: -7514279430150640166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_47
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1094
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d01b85067a647330800000000000000
+      internalID: 3707705448364445911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_48
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1077
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbae8e75d5b999f0800000000000000
+      internalID: -461137558272824395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_49
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 405
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4adb2739ac4a9a70800000000000000
+      internalID: 8834457908699454028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_50
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 449
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b299b2609ea7b80800000000000000
+      internalID: -8396142342568334492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_51
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 390
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7bb567af95e7100800000000000000
+      internalID: 107622373365888968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_52
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 319
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0c18c72f068bbf0800000000000000
+      internalID: -308389979887648591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_53
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 390
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1437af9c9a3f660800000000000000
+      internalID: 7418459696164717037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_54
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 372
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91176944207142fb0800000000000000
+      internalID: -4673585214795648743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_55
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 362
+        width: 50
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbd707fc6a4661c0800000000000000
+      internalID: -4510836144903562307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_56
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 287
+        width: 50
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcef7a0cd562c1610800000000000000
+      internalID: 1593190552288362189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_57
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 380
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca0568b4c1691290800000000000000
+      internalID: -7919190972219192635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_58
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 366
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe754adaa86f8e290800000000000000
+      internalID: -7860762074096052241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_59
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 354
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36155828186da6b90800000000000000
+      internalID: -7247744798570491549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_60
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 347
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42805751610696f60800000000000000
+      internalID: 8028053458730158116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_61
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 330
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b377b81eed3899b40800000000000000
+      internalID: 5447530217571317563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_62
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 341
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2841e01a408dc50800000000000000
+      internalID: 6690102336231342760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_63
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 343
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb5abbe4a5ca00a0800000000000000
+      internalID: -6914496965753807922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_64
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 338
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9767a6f788b0d80800000000000000
+      internalID: -8283377008789522015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_65
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 330
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15085ac172ac42f0800000000000000
+      internalID: -987235608691210982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_66
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 322
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5aa30d9ec9a35e40800000000000000
+      internalID: 5644041462887983709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_67
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 319
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60143da6e5aa06970800000000000000
+      internalID: 8746177798849380614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_68
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 325
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6529c5fafe397cb0800000000000000
+      internalID: -4865788674810763925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_69
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 326
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2aa50305098e210800000000000000
+      internalID: 1362497561362604779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_70
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 323
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b6943ace821bbb0800000000000000
+      internalID: -4922107920922350782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_71
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 310
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f6388b974390750800000000000000
+      internalID: 6271601653481434904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_72
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 311
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e11c0d6bfd200140800000000000000
+      internalID: 4683794170354864613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_73
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 301
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795ab5e972d9ca4c0800000000000000
+      internalID: -4274869152795351657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_74
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 293
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28308d899ffb02570800000000000000
+      internalID: 8439956780424364930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_75
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 301
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc885337406dcec40800000000000000
+      internalID: 5543040555987339469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_76
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 297
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e950c70b176d140800000000000000
+      internalID: 4744104260290322048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_77
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 276
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e1b67770a5f5490800000000000000
+      internalID: -7755381045193925036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_78
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 289
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ac5c445b77e5280800000000000000
+      internalID: -9052666580541519204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_79
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 270
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025a45b0c2333d5e0800000000000000
+      internalID: -1886107554676431584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_80
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 277
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f998f016bc4685250800000000000000
+      internalID: 5933603333730175391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_81
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 261
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689bb339d19f42be0800000000000000
+      internalID: -1502802470215370362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_82
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 276
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b570702f7cfb8e0800000000000000
+      internalID: -1675400694044599399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_83
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 194
+        width: 44
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b82f1eaad21a4db0800000000000000
+      internalID: -4807008921831135052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_84
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 257
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d6472a8474c8980800000000000000
+      internalID: -8535368816485176021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_85
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 254
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c50801e1fff2ff0800000000000000
+      internalID: -58547765541577632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_86
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 265
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448e89ee750cf8bb0800000000000000
+      internalID: -4931511583049717692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_87
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 247
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affa69434c3ad3960800000000000000
+      internalID: 7583397410652991482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_88
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 225
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25fc91b9a4179110800000000000000
+      internalID: 1267504539189966125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_89
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 237
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086e3a67628176640800000000000000
+      internalID: 5073050058734429824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_90
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 237
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8911846fa8714d0800000000000000
+      internalID: -3163907422828783403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_91
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 238
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cfd6d9423e46730800000000000000
+      internalID: 3991564916156660791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_92
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 232
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9306d42ddb7a4d0800000000000000
+      internalID: -3123319105619215967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_93
+      rect:
+        serializedVersion: 2
+        x: 1622
+        y: 223
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4d048b6a3bc77d0800000000000000
+      internalID: -2919260929805724503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_94
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 228
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558fbccebf32546e0800000000000000
+      internalID: -1854036106676537259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_95
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 205
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1bdce46cee11240800000000000000
+      internalID: 4760848816600363458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_96
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 198
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379028315b92bf420800000000000000
+      internalID: 2664769462212888947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_97
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 188
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ce2a24e5adb10a0800000000000000
+      internalID: -6909689104890139504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_98
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 177
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a4ac449966df0b0800000000000000
+      internalID: -5693281545456301473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_99
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 180
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7dca51766c9839c0800000000000000
+      internalID: -3947233109587866244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_100
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 158
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69421e23f0a403c0800000000000000
+      internalID: -4394210370096314002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_101
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 181
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e565028c1ee5f90800000000000000
+      internalID: -6962879724215968202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_102
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 144
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a27cc2990915f20800000000000000
+      internalID: 3409665380451822184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_103
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 157
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11be384cdf999c10800000000000000
+      internalID: 2060854072952402203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_104
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b7d7a616234a030800000000000000
+      internalID: 3504981803980913506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_105
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 145
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838dc566b85bbab40800000000000000
+      internalID: 5452651384184559672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_106
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 151
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487daabf7dbb815d0800000000000000
+      internalID: -3091514607875205244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_107
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 149
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3ff19c0ec217210800000000000000
+      internalID: 1328892709009617878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_108
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 72
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de08a861b58f5340800000000000000
+      internalID: 4854745920340233944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_109
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 80
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dabbc7fa945ba70800000000000000
+      internalID: 8842054461472615767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_110
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 84
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c20a6173dc753020800000000000000
+      internalID: 2320898430562075330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_111
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 96
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6225ec32e4fea3c20800000000000000
+      internalID: 3187122805205258790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_112
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 118
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dcf6cb83eefac80800000000000000
+      internalID: -8309160860028252906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_113
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 115
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbcde622d2d68270800000000000000
+      internalID: 8252515167241096120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_114
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 108
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca1cd75d5f082130800000000000000
+      internalID: 3542098000507312835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_115
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 118
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06dede5931f7814b0800000000000000
+      internalID: -5469482025344963232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_116
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 85
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a8de81f71279a70800000000000000
+      internalID: 8833566023873301094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_117
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 75
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac48f4f8fcfaff10800000000000000
+      internalID: 2304432305545432233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_118
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 117
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47a75bbdec75ab00800000000000000
+      internalID: 839214266066642766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_119
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 95
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2804f4eaccf1451f0800000000000000
+      internalID: -1057185048567005054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_120
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 74
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289d25dd766ae6da0800000000000000
+      internalID: -5949635092684809854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_121
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 100
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5ddd1264996df50800000000000000
+      internalID: 6905875605114181105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_122
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 108
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575f1b00082a669a0800000000000000
+      internalID: -6240121563024067211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_123
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 49
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447c331e15bdead00800000000000000
+      internalID: 985966513157818180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_124
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 92
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1aa1d581e02d7460800000000000000
+      internalID: 7240979928866466335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_125
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 89
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07692d9e17cc62440800000000000000
+      internalID: 4910837233320367728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_126
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 110
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6bb83acbac6af650800000000000000
+      internalID: 6267441316527389546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_127
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 105
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57638eeaadf4f48a0800000000000000
+      internalID: -6318743951521597835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_128
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 52
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d4aa7f8216e82d0800000000000000
+      internalID: -3274573050470052515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_129
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 110
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1830a3d16e9e7ad0800000000000000
+      internalID: -2702548583376209889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_130
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 89
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a46d8a063b59ae50800000000000000
+      internalID: 6821083398292726949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_131
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b1c2c91e6b378d0800000000000000
+      internalID: -2849733059091358877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_132
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 118
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08953dfb91f094d0800000000000000
+      internalID: -3129736088752121841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_133
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 83
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a781d47d545cdf200800000000000000
+      internalID: 215545260939221114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_134
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 68
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca15058954c7efb90800000000000000
+      internalID: -7206185715396226644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_135
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 103
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f608481c29adb270800000000000000
+      internalID: 8267950497773127411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_136
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 73
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f7d8ab16c975b90800000000000000
+      internalID: -7253156731301298323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_137
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 96
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eec6b2f85fbfc280800000000000000
+      internalID: -9020781139849720088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_138
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 65
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038379c5a679fc550800000000000000
+      internalID: 6183327296478722096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_139
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 83
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4242ee1f2e41e8170800000000000000
+      internalID: 8182500537932850212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_140
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 93
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242914242367d0220800000000000000
+      internalID: 2453747330218824258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_141
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 68
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998ca42b12f72a120800000000000000
+      internalID: 2423639332180641945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_142
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 105
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8878a69011255e70800000000000000
+      internalID: 9103218576930142346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_143
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 75
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b79f13f7d118f80800000000000000
+      internalID: -8106165422153696511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_144
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 110
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f286dc3cb9d6a740800000000000000
+      internalID: 5163053425324622580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_145
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 81
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f7919fe8ee91c00800000000000000
+      internalID: 871990300704866120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_146
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 104
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9628a6f8fb829a0800000000000000
+      internalID: -6257541059543143963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_147
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 114
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f470f5308c4ec9b0800000000000000
+      internalID: -5058021217946012431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_148
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 106
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4001630b3fa22f80800000000000000
+      internalID: -8132745309083074484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_149
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 119
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7f3cdda4301ce70800000000000000
+      internalID: 9133585139367147424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_150
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 80
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e5c76f60197ed40800000000000000
+      internalID: 5613614919631789612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_151
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 69
+        width: 40
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f5a94aeddda5c50800000000000000
+      internalID: 6654875347707387728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_152
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 120
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8963e96141c6930800000000000000
+      internalID: 4137704245022857421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_153
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 94
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d7679cbf9514950800000000000000
+      internalID: 6431520680813427982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_154
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 91
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0258e79cdada490b0800000000000000
+      internalID: -5722758264559598304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_155
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1227e447c5ce87a60800000000000000
+      internalID: 7672141847058084385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_156
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 111
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63dc45269605a45b0800000000000000
+      internalID: -5383401991016493770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_157
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 74
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4900dc94d035fc040800000000000000
+      internalID: 4670042655144345748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_158
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 85
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ea6a7d90e7fb6f0800000000000000
+      internalID: -666675639089713619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_159
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 120
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ceab3d67ced25940800000000000000
+      internalID: 5283530260971499206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_160
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 67
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2b591feff27d440800000000000000
+      internalID: 4960486286593209018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_161
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 106
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752b5f0e32e5e7540800000000000000
+      internalID: 5007543343873634903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_162
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 90
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36ee0df2bee4ab10800000000000000
+      internalID: 1991979387721803323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_163
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 81
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bcce1341d058410800000000000000
+      internalID: 1478602433049185177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_164
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 70
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7098451b974387a0800000000000000
+      internalID: -6376173916023910273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_165
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 102
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18d72f19839ee8b0800000000000000
+      internalID: -5120993509131167716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_166
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 73
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cddfaf72299bee0800000000000000
+      internalID: -1244803121578910693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_167
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 96
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2bb02e3781a55d0800000000000000
+      internalID: -3073116909734219051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_168
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 116
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2497e9f43d1784860800000000000000
+      internalID: 7514381130655496514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_169
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 118
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8d3dcc8a5ddcae0800000000000000
+      internalID: -1527329777641072455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_170
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 73
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1957be8478975b90800000000000000
+      internalID: -7253161048478885603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_171
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 116
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7b7876fdc696f50800000000000000
+      internalID: 6875146012928227240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_172
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 108
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c022b772b676740800000000000000
+      internalID: 5145198916607806616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_173
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 105
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32db55d06303e8ed0800000000000000
+      internalID: -2409935741886546653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_174
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 94
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8bf728a3dd096a0800000000000000
+      internalID: -6444407823399929611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_175
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 74
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c65b6e2f631f4b0800000000000000
+      internalID: -5408481260614620068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_176
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 73
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432acb37d0e73e7d0800000000000000
+      internalID: -2890327939600309708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_177
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 108
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1865b89818e8850800000000000000
+      internalID: 6381180149778776567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_178
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 119
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5b70a6ce7ead8e0800000000000000
+      internalID: -1667765709410159133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_179
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 75
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e7d58e2e59fefd0800000000000000
+      internalID: -2310463282024186354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_180
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 108
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e426ded2a6db0740800000000000000
+      internalID: 5119421396448322790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_181
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 89
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b001bdd9f0d5e7500800000000000000
+      internalID: 395856138909454347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_182
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 100
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e675b43de2ad095f0800000000000000
+      internalID: -751861243122591890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_183
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 112
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142c2009ea25f86e0800000000000000
+      internalID: -1833155613622615487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_184
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 67
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7dc2afa7a9271360800000000000000
+      internalID: 7140221534402170234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_185
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 71
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d5e6eba53720e60800000000000000
+      internalID: 7927025127704649055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_186
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 108
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f1e75223fc3b670800000000000000
+      internalID: 8553407931591040789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_187
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 91
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a344cfd3ffa89b0800000000000000
+      internalID: -5076964988216395106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_188
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 70
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc2d3d614bb30590800000000000000
+      internalID: -7709112247448163106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_189
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 75
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ffe9a2329dfbeb0800000000000000
+      internalID: -4701800740889362605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_190
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 117
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090641c72a0f59790800000000000000
+      internalID: -7523843021795467120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_191
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 99
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6582341bda8c5f0800000000000000
+      internalID: -736147562227542282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_192
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 117
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b075f66aa1d3710800000000000000
+      internalID: 1674523938586561373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_193
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 106
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d26db74b898b880800000000000000
+      internalID: -8594951987897422445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_194
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 76
+        width: 40
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496ff4717a67869e0800000000000000
+      internalID: -1627920805271701868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_195
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 61
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b372cc49ed4f87140800000000000000
+      internalID: 4717789846486918971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_196
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 60
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6d11d3acc0ab0e0800000000000000
+      internalID: -2253474600798005574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_197
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 65
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b3d6e76433f1e40800000000000000
+      internalID: 5629274437098224387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_198
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 60
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0fdfb4cda22e320800000000000000
+      internalID: 2585676261720191207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_199
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 58
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbdbac55ab86aff0800000000000000
+      internalID: -25179205563327491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_200
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 64
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1ff5e936e4d2340800000000000000
+      internalID: 4840611364258968032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_201
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 62
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e6f42bdeffcec30800000000000000
+      internalID: 4390165133143273108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_202
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2043c67a788ccc0800000000000000
+      internalID: -3690550741485485404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_203
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059595fd0e06a62c0800000000000000
+      internalID: -4437627963884086960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_204
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 64
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586d74cd16d0a6b60800000000000000
+      internalID: 7740013623548302981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_205
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 62
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847f8c34e5b5b7810800000000000000
+      internalID: 1764104139467978568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_206
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 65
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5ab33b9e642a440800000000000000
+      internalID: 4945593310354580938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_207
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 65
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaced3360dc51afd0800000000000000
+      internalID: -2332481081913250646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_208
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 50
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c45c7e12d32d80860800000000000000
+      internalID: 7496472739761866060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_209
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 61
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4959986df1299a780800000000000000
+      internalID: -8671238942084196972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_210
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 53
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7af37c529a8e3270800000000000000
+      internalID: 8232169530100808317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_211
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 53
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2922c82dcfe458ef0800000000000000
+      internalID: -106592168402214254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_212
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 49
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4935ab12eed6b10800000000000000
+      internalID: 1976497640112886983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_213
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 54
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518babc4520e588d0800000000000000
+      internalID: -2844621138808883179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_214
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 54
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d9c48576b9937d0800000000000000
+      internalID: -2938146413717185245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_215
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 37
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703d8df3c3aae0d70800000000000000
+      internalID: 9011327080160875271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_216
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 42
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a36b32d2d56ec650800000000000000
+      internalID: 6255048888608842660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_217
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 40
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed15fd18dc45ae80800000000000000
+      internalID: -8168037858067276306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_218
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 49
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f488228e1179c80800000000000000
+      internalID: -8316158498206888058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_219
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 47
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae57b5d9bac3825c0800000000000000
+      internalID: -4240072341392230934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_220
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 39
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6fab3a3ae27d5b0800000000000000
+      internalID: -5343751152490318107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_221
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 40
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e49cd2928f46150800000000000000
+      internalID: 5865085470488743566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_222
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 43
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e574a0f919035850800000000000000
+      internalID: 6364440705420785126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_223
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 27
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1c5fa28ee28fd20800000000000000
+      internalID: 3312449100619039193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_224
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 28
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b9508dc2b1678e0800000000000000
+      internalID: -1696138330241655918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_225
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 16
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab273c944e3e1c2a0800000000000000
+      internalID: -6718838599430475078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_226
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 44
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485e4b22ffed51e10800000000000000
+      internalID: 2167883983029069188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_227
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 45
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a96c8d36a8bd230800000000000000
+      internalID: 3664674883239320161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_228
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b7576465e35dbd0800000000000000
+      internalID: -2606108269093749987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_229
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1a12969cc6c7880800000000000000
+      internalID: -8611888775131192851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_230
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 45
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97caff374a4bb270800000000000000
+      internalID: 8267283210845210527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_231
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 46
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00a283853a61a0f0800000000000000
+      internalID: -1107487255284244467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_232
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 29
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58ba2177d17a2eb0800000000000000
+      internalID: -4743854087350863782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_233
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 35
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028ac8092e65474d0800000000000000
+      internalID: -3137787509282658272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_234
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 32
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc4a4db83857c230800000000000000
+      internalID: 3658990222978993349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_235
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 32
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f66accab04cec00800000000000000
+      internalID: 931190394000404274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_236
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 30
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4946b631b0acaa300800000000000000
+      internalID: 264245677073851540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_237
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 32
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4f5aef100b0fbc0800000000000000
+      internalID: -3751304966985878338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_238
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 28
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239354d88530f92c0800000000000000
+      internalID: -4422812630192408270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_239
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 38
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7652d323c80d2ad0800000000000000
+      internalID: -2725512565276649862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_240
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 21
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23934272540ff7a50800000000000000
+      internalID: 6521194965255862578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_241
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 22
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336075ce89b054260800000000000000
+      internalID: 7081078740538033715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_242
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 21
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e907a6219ac3fdd0800000000000000
+      internalID: -2453394647219238429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_243
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 15
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5605e5c3826450c70800000000000000
+      internalID: 8936626174212067429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_244
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 25
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4aa42c4a57e26b40800000000000000
+      internalID: 5432158475572783690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_245
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 18
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784c6b93485222b40800000000000000
+      internalID: 5413930951886947463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_246
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 25
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e569097fdfefffe10800000000000000
+      internalID: 2233784306932684382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_247
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 20
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1ecf589d25b2380800000000000000
+      internalID: -8995004736533110297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_248
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 11
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa4993140c3fefa0800000000000000
+      internalID: -5769326609431966978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_249
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 25
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8e4867e8bb18140800000000000000
+      internalID: 4720260105009162473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_250
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 17
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0369b094d7e90af80800000000000000
+      internalID: -8097297869078555088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_251
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 22
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feba42727e9e92d10800000000000000
+      internalID: 2101467880148478959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_252
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 17
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81814caadb625f8c0800000000000000
+      internalID: -3966221300774201320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_253
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 20
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9033d6cda31f5e510800000000000000
+      internalID: 1577932479571768073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_254
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 11
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2359577a53100300800000000000000
+      internalID: 216194061384110892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_255
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 18
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a2128789ceb8800800000000000000
+      internalID: 615845913660828299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_256
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 19
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bae9181c5981600800000000000000
+      internalID: 439265622004509531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_257
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 24
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f46e1026f027680800000000000000
+      internalID: -8758921411669110934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_258
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 24
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15a8af973a17ec20800000000000000
+      internalID: 3235583683493143835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_259
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 24
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7a904d709d27c30800000000000000
+      internalID: 4355782417266091979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_260
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 22
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05960e16b76f5100800000000000000
+      internalID: 98911748710896908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_261
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 26
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1947b2fe81ace9500800000000000000
+      internalID: 404983224950551697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_262
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 11
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9feea308683bb480800000000000000
+      internalID: -8882443820668620900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_263
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 11
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a604b465ecd1974a0800000000000000
+      internalID: -6595207407259139990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_264
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 10
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61241ce686a496ab0800000000000000
+      internalID: -5014394897705123306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_265
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245aea88fc5441a20800000000000000
+      internalID: 3032125206780880194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_266
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 10
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80be1a30778094f60800000000000000
+      internalID: 8018949918764952328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_267
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 7
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba70b7935132dd10800000000000000
+      internalID: 2148834207306119871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_268
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7cc31bac2f655a0800000000000000
+      internalID: -6532767257083459677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_269
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 11
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4693eaf84bd5fbc20800000000000000
+      internalID: 3224398888306620772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_270
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 9
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc20725f603d9580800000000000000
+      internalID: -8818839240638976842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_271
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 9
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357d67474a0f57960800000000000000
+      internalID: 7599244535376828243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_272
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 15
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a91fc35f74c83ec0800000000000000
+      internalID: -3586901052054627930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_273
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 11
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af8761ab03d2b0d0800000000000000
+      internalID: -3408429921060024411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_274
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 9
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52048f2dfae0dfcd0800000000000000
+      internalID: -2522844067936059355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_275
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 6
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303222562a7e3e4f0800000000000000
+      internalID: -800541624074362109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_276
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 0
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59bb2575a6108e50800000000000000
+      internalID: 6809467536475404639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_277
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 5
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9e3ed7b74749670800000000000000
+      internalID: 8544582466770561502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_278
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 7
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f496743c18d2940800000000000000
+      internalID: 5273013414437408584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_279
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 0
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baab319829f9c40f0800000000000000
+      internalID: -1131353954663023957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_280
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb77ca7b4b87d190800000000000000
+      internalID: -7937722661918508068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_281
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc0712a8ef16d9f0800000000000000
+      internalID: -444132429237121827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_282
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6da856b49b9d6c90800000000000000
+      internalID: -7174907568314602133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_283
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d3f675cfa075090800000000000000
+      internalID: -8045950130359157413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_284
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ad69507acc29220800000000000000
+      internalID: 2491278561614682691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_285
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f20827fe1a20480800000000000000
+      internalID: -8934400660959383730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_286
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4d9a27110b8c5f0800000000000000
+      internalID: -736144950090410811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_287
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3901236fffbb46f0800000000000000
+      internalID: -699254213525305025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_288
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6d10ca8fc533eb0800000000000000
+      internalID: -4741343759583553834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_289
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 0
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415c58dac99b09f50800000000000000
+      internalID: 6886207912826750228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_290
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3c03fe5a40632f0800000000000000
+      internalID: -993601557059550303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_291
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbad6b224dae0b8b0800000000000000
+      internalID: -5138348977993360707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tabela_yon_292
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92726c9ed6391f00800000000000000
+      internalID: 1087961114721022619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tabela_yon_0: 4581385808443458005
+      tabela_yon_1: -7177969075104650597
+      tabela_yon_10: -8700230244541020885
+      tabela_yon_100: -4394210370096314002
+      tabela_yon_101: -6962879724215968202
+      tabela_yon_102: 3409665380451822184
+      tabela_yon_103: 2060854072952402203
+      tabela_yon_104: 3504981803980913506
+      tabela_yon_105: 5452651384184559672
+      tabela_yon_106: -3091514607875205244
+      tabela_yon_107: 1328892709009617878
+      tabela_yon_108: 4854745920340233944
+      tabela_yon_109: 8842054461472615767
+      tabela_yon_11: 1346432422063096650
+      tabela_yon_110: 2320898430562075330
+      tabela_yon_111: 3187122805205258790
+      tabela_yon_112: -8309160860028252906
+      tabela_yon_113: 8252515167241096120
+      tabela_yon_114: 3542098000507312835
+      tabela_yon_115: -5469482025344963232
+      tabela_yon_116: 8833566023873301094
+      tabela_yon_117: 2304432305545432233
+      tabela_yon_118: 839214266066642766
+      tabela_yon_119: -1057185048567005054
+      tabela_yon_12: 4932367682907102438
+      tabela_yon_120: -5949635092684809854
+      tabela_yon_121: 6905875605114181105
+      tabela_yon_122: -6240121563024067211
+      tabela_yon_123: 985966513157818180
+      tabela_yon_124: 7240979928866466335
+      tabela_yon_125: 4910837233320367728
+      tabela_yon_126: 6267441316527389546
+      tabela_yon_127: -6318743951521597835
+      tabela_yon_128: -3274573050470052515
+      tabela_yon_129: -2702548583376209889
+      tabela_yon_13: -1250732071939647193
+      tabela_yon_130: 6821083398292726949
+      tabela_yon_131: -2849733059091358877
+      tabela_yon_132: -3129736088752121841
+      tabela_yon_133: 215545260939221114
+      tabela_yon_134: -7206185715396226644
+      tabela_yon_135: 8267950497773127411
+      tabela_yon_136: -7253156731301298323
+      tabela_yon_137: -9020781139849720088
+      tabela_yon_138: 6183327296478722096
+      tabela_yon_139: 8182500537932850212
+      tabela_yon_14: -2350654699372719248
+      tabela_yon_140: 2453747330218824258
+      tabela_yon_141: 2423639332180641945
+      tabela_yon_142: 9103218576930142346
+      tabela_yon_143: -8106165422153696511
+      tabela_yon_144: 5163053425324622580
+      tabela_yon_145: 871990300704866120
+      tabela_yon_146: -6257541059543143963
+      tabela_yon_147: -5058021217946012431
+      tabela_yon_148: -8132745309083074484
+      tabela_yon_149: 9133585139367147424
+      tabela_yon_15: 2206336186327446671
+      tabela_yon_150: 5613614919631789612
+      tabela_yon_151: 6654875347707387728
+      tabela_yon_152: 4137704245022857421
+      tabela_yon_153: 6431520680813427982
+      tabela_yon_154: -5722758264559598304
+      tabela_yon_155: 7672141847058084385
+      tabela_yon_156: -5383401991016493770
+      tabela_yon_157: 4670042655144345748
+      tabela_yon_158: -666675639089713619
+      tabela_yon_159: 5283530260971499206
+      tabela_yon_16: 2492606169340056493
+      tabela_yon_160: 4960486286593209018
+      tabela_yon_161: 5007543343873634903
+      tabela_yon_162: 1991979387721803323
+      tabela_yon_163: 1478602433049185177
+      tabela_yon_164: -6376173916023910273
+      tabela_yon_165: -5120993509131167716
+      tabela_yon_166: -1244803121578910693
+      tabela_yon_167: -3073116909734219051
+      tabela_yon_168: 7514381130655496514
+      tabela_yon_169: -1527329777641072455
+      tabela_yon_17: -8413391266764392813
+      tabela_yon_170: -7253161048478885603
+      tabela_yon_171: 6875146012928227240
+      tabela_yon_172: 5145198916607806616
+      tabela_yon_173: -2409935741886546653
+      tabela_yon_174: -6444407823399929611
+      tabela_yon_175: -5408481260614620068
+      tabela_yon_176: -2890327939600309708
+      tabela_yon_177: 6381180149778776567
+      tabela_yon_178: -1667765709410159133
+      tabela_yon_179: -2310463282024186354
+      tabela_yon_18: 7046365733813870
+      tabela_yon_180: 5119421396448322790
+      tabela_yon_181: 395856138909454347
+      tabela_yon_182: -751861243122591890
+      tabela_yon_183: -1833155613622615487
+      tabela_yon_184: 7140221534402170234
+      tabela_yon_185: 7927025127704649055
+      tabela_yon_186: 8553407931591040789
+      tabela_yon_187: -5076964988216395106
+      tabela_yon_188: -7709112247448163106
+      tabela_yon_189: -4701800740889362605
+      tabela_yon_19: -3398886188558850556
+      tabela_yon_190: -7523843021795467120
+      tabela_yon_191: -736147562227542282
+      tabela_yon_192: 1674523938586561373
+      tabela_yon_193: -8594951987897422445
+      tabela_yon_194: -1627920805271701868
+      tabela_yon_195: 4717789846486918971
+      tabela_yon_196: -2253474600798005574
+      tabela_yon_197: 5629274437098224387
+      tabela_yon_198: 2585676261720191207
+      tabela_yon_199: -25179205563327491
+      tabela_yon_2: -1891925529313192297
+      tabela_yon_20: -150314430332292387
+      tabela_yon_200: 4840611364258968032
+      tabela_yon_201: 4390165133143273108
+      tabela_yon_202: -3690550741485485404
+      tabela_yon_203: -4437627963884086960
+      tabela_yon_204: 7740013623548302981
+      tabela_yon_205: 1764104139467978568
+      tabela_yon_206: 4945593310354580938
+      tabela_yon_207: -2332481081913250646
+      tabela_yon_208: 7496472739761866060
+      tabela_yon_209: -8671238942084196972
+      tabela_yon_21: 8094493258017361337
+      tabela_yon_210: 8232169530100808317
+      tabela_yon_211: -106592168402214254
+      tabela_yon_212: 1976497640112886983
+      tabela_yon_213: -2844621138808883179
+      tabela_yon_214: -2938146413717185245
+      tabela_yon_215: 9011327080160875271
+      tabela_yon_216: 6255048888608842660
+      tabela_yon_217: -8168037858067276306
+      tabela_yon_218: -8316158498206888058
+      tabela_yon_219: -4240072341392230934
+      tabela_yon_22: 3464655976111631189
+      tabela_yon_220: -5343751152490318107
+      tabela_yon_221: 5865085470488743566
+      tabela_yon_222: 6364440705420785126
+      tabela_yon_223: 3312449100619039193
+      tabela_yon_224: -1696138330241655918
+      tabela_yon_225: -6718838599430475078
+      tabela_yon_226: 2167883983029069188
+      tabela_yon_227: 3664674883239320161
+      tabela_yon_228: -2606108269093749987
+      tabela_yon_229: -8611888775131192851
+      tabela_yon_23: 8615596626605970753
+      tabela_yon_230: 8267283210845210527
+      tabela_yon_231: -1107487255284244467
+      tabela_yon_232: -4743854087350863782
+      tabela_yon_233: -3137787509282658272
+      tabela_yon_234: 3658990222978993349
+      tabela_yon_235: 931190394000404274
+      tabela_yon_236: 264245677073851540
+      tabela_yon_237: -3751304966985878338
+      tabela_yon_238: -4422812630192408270
+      tabela_yon_239: -2725512565276649862
+      tabela_yon_24: -7947839208844709970
+      tabela_yon_240: 6521194965255862578
+      tabela_yon_241: 7081078740538033715
+      tabela_yon_242: -2453394647219238429
+      tabela_yon_243: 8936626174212067429
+      tabela_yon_244: 5432158475572783690
+      tabela_yon_245: 5413930951886947463
+      tabela_yon_246: 2233784306932684382
+      tabela_yon_247: -8995004736533110297
+      tabela_yon_248: -5769326609431966978
+      tabela_yon_249: 4720260105009162473
+      tabela_yon_25: 7012957441249029959
+      tabela_yon_250: -8097297869078555088
+      tabela_yon_251: 2101467880148478959
+      tabela_yon_252: -3966221300774201320
+      tabela_yon_253: 1577932479571768073
+      tabela_yon_254: 216194061384110892
+      tabela_yon_255: 615845913660828299
+      tabela_yon_256: 439265622004509531
+      tabela_yon_257: -8758921411669110934
+      tabela_yon_258: 3235583683493143835
+      tabela_yon_259: 4355782417266091979
+      tabela_yon_26: 4722353733869343026
+      tabela_yon_260: 98911748710896908
+      tabela_yon_261: 404983224950551697
+      tabela_yon_262: -8882443820668620900
+      tabela_yon_263: -6595207407259139990
+      tabela_yon_264: -5014394897705123306
+      tabela_yon_265: 3032125206780880194
+      tabela_yon_266: 8018949918764952328
+      tabela_yon_267: 2148834207306119871
+      tabela_yon_268: -6532767257083459677
+      tabela_yon_269: 3224398888306620772
+      tabela_yon_27: 335464104196849052
+      tabela_yon_270: -8818839240638976842
+      tabela_yon_271: 7599244535376828243
+      tabela_yon_272: -3586901052054627930
+      tabela_yon_273: -3408429921060024411
+      tabela_yon_274: -2522844067936059355
+      tabela_yon_275: -800541624074362109
+      tabela_yon_276: 6809467536475404639
+      tabela_yon_277: 8544582466770561502
+      tabela_yon_278: 5273013414437408584
+      tabela_yon_279: -1131353954663023957
+      tabela_yon_28: 2138083912893705316
+      tabela_yon_280: -7937722661918508068
+      tabela_yon_281: -444132429237121827
+      tabela_yon_282: -7174907568314602133
+      tabela_yon_283: -8045950130359157413
+      tabela_yon_284: 2491278561614682691
+      tabela_yon_285: -8934400660959383730
+      tabela_yon_286: -736144950090410811
+      tabela_yon_287: -699254213525305025
+      tabela_yon_288: -4741343759583553834
+      tabela_yon_289: 6886207912826750228
+      tabela_yon_29: 5376475202635347568
+      tabela_yon_290: -993601557059550303
+      tabela_yon_291: -5138348977993360707
+      tabela_yon_292: 1087961114721022619
+      tabela_yon_3: -1395520222870851718
+      tabela_yon_30: -3087289431609421450
+      tabela_yon_31: 2889168459139957469
+      tabela_yon_32: 8340733900112993371
+      tabela_yon_33: -1105160905890797611
+      tabela_yon_34: -872306275183133585
+      tabela_yon_35: 6114691063316923938
+      tabela_yon_36: -2247228116271345233
+      tabela_yon_37: -5890388777116777879
+      tabela_yon_38: 7235260541659603219
+      tabela_yon_39: -7271998943346421054
+      tabela_yon_4: -2500068829890913672
+      tabela_yon_40: 2591824329225784906
+      tabela_yon_41: 8352368067511806572
+      tabela_yon_42: 2676368539383900704
+      tabela_yon_43: -2193338062311179127
+      tabela_yon_44: -8782336667631920449
+      tabela_yon_45: -4936792721110050566
+      tabela_yon_46: -7514279430150640166
+      tabela_yon_47: 3707705448364445911
+      tabela_yon_48: -461137558272824395
+      tabela_yon_49: 8834457908699454028
+      tabela_yon_5: -6532776185359673442
+      tabela_yon_50: -8396142342568334492
+      tabela_yon_51: 107622373365888968
+      tabela_yon_52: -308389979887648591
+      tabela_yon_53: 7418459696164717037
+      tabela_yon_54: -4673585214795648743
+      tabela_yon_55: -4510836144903562307
+      tabela_yon_56: 1593190552288362189
+      tabela_yon_57: -7919190972219192635
+      tabela_yon_58: -7860762074096052241
+      tabela_yon_59: -7247744798570491549
+      tabela_yon_6: 3982169150747034900
+      tabela_yon_60: 8028053458730158116
+      tabela_yon_61: 5447530217571317563
+      tabela_yon_62: 6690102336231342760
+      tabela_yon_63: -6914496965753807922
+      tabela_yon_64: -8283377008789522015
+      tabela_yon_65: -987235608691210982
+      tabela_yon_66: 5644041462887983709
+      tabela_yon_67: 8746177798849380614
+      tabela_yon_68: -4865788674810763925
+      tabela_yon_69: 1362497561362604779
+      tabela_yon_7: -4351455403180387397
+      tabela_yon_70: -4922107920922350782
+      tabela_yon_71: 6271601653481434904
+      tabela_yon_72: 4683794170354864613
+      tabela_yon_73: -4274869152795351657
+      tabela_yon_74: 8439956780424364930
+      tabela_yon_75: 5543040555987339469
+      tabela_yon_76: 4744104260290322048
+      tabela_yon_77: -7755381045193925036
+      tabela_yon_78: -9052666580541519204
+      tabela_yon_79: -1886107554676431584
+      tabela_yon_8: 259134226737347294
+      tabela_yon_80: 5933603333730175391
+      tabela_yon_81: -1502802470215370362
+      tabela_yon_82: -1675400694044599399
+      tabela_yon_83: -4807008921831135052
+      tabela_yon_84: -8535368816485176021
+      tabela_yon_85: -58547765541577632
+      tabela_yon_86: -4931511583049717692
+      tabela_yon_87: 7583397410652991482
+      tabela_yon_88: 1267504539189966125
+      tabela_yon_89: 5073050058734429824
+      tabela_yon_9: 7382763449589856728
+      tabela_yon_90: -3163907422828783403
+      tabela_yon_91: 3991564916156660791
+      tabela_yon_92: -3123319105619215967
+      tabela_yon_93: -2919260929805724503
+      tabela_yon_94: -1854036106676537259
+      tabela_yon_95: 4760848816600363458
+      tabela_yon_96: 2664769462212888947
+      tabela_yon_97: -6909689104890139504
+      tabela_yon_98: -5693281545456301473
+      tabela_yon_99: -3947233109587866244
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
