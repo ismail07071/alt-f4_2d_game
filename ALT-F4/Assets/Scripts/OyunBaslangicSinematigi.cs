@@ -46,18 +46,14 @@ public class OyunBaslangicSinematigi : MonoBehaviour
 
         float hedefX = baslangicPos.x + hedefMesafe;
 
-        // Ekranı üstten ve alttan kapatan sinematik siyah barlar
-        GameObject canvasObj = new GameObject("BaslangicLetterboxCanvas");
+        // Tüm ekranı kaplayan siyah Fade paneli oluştur
+        GameObject canvasObj = new GameObject("BaslangicFadeCanvas");
         Canvas canvas = canvasObj.AddComponent<Canvas>();
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
         canvas.sortingOrder = 100;
         canvasObj.AddComponent<CanvasScaler>();
 
-        RectTransform ustBar = BarOlustur(canvasObj.transform, "UstBar", true);
-        RectTransform altBar = BarOlustur(canvasObj.transform, "AltBar", false);
-        float baslangicBarYuksekligi = Screen.height * 0.5f;
-        ustBar.sizeDelta = new Vector2(0f, baslangicBarYuksekligi);
-        altBar.sizeDelta = new Vector2(0f, baslangicBarYuksekligi);
+        Image fadeImage = TamEkranSiyahPanelOlustur(canvasObj.transform);
 
         // Karakter sağa doğru yürüsün
         Vector3 scale = oyuncu.transform.localScale;
@@ -69,9 +65,11 @@ public class OyunBaslangicSinematigi : MonoBehaviour
         {
             t += Time.deltaTime;
             float oran = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(t / acilisSuresi));
-            float barYukseklik = Mathf.Lerp(baslangicBarYuksekligi, 0f, oran);
-            ustBar.sizeDelta = new Vector2(0f, barYukseklik);
-            altBar.sizeDelta = new Vector2(0f, barYukseklik);
+
+            // Opaklığı 1'den (tam siyah) 0'a (tam şeffaf) düşür
+            Color c = fadeImage.color;
+            c.a = Mathf.Lerp(1f, 0f, oran);
+            fadeImage.color = c;
 
             if (oyuncu.transform.position.x < hedefX)
             {
@@ -95,19 +93,21 @@ public class OyunBaslangicSinematigi : MonoBehaviour
         oyuncu.enabled = true;
     }
 
-    RectTransform BarOlustur(Transform parent, string isim, bool ustMu)
+    Image TamEkranSiyahPanelOlustur(Transform parent)
     {
-        GameObject barObj = new GameObject(isim);
-        barObj.transform.SetParent(parent, false);
-        Image img = barObj.AddComponent<Image>();
-        img.color = Color.black;
+        GameObject panelObj = new GameObject("FadePanel");
+        panelObj.transform.SetParent(parent, false);
+        Image img = panelObj.AddComponent<Image>();
+        img.color = Color.black; // Başlangıçta alpha = 1 (tam siyah)
+        img.raycastTarget = false;
 
+        // Tüm ekranı (Stretch) kapla
         RectTransform rt = img.rectTransform;
-        rt.anchorMin = new Vector2(0f, ustMu ? 1f : 0f);
-        rt.anchorMax = new Vector2(1f, ustMu ? 1f : 0f);
-        rt.pivot = new Vector2(0.5f, ustMu ? 1f : 0f);
-        rt.anchoredPosition = Vector2.zero;
-        rt.sizeDelta = Vector2.zero;
-        return rt;
+        rt.anchorMin = Vector2.zero;
+        rt.anchorMax = Vector2.one;
+        rt.offsetMin = Vector2.zero;
+        rt.offsetMax = Vector2.zero;
+
+        return img;
     }
 }
