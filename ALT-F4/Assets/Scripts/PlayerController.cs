@@ -16,35 +16,28 @@ public class PlayerController : MonoBehaviour
     [Header("Hareket ve Zıplama Ayarları")]
     public float hareketHizi = 6f;
     public float ziplamaGucu = 9f;
-    [Tooltip("Rampa bitiminde izin verilen çok hafif yukarı çıkış hızı")]
     public float rampaCikisHizi = 1.6f;
 
+    [Header("Merdiven Tırmanma Ayarları")]
+    public float tirmanmaHizi = 5f;
+
     [Header("Tepki Hızı ve Havada Kalma Ayarları")]
-    [Tooltip("Yere değmeden kaç saniye önce zıplamaya basılırsa hafızada tutulsun")]
     public float ziplamaTamponSuresi = 0.15f;
-    [Tooltip("Platform kenarından ayrıldıktan sonra kaç saniye daha zıplanabilsin")]
     public float kenarToleransSuresi = 0.1f;
-    [Tooltip("Aşağı düşerken yerçekimi çarpanı (1 = normal, 3.5 = hızlı ve tok düşüş)")]
     public float dusmeCarpani = 3.5f;
 
     [Header("Saldırı ve Hitbox Ayarları")]
     public Transform saldiriNoktasi;
     public Vector2 saldiriAlaniBoyutu = new Vector2(2.2f, 1.4f);
     public LayerMask dusmanKatmani;
-    [Tooltip("Yerde yapılan normal saldırıların vereceği temel hasar")]
     public int normalSaldiriHasari = 25;
-    [Tooltip("Havada yapılan seri saldırıların vereceği hasar (daha düşük ve dengeli)")]
     public int havadaSaldiriHasari = 15;
-    [Tooltip("Yerdeki 2. kombo vuruşunun ekstra hasar bonusu (0 = bonus yok)")]
     public int ikinciKomboEkstraHasar = 5;
-    [Tooltip("2'li kombo bittikten sonra tekrar saldırmak için gereken kısa bekleme süresi")]
     public float komboBeklemeSuresi = 0.4f;
 
     [Header("Havada Saldırı Ayarları")]
     public bool havadaSaldiriAktif = true;
-    [Tooltip("Havada saldırırken animasyonun kaç kat hızlı oynayacağı (1 = normal, 1.5 = %50 daha hızlı)")]
     public float havadaSaldiriAnimHizi = 1.5f;
-    [Tooltip("Havada kılıç sallarken düşüş hızını anlık frenler (0 = kapalı)")]
     public float havadaSaldiriSekmesi = 0f;
 
     [Header("Zemin Kontrolü (Ground Check)")]
@@ -63,8 +56,12 @@ public class PlayerController : MonoBehaviour
     private Animator anim;
     private SpriteRenderer sr;
     private float yatayGirdi;
+    private float dikeyGirdi;
     private bool yerdeMi;
     private bool sagaBakiyor = true;
+
+    private bool merdivenAlanindaMi = false;
+    private bool tirmaniyorMu = false;
 
     private float ziplamaTamponSayaci;
     private float kenarToleransSayaci;
@@ -105,6 +102,7 @@ public class PlayerController : MonoBehaviour
 
         if (dashAktifMi && !dashYapiyorMu && Time.time >= sonDashZamani + dashBeklemeSuresi && (Keyboard.current.leftShiftKey.wasPressedThisFrame || Keyboard.current.rightShiftKey.wasPressedThisFrame))
         {
+            tirmaniyorMu = false;
             StartCoroutine(DashSekansi());
         }
 
@@ -120,7 +118,7 @@ public class PlayerController : MonoBehaviour
             ziplamaKorumaSayaci -= Time.deltaTime;
         }
 
-        // 1. Yatay hareket
+        // 1. Yatay ve Dikey hareket girdileri
         yatayGirdi = 0f;
         if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
         {
@@ -131,14 +129,34 @@ public class PlayerController : MonoBehaviour
             yatayGirdi = 1f;
         }
 
-        // 2. Zemin kontrolü
+        dikeyGirdi = 0f;
+        if (Keyboard.current.wKey.isPressed || Keyboard.current.upArrowKey.isPressed)
+        {
+            dikeyGirdi = 1f;
+        }
+        else if (Keyboard.current.sKey.isPressed || Keyboard.current.downArrowKey.isPressed)
+        {
+            dikeyGirdi = -1f;
+        }
+
+        // Merdiven tırmanma durumu kontrolü (W ile yukarı, S ile aşağı)
+        if (merdivenAlanindaMi && Mathf.Abs(dikeyGirdi) > 0.01f && ziplamaKorumaSayaci <= 0f)
+        {
+            tirmaniyorMu = true;
+        }
+        else if (!merdivenAlanindaMi)
+        {
+            tirmaniyorMu = false;
+        }
+
+        // 2. Zemin kontrolü (Çarpışması kapalı katmanları zemin sayma)
         yerdeMi = false;
         if (zeminKontrolNoktasi != null)
         {
             Collider2D[] temaslar = Physics2D.OverlapCircleAll(zeminKontrolNoktasi.position, kontrolYaricapi, zeminKatmani);
             foreach (Collider2D col in temaslar)
             {
-                if (col != kendiCollider)
+                if (col != kendiCollider && !Physics2D.GetIgnoreLayerCollision(gameObject.layer, col.gameObject.layer))
                 {
                     yerdeMi = true;
                     break;
@@ -146,7 +164,7 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        if (yerdeMi)
+        if (yerdeMi || tirmaniyorMu)
         {
             kenarToleransSayaci = kenarToleransSuresi;
             havadaSaldirdiMi = false;
@@ -156,10 +174,8 @@ public class PlayerController : MonoBehaviour
             kenarToleransSayaci -= Time.deltaTime;
         }
 
-        // 3. Zıplama Hafızası (Jump Buffering) ve Zıplama
-        bool ziplamaBasildi = Keyboard.current.spaceKey.wasPressedThisFrame ||
-                              Keyboard.current.wKey.wasPressedThisFrame ||
-                              Keyboard.current.upArrowKey.wasPressedThisFrame;
+        // 3. Zıplama (Sadece Space)
+        bool ziplamaBasildi = Keyboard.current.spaceKey.wasPressedThisFrame;
 
         if (ziplamaBasildi)
         {
@@ -170,9 +186,9 @@ public class PlayerController : MonoBehaviour
             ziplamaTamponSayaci -= Time.deltaTime;
         }
 
-        if (ziplamaTamponSayaci > 0f && kenarToleransSayaci > 0f && rb.linearVelocity.y <= 1f && geriSekmeKontrolKilidi <= 0f)
+        if (ziplamaTamponSayaci > 0f && (kenarToleransSayaci > 0f || tirmaniyorMu) && rb.linearVelocity.y <= 1f && geriSekmeKontrolKilidi <= 0f)
         {
-            // Zıplama anında yerçekimini mutlaka geri aç
+            tirmaniyorMu = false;
             rb.gravityScale = varsayilanGravity;
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, ziplamaGucu);
             ziplamaTamponSayaci = 0f;
@@ -189,7 +205,7 @@ public class PlayerController : MonoBehaviour
         // 4. Kombo ve Havada Saldırı
         bool saldiriBasildi = Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame;
 
-        if (saldiriBasildi && anim != null && Time.time >= sonrakiSaldiriZamani)
+        if (saldiriBasildi && anim != null && Time.time >= sonrakiSaldiriZamani && !tirmaniyorMu)
         {
             if (!yerdeMi && !havadaSaldiriAktif) return;
 
@@ -238,12 +254,13 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // 6. Animator parametreleri ve Havada Saldırı Hızı Kontrolü
+        // 6. Animator parametreleri
         if (anim != null)
         {
-            anim.SetFloat("Speed", Mathf.Abs(yatayGirdi));
-            anim.SetBool("IsGrounded", yerdeMi);
-            anim.SetFloat("VerticalVelocity", rb.linearVelocity.y);
+            float animHiz = tirmaniyorMu ? Mathf.Max(Mathf.Abs(yatayGirdi), Mathf.Abs(dikeyGirdi)) : Mathf.Abs(yatayGirdi);
+            anim.SetFloat("Speed", animHiz);
+            anim.SetBool("IsGrounded", yerdeMi || tirmaniyorMu);
+            anim.SetFloat("VerticalVelocity", tirmaniyorMu ? 0f : rb.linearVelocity.y);
 
             AnimatorStateInfo aktifDurum = anim.GetCurrentAnimatorStateInfo(0);
             bool saldiriOynuyor = aktifDurum.IsName("Attack1") || aktifDurum.IsName("Attack2");
@@ -256,6 +273,81 @@ public class PlayerController : MonoBehaviour
             {
                 anim.speed = 1f;
             }
+        }
+    }
+
+    void FixedUpdate()
+    {
+        if (dashYapiyorMu) return;
+
+        if (olduMu)
+        {
+            rb.gravityScale = varsayilanGravity;
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+            return;
+        }
+
+        if (geriSekmeKontrolKilidi <= 0f)
+        {
+            // Merdiven tırmanma fiziği
+            if (tirmaniyorMu)
+            {
+                rb.gravityScale = 0f;
+                rb.linearVelocity = new Vector2(yatayGirdi * (hareketHizi * 0.7f), dikeyGirdi * tirmanmaHizi);
+                return;
+            }
+
+            // Eğimli taş merdivende durunca kaymayı engelle (S basılıyken platformdan inebilmesi için kilitleme)
+            if (yerdeMi && Mathf.Abs(yatayGirdi) < 0.01f && dikeyGirdi >= 0f && ziplamaKorumaSayaci <= 0f)
+            {
+                rb.gravityScale = 0f;
+                rb.linearVelocity = Vector2.zero;
+            }
+            else
+            {
+                rb.gravityScale = varsayilanGravity;
+                rb.linearVelocity = new Vector2(yatayGirdi * hareketHizi, rb.linearVelocity.y);
+
+                if (yerdeMi && ziplamaKorumaSayaci <= 0f && rb.linearVelocity.y > rampaCikisHizi)
+                {
+                    rb.linearVelocity = new Vector2(rb.linearVelocity.x, rampaCikisHizi);
+                }
+            }
+        }
+        else
+        {
+            rb.gravityScale = varsayilanGravity;
+        }
+
+        if (!yerdeMi && rb.linearVelocity.y < 0f && dusmeCarpani > 1f)
+        {
+            rb.linearVelocity += Vector2.up * Physics2D.gravity.y * (dusmeCarpani - 1f) * Time.fixedDeltaTime;
+        }
+    }
+
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Merdiven"))
+        {
+            merdivenAlanindaMi = true;
+        }
+    }
+
+    void OnTriggerStay2D(Collider2D other)
+    {
+        if (other.CompareTag("Merdiven"))
+        {
+            merdivenAlanindaMi = true;
+        }
+    }
+
+    void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.CompareTag("Merdiven"))
+        {
+            merdivenAlanindaMi = false;
+            tirmaniyorMu = false;
+            rb.gravityScale = varsayilanGravity;
         }
     }
 
@@ -297,49 +389,6 @@ public class PlayerController : MonoBehaviour
     public int GuncelSaldiriHasariniAl()
     {
         return sonSaldiriHasari;
-    }
-
-    void FixedUpdate()
-    {
-        if (dashYapiyorMu) return;
-
-        if (olduMu)
-        {
-            rb.gravityScale = varsayilanGravity;
-            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
-            return;
-        }
-
-        if (geriSekmeKontrolKilidi <= 0f)
-        {
-            // Yerdeyken ve hareket tuşuna basılmıyorken (zıplama da yoksa) merdiven/eğimde kaymayı tamamen durdur
-            if (yerdeMi && Mathf.Abs(yatayGirdi) < 0.01f && ziplamaKorumaSayaci <= 0f)
-            {
-                rb.gravityScale = 0f;
-                rb.linearVelocity = Vector2.zero;
-            }
-            else
-            {
-                rb.gravityScale = varsayilanGravity;
-                rb.linearVelocity = new Vector2(yatayGirdi * hareketHizi, rb.linearVelocity.y);
-
-                // Zıplama yapılmıyorsa rampada oluşan yukarı yönlü hızı çok minimal seviyeye sınırla
-                if (yerdeMi && ziplamaKorumaSayaci <= 0f && rb.linearVelocity.y > rampaCikisHizi)
-                {
-                    rb.linearVelocity = new Vector2(rb.linearVelocity.x, rampaCikisHizi);
-                }
-            }
-        }
-        else
-        {
-            rb.gravityScale = varsayilanGravity;
-        }
-
-        // Sadece gerçekten havadayken (!yerdeMi) ekstra düşüş yerçekimi uygula
-        if (!yerdeMi && rb.linearVelocity.y < 0f && dusmeCarpani > 1f)
-        {
-            rb.linearVelocity += Vector2.up * Physics2D.gravity.y * (dusmeCarpani - 1f) * Time.fixedDeltaTime;
-        }
     }
 
     public void DashAc()
@@ -534,6 +583,7 @@ public class PlayerController : MonoBehaviour
 
         if (!olduMu)
         {
+            tirmaniyorMu = false;
             rb.gravityScale = varsayilanGravity;
             float sekmeYonu = (transform.position.x >= tehlikeKonumu.x) ? 1f : -1f;
             rb.linearVelocity = new Vector2(sekmeYonu * sekmeGucu, sekmeGucu * 0.6f);
@@ -567,6 +617,7 @@ public class PlayerController : MonoBehaviour
         {
             mevcutCan = 0;
             olduMu = true;
+            tirmaniyorMu = false;
             yatayGirdi = 0f;
             gameObject.tag = "Untagged";
 
