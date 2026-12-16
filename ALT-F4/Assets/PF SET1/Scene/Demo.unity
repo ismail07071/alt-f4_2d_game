@@ -1604,11 +1604,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 684019691066291738, guid: a687d397675323d44a9b8e9505475704, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -74.81
+      value: -74.67
       objectReference: {fileID: 0}
     - target: {fileID: 684019691066291738, guid: a687d397675323d44a9b8e9505475704, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.4277835
+      value: 3.29
       objectReference: {fileID: 0}
     - target: {fileID: 684019691066291738, guid: a687d397675323d44a9b8e9505475704, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1645,6 +1645,18 @@ PrefabInstance:
     - target: {fileID: 3047321457357031119, guid: a687d397675323d44a9b8e9505475704, type: 3}
       propertyPath: m_Name
       value: Flying Eye
+      objectReference: {fileID: 0}
+    - target: {fileID: 3533621260683423552, guid: a687d397675323d44a9b8e9505475704, type: 3}
+      propertyPath: kilicHasari
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3533621260683423552, guid: a687d397675323d44a9b8e9505475704, type: 3}
+      propertyPath: saldiriMenzili
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3533621260683423552, guid: a687d397675323d44a9b8e9505475704, type: 3}
+      propertyPath: dalisSaldiriMesafesi
+      value: 0.5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -23041,11 +23053,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 684019691066291738, guid: a687d397675323d44a9b8e9505475704, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.4799957
+      value: 3.75
       objectReference: {fileID: 0}
     - target: {fileID: 684019691066291738, guid: a687d397675323d44a9b8e9505475704, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.5377834
+      value: 2.57
       objectReference: {fileID: 0}
     - target: {fileID: 684019691066291738, guid: a687d397675323d44a9b8e9505475704, type: 3}
       propertyPath: m_LocalPosition.z
@@ -23993,11 +24005,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 684019691066291738, guid: a687d397675323d44a9b8e9505475704, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -36.95
+      value: -35.75
       objectReference: {fileID: 0}
     - target: {fileID: 684019691066291738, guid: a687d397675323d44a9b8e9505475704, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 7.1077833
+      value: 7.17
       objectReference: {fileID: 0}
     - target: {fileID: 684019691066291738, guid: a687d397675323d44a9b8e9505475704, type: 3}
       propertyPath: m_LocalPosition.z
@@ -26589,6 +26601,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1965003554}
+  - component: {fileID: 1965003555}
   m_Layer: 3
   m_Name: BaslangicNoktasi
   m_TagString: Untagged
@@ -26611,6 +26624,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1965003555
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965003553}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d97a3ebc6eff61647be3d80f15ffcde6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OyunBaslangicSinematigi
+  oyuncu: {fileID: 0}
+  leftBorder: {fileID: 0}
+  yurumeHizi: 3.5
+  hedefMesafe: 4.5
+  acilisSuresi: 1.6
 --- !u!1 &1966374370
 GameObject:
   m_ObjectHideFlags: 0
@@ -28308,98 +28338,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6475300042428940291, guid: cb51796957a732640bd4f5531f0ddb14, type: 3}
   m_PrefabInstance: {fileID: 294631230}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &2035032516
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2035032518}
-  - component: {fileID: 2035032517}
-  m_Layer: 0
-  m_Name: magara-1_0
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!212 &2035032517
-SpriteRenderer:
-  serializedVersion: 3
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2035032516}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 0
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 0
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 10
-  m_MaskInteraction: 0
-  m_Sprite: {fileID: 4598678659513412626, guid: ce5a4541d33da814f8a6c430a05e8719, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
-  m_FlipY: 0
-  m_DrawMode: 0
-  m_Size: {x: 26.880001, y: 15.12}
-  m_AdaptiveModeThreshold: 0.5
-  m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
---- !u!4 &2035032518
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2035032516}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 255, y: -5.9, z: 0}
-  m_LocalScale: {x: 1.8321998, y: 1.8321998, z: 1.8321998}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2039423849
 GameObject:
   m_ObjectHideFlags: 0
@@ -28805,6 +28743,10 @@ PrefabInstance:
     - target: {fileID: 6897126329191661374, guid: 760b57e7eed8cd443874dba7f07dfe8c, type: 3}
       propertyPath: m_Name
       value: Mushroom
+      objectReference: {fileID: 0}
+    - target: {fileID: 7067922061614056086, guid: 760b57e7eed8cd443874dba7f07dfe8c, type: 3}
+      propertyPath: kilicHasari
+      value: 30
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -29834,6 +29776,5 @@ SceneRoots:
   - {fileID: 1644244774}
   - {fileID: 590025463}
   - {fileID: 570200259}
-  - {fileID: 2035032518}
   - {fileID: 1682247447}
   - {fileID: 2045075418}
