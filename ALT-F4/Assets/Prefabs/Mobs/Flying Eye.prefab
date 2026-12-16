@@ -178,7 +178,7 @@ MonoBehaviour:
   olumYokOlmaSuresi: 1
   mevcutCan: 0
   devriyeHizi: 3
-  devriyeMesafesi: 3
+  devriyeMesafesi: 4
   duvarKontrolMesafesi: 0.8
   kovalamaHizi: 4
   kenarKontrolNoktasi: {fileID: 0}
@@ -188,14 +188,16 @@ MonoBehaviour:
     m_Bits: 0
   varsayilanSolaBakiyor: 0
   devriyeGezmesin: 0
-  gorusMenzili: 5.5
-  saldiriMenzili: 1.7
-  saldiriBeklemeSuresi: 0.8
+  gorusMenzili: 5
+  saldiriMenzili: 1.5
+  saldiriBeklemeSuresi: 1
   saldiriNoktasi: {fileID: 1864509123186677403}
   saldiriAlaniYaricapi: 0.7
   oyuncuKatmani:
     serializedVersion: 2
     m_Bits: 128
+  spellPrefab: {fileID: 0}
+  spellSpawnPoint: {fileID: 0}
   ikinciSaldiriVarMi: 1
   saldiridaSersemlemez: 1
   kalkanVarMi: 0
@@ -205,11 +207,11 @@ MonoBehaviour:
   kalkanSonrasiKarsiSaldiri: 1
   blokRengi: {r: 0.6, g: 0.85, b: 1, a: 1}
   ucanDusmanMi: 1
-  dalisHizi: 12
-  yukselmeHizi: 10
+  dalisHizi: 13
+  yukselmeHizi: 12
   maxDikeyAlgilama: 2.5
-  dalisSaldiriMesafesi: 1.4
-  kilicHasari: 20
+  dalisSaldiriMesafesi: 1
+  kilicHasari: 15
   temasHasari: 10
   geriSekmeGucu: 6
   hasarRengi: {r: 1, g: 0, b: 0, a: 1}
