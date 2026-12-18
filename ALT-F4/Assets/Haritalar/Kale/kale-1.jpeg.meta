@@ -110,7 +110,7 @@ TextureImporter:
         width: 2688
         height: 1512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -123,11 +123,33 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: ek_parca
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 0
+        width: 89
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc3d52560bcb06940b27ef4f34bd2624
+      internalID: -1047257032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 464beb3aa3e260b45a1734b41c55a5e4
     internalID: 0
     vertices: []
     indices: 
@@ -137,6 +159,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
+      cikinti_parcasi: 1612873495
+      ek_parca: -1047257032
       kale-1_0: 6520069714262891348
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

@@ -3,8 +3,8 @@ guid: 55d87b2dccec1644f9990cc512f8a19c
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -9059211034089550100
-    second: kale-2_0
+      213: 8789093741599222718
+    second: Kale-2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,7 +102,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: kale-2_0
+      name: Kale-2_0
       rect:
         serializedVersion: 2
         x: 0
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cee0bcfef87374280800000000000000
-      internalID: -9059211034089550100
+      spriteID: ebb61adf03229f970800000000000000
+      internalID: 8789093741599222718
       vertices: []
       indices: 
       edges: []
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      kale-2_0: -9059211034089550100
+      Kale-2_0: 8789093741599222718
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
