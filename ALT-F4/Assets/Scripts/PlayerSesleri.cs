@@ -25,7 +25,7 @@ public class PlayerSesleri : MonoBehaviour
     [Tooltip("Her savurmada efor sesinin cikma ihtimali")]
     [Range(0f, 1f)] public float eforIhtimali = 0.6f;
     [Range(0f, 1f)] public float merdivenSesSeviyesi = 0.5f;
-    [Range(0f, 1f)] public float adimSesSeviyesi = 0.6f;
+    [Range(0f, 1f)] public float adimSesSeviyesi = 0.2f;
     [Range(0f, 1f)] public float ziplamaSesSeviyesi = 0.7f;
     [Range(0f, 1f)] public float inisSesSeviyesi = 0.8f;
     [Range(0f, 0.2f)] public float perdeVaryasyonu = 0.05f;

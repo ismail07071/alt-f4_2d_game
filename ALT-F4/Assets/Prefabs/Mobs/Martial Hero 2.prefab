@@ -424,7 +424,7 @@ MonoBehaviour:
   eforSesSeviyesi: 0.8
   eforIhtimali: 0.6
   merdivenSesSeviyesi: 0.5
-  adimSesSeviyesi: 0.6
+  adimSesSeviyesi: 0.2
   ziplamaSesSeviyesi: 0.7
   inisSesSeviyesi: 0.8
   perdeVaryasyonu: 0.05

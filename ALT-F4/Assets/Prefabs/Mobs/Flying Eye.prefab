@@ -261,8 +261,10 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 23405c1f90a3a3e4f9d79c0a63bf72b8, type: 3}
   olumSesleri:
   - {fileID: 8300000, guid: 3a3145356045c814c93bccba4c5bdc4b, type: 3}
-  hasarSesSeviyesi: 0.8
+  blokSesleri: []
+  hasarSesSeviyesi: 1
   olumSesSeviyesi: 0.9
+  blokSesSeviyesi: 0.9
   perdeVaryasyonu: 0.06
   duyulmaMesafesi: 14
 --- !u!1 &6937242631505510372

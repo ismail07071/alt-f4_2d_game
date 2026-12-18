@@ -10,7 +10,7 @@ public class DusmanSesleri : MonoBehaviour
     public AudioClip[] blokSesleri;
 
     [Header("Ses Ayarlari")]
-    [Range(0f, 1f)] public float hasarSesSeviyesi = 0.8f;
+    [Range(0f, 1f)] public float hasarSesSeviyesi = 1f;
     [Range(0f, 1f)] public float olumSesSeviyesi = 0.9f;
     [Range(0f, 1f)] public float blokSesSeviyesi = 0.9f;
     [Range(0f, 0.2f)] public float perdeVaryasyonu = 0.06f;
