@@ -53,6 +53,9 @@ public class BossGirisSinematigi : MonoBehaviour
                 bAnim.SetFloat("Speed", 0f);
                 bAnim.SetTrigger("Cast");
             }
+
+            BossSesleri bossSesleri = boss.GetComponent<BossSesleri>();
+            if (bossSesleri != null) bossSesleri.BelirmeSesiCal();
         }
 
         // Letterbox UI oluştur
