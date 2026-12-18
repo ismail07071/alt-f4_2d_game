@@ -212,15 +212,15 @@ MonoBehaviour:
   gorusMenzili: 5.5
   saldiriMenzili: 1.8
   saldiriBeklemeSuresi: 1.3
-  saldiriNoktasi: {fileID: 7043300044623976284}
+  saldiriNoktasi: {fileID: 0}
   saldiriAlaniYaricapi: 0.7
   oyuncuKatmani:
     serializedVersion: 2
     m_Bits: 128
-  spellPrefab: {fileID: 0}
-  spellSpawnPoint: {fileID: 0}
+  spellPrefab: {fileID: 2426552071747711067, guid: 1418135189f81464aa56dcd7eb64d5c7, type: 3}
+  spellSpawnPoint: {fileID: 7043300044623976284}
   ikinciSaldiriVarMi: 0
-  saldiridaSersemlemez: 1
+  saldiridaSersemlemez: 0
   kalkanVarMi: 0
   blokIhtimali: 0.45
   kalkanSuresi: 2
@@ -262,7 +262,7 @@ Transform:
   m_GameObject: {fileID: 6792772989668246843}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.304, y: 0, z: 0}
+  m_LocalPosition: {x: 0.176, y: -0.016, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

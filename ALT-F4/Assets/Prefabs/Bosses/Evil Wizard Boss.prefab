@@ -20,7 +20,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &7178863811307091956
 Transform:
   m_ObjectHideFlags: 0
@@ -229,8 +229,11 @@ MonoBehaviour:
   isinlanmaIhtimali: 1
   isinlanmaGecikmesi: 0.85
   isinlanmaAnimHizi: 0.45
+  solSinirNoktasi: {fileID: 0}
+  sagSinirNoktasi: {fileID: 0}
   solAlanGenisligi: 14
   sagAlanGenisligi: 16
+  duvarGuvenlikPayi: 0.8
   kilicHasari: 25
   temasHasari: 10
   geriSekmeGucu: 3.5

@@ -121,12 +121,12 @@ TextureImporter:
       name: ElfArrow001-Sheet-export_0
       rect:
         serializedVersion: 2
-        x: 18
-        y: 30
-        width: 283
-        height: 7
+        x: 19
+        y: 31
+        width: 29
+        height: 4
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -143,12 +143,12 @@ TextureImporter:
       name: ElfArrow001-Sheet-export_1
       rect:
         serializedVersion: 2
-        x: 337
-        y: 28
-        width: 156
-        height: 8
+        x: 338
+        y: 29
+        width: 154
+        height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -165,7 +165,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: ba6076a133ff62045a970e50ff32637b
     internalID: 0
     vertices: []
     indices: 
@@ -173,7 +173,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       ElfArrow001-Sheet-export_0: 2096960179880523543
       ElfArrow001-Sheet-export_1: -8240881248398065505

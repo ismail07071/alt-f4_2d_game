@@ -180,8 +180,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Size: {x: 0.8, y: 1.5}
+  m_Offset: {x: 0.015692502, y: -0.0014505833}
+  m_Size: {x: 0.19583976, y: 0.38873538}
   m_Direction: 0
 --- !u!114 &207990303547562110
 MonoBehaviour:
@@ -221,6 +221,11 @@ MonoBehaviour:
   spellSpawnPoint: {fileID: 0}
   ikinciSaldiriVarMi: 1
   saldiridaSersemlemez: 1
+  uzaktanSaldiriVarMi: 0
+  mermiPrefab: {fileID: 0}
+  mermiCikisNoktasi: {fileID: 0}
+  uzaktanMinMesafe: 4
+  uzaktanBeklemeSuresi: 4
   kalkanVarMi: 0
   blokIhtimali: 0.45
   kalkanSuresi: 2
@@ -262,7 +267,7 @@ Transform:
   m_GameObject: {fileID: 7945989728975848369}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.9, y: 0, z: 0}
+  m_LocalPosition: {x: 0.36, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

@@ -35,6 +35,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5615079816712039855}
+  - {fileID: 2362724729367790099}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &6789465262548609363
@@ -221,6 +222,11 @@ MonoBehaviour:
   spellSpawnPoint: {fileID: 0}
   ikinciSaldiriVarMi: 1
   saldiridaSersemlemez: 1
+  uzaktanSaldiriVarMi: 1
+  mermiPrefab: {fileID: 6624900220462912644, guid: 6d52399d564721c41a6ce393c3890729, type: 3}
+  mermiCikisNoktasi: {fileID: 2362724729367790099}
+  uzaktanMinMesafe: 4
+  uzaktanBeklemeSuresi: 4
   kalkanVarMi: 0
   blokIhtimali: 0.45
   kalkanSuresi: 2
@@ -262,7 +268,38 @@ Transform:
   m_GameObject: {fileID: 6606520144219553664}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.321, y: -0.093, z: 0}
+  m_LocalPosition: {x: 0.309, y: -0.028, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7013601081015576955}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7964124794036521097
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2362724729367790099}
+  m_Layer: 0
+  m_Name: MizrakCikis
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2362724729367790099
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7964124794036521097}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.325, y: 0.013, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

@@ -17,9 +17,9 @@ public class Dusman : MonoBehaviour
     public Transform kenarKontrolNoktasi;
     public float kenarIsinMesafesi = 0.6f;
     public LayerMask zeminKatmani;
-    [Tooltip("Sprite çizimi varsayılan olarak sola bakıyorsa (örn. Bringer of Death) işaretleyin")]
+    [Tooltip("Sprite çizimi varsayılan olarak sola bakıyorsa işaretleyin")]
     public bool varsayilanSolaBakiyor = false;
-    [Tooltip("Boss oyuncu yakına gelene kadar devriye gezmesin, yerinde beklesin")]
+    [Tooltip("Düşman oyuncu yakına gelene kadar devriye gezmesin, yerinde beklesin")]
     public bool devriyeGezmesin = false;
 
     [Header("Algılama ve Saldırı Ayarları")]
@@ -35,7 +35,15 @@ public class Dusman : MonoBehaviour
     [Tooltip("Düşman saldırı animasyonundayken darbe alırsa saldırısı iptal olmasın")]
     public bool saldiridaSersemlemez = true;
 
-    [Header("Kalkan (Skeleton) Ayarları")]
+    [Header("Uzaktan Saldırı (Mermi / Fırlatma)")]
+    public bool uzaktanSaldiriVarMi = false;
+    public GameObject mermiPrefab;
+    public Transform mermiCikisNoktasi;
+    public float uzaktanMinMesafe = 4f;
+    public float uzaktanBeklemeSuresi = 4f;
+    private float sonUzaktanSaldiriZamani = -10f;
+
+    [Header("Kalkan ve Blok Ayarları")]
     public bool kalkanVarMi = false;
     [Range(0f, 1f)] public float blokIhtimali = 0.45f;
     public float kalkanSuresi = 2f;
@@ -43,12 +51,15 @@ public class Dusman : MonoBehaviour
     public bool kalkanSonrasiKarsiSaldiri = true;
     public Color blokRengi = new Color(0.6f, 0.85f, 1f);
 
-    [Header("Uçan Düşman (Flying Eye) Ayarları")]
+    [Header("Uçan Düşman Ayarları")]
     public bool ucanDusmanMi = false;
     public float dalisHizi = 11f;
     public float yukselmeHizi = 5f;
     public float maxDikeyAlgilama = 3.5f;
     public float dalisSaldiriMesafesi = 1.3f;
+    public float dalisDurmaMesafesi = 0.85f;
+    public float ucanSaldiriSuresi = 0.55f;
+    public float olumColliderOffsetY = -0.45f;
 
     [Header("Hasar Ayarları")]
     public int kilicHasari = 20;
@@ -172,7 +183,7 @@ public class Dusman : MonoBehaviour
                                 }
                             }
                             CancelInvoke(nameof(UcanSaldiriyiBitir));
-                            Invoke(nameof(UcanSaldiriyiBitir), 0.55f);
+                            Invoke(nameof(UcanSaldiriyiBitir), ucanSaldiriSuresi);
                         }
                     }
                 }
@@ -186,6 +197,15 @@ public class Dusman : MonoBehaviour
                         UcanDalisBaslat();
                     }
                 }
+            }
+            else if (uzaktanSaldiriVarMi && mermiPrefab != null
+                     && mesafe >= uzaktanMinMesafe
+                     && mesafe <= gorusMenzili
+                     && Time.time >= sonUzaktanSaldiriZamani + uzaktanBeklemeSuresi
+                     && !saldiriyorMu)
+            {
+                UzaktanSaldiriBaslat();
+                return;
             }
             else if (mesafe <= saldiriMenzili)
             {
@@ -273,6 +293,7 @@ public class Dusman : MonoBehaviour
         {
             anim.ResetTrigger("Attack");
             anim.ResetTrigger("Attack2");
+            anim.ResetTrigger("Attack3");
             anim.ResetTrigger("Hurt");
             anim.SetBool("IsBlocking", true);
         }
@@ -313,7 +334,7 @@ public class Dusman : MonoBehaviour
         dalisBaslangicKonumu = new Vector2(transform.position.x, baslangicNoktasi.y);
 
         float yon = (oyuncuHedef.position.x >= transform.position.x) ? 1f : -1f;
-        float hedefX = oyuncuHedef.position.x - (yon * 0.85f);
+        float hedefX = oyuncuHedef.position.x - (yon * dalisDurmaMesafesi);
         float hedefY = oyuncuHedef.position.y + 0.3f;
         hedefDalisKonumu = new Vector2(hedefX, hedefY);
 
@@ -366,23 +387,72 @@ public class Dusman : MonoBehaviour
         Invoke(nameof(SaldiriKilidiniAc), 0.5f);
     }
 
+    void UzaktanSaldiriBaslat()
+    {
+        saldiriyorMu = true;
+        sonUzaktanSaldiriZamani = Time.time;
+        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+        YuzunuOyuncuyaDon();
+
+        if (anim != null)
+        {
+            anim.SetTrigger("Attack3");
+        }
+
+        CancelInvoke(nameof(SaldiriKilidiniAc));
+        Invoke(nameof(SaldiriKilidiniAc), 1.0f);
+    }
+
     void SaldiriKilidiniAc()
     {
         saldiriyorMu = false;
     }
 
+    // Uzaktan saldırı (Attack 3 vb.) animasyonunun fırlatma karesine Animation Event olarak ekle
+    public void MermiFirlat()
+    {
+        if (olduMu || mermiPrefab == null) return;
+
+        Transform nokta = mermiCikisNoktasi != null ? mermiCikisNoktasi : (spellSpawnPoint != null ? spellSpawnPoint : transform);
+        GameObject obj = Instantiate(mermiPrefab, nokta.position, Quaternion.identity);
+
+        Ok firlatilan = obj.GetComponent<Ok>();
+        if (firlatilan != null)
+        {
+            float yon = sagaBakiyor ? 1f : -1f;
+            firlatilan.YonAyarla(yon);
+            firlatilan.hasar = kilicHasari;
+        }
+    }
+
     public void BuyuFirlat()
     {
         if (olduMu || spellPrefab == null) return;
+
         Transform nokta = spellSpawnPoint != null ? spellSpawnPoint : (saldiriNoktasi != null ? saldiriNoktasi : transform);
-        GameObject obj = Instantiate(spellPrefab, nokta.position, Quaternion.identity);
-        var spell = obj.GetComponent<ArchDemonSpell>();
-        if (spell != null)
+        Vector3 cikisKonumu = nokta.position;
+
+        bool okMu = spellPrefab.GetComponent<Ok>() != null;
+
+        if (!okMu && oyuncuHedef != null)
         {
-            float yon = transform.localScale.x >= 0f ? 1f : -1f;
-            if (varsayilanSolaBakiyor) yon = -yon;
-            spell.YonAyarla(yon);
-            spell.hasar = kilicHasari;
+            cikisKonumu.x = oyuncuHedef.position.x;
+        }
+
+        GameObject obj = Instantiate(spellPrefab, cikisKonumu, Quaternion.identity);
+        float yon = sagaBakiyor ? 1f : -1f;
+
+        if (okMu)
+        {
+            Ok ok = obj.GetComponent<Ok>();
+            ok.YonAyarla(yon);
+            ok.hasar = kilicHasari;
+        }
+        else
+        {
+            Vector3 olcek = obj.transform.localScale;
+            olcek.x = Mathf.Abs(olcek.x) * yon;
+            obj.transform.localScale = olcek;
         }
     }
 
@@ -454,6 +524,7 @@ public class Dusman : MonoBehaviour
         {
             anim.ResetTrigger("Attack");
             anim.ResetTrigger("Attack2");
+            anim.ResetTrigger("Attack3");
             anim.SetTrigger("Hurt");
         }
     }
@@ -479,7 +550,7 @@ public class Dusman : MonoBehaviour
 
         if (ucanDusmanMi && kendiCollider != null)
         {
-            kendiCollider.offset = new Vector2(kendiCollider.offset.x, -0.45f);
+            kendiCollider.offset = new Vector2(kendiCollider.offset.x, olumColliderOffsetY);
         }
 
         if (kendiCollider != null && oyuncuCollider != null)
@@ -493,6 +564,7 @@ public class Dusman : MonoBehaviour
             anim.ResetTrigger("Hurt");
             anim.ResetTrigger("Attack");
             anim.ResetTrigger("Attack2");
+            anim.ResetTrigger("Attack3");
             anim.SetBool("IsDead", true);
         }
 
@@ -511,7 +583,7 @@ public class Dusman : MonoBehaviour
 
     void OyuncuyaTemasHasariVer(Collision2D carpisma)
     {
-        if (olduMu) return;
+        if (olduMu || temasHasari <= 0) return;
         if (oyuncuCollider != null && !oyuncuCollider.enabled) return;
 
         if (carpisma.gameObject.CompareTag("Player"))

@@ -30,11 +30,13 @@ Transform:
   m_GameObject: {fileID: 582218979276299466}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.756055, y: -2.5928786, z: 0}
+  m_LocalPosition: {x: 164.9361, y: -2.3789833, z: 0}
   m_LocalScale: {x: 4, y: 4, z: 4}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 7397053249639328986}
+  - {fileID: 5642049919332684171}
+  - {fileID: 4582661814052162905}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &5612841907097580483
@@ -209,18 +211,18 @@ MonoBehaviour:
     m_Bits: 8
   varsayilanSolaBakiyor: 0
   devriyeGezmesin: 0
-  gorusMenzili: 5.5
-  saldiriMenzili: 1.8
-  saldiriBeklemeSuresi: 1.3
-  saldiriNoktasi: {fileID: 7397053249639328986}
+  gorusMenzili: 10
+  saldiriMenzili: 7
+  saldiriBeklemeSuresi: 2.5
+  saldiriNoktasi: {fileID: 0}
   saldiriAlaniYaricapi: 0.7
   oyuncuKatmani:
     serializedVersion: 2
     m_Bits: 128
-  spellPrefab: {fileID: 0}
-  spellSpawnPoint: {fileID: 0}
+  spellPrefab: {fileID: 870527982130737757, guid: a0e86ccc6955b3c4284ccd08bc53605c, type: 3}
+  spellSpawnPoint: {fileID: 4582661814052162905}
   ikinciSaldiriVarMi: 0
-  saldiridaSersemlemez: 1
+  saldiridaSersemlemez: 0
   kalkanVarMi: 0
   blokIhtimali: 0.45
   kalkanSuresi: 2
@@ -262,8 +264,70 @@ Transform:
   m_GameObject: {fileID: 1570227470899696521}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.334, y: 0, z: 0}
+  m_LocalPosition: {x: 0.459, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3476241287222627529}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4943593471305193214
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5642049919332684171}
+  m_Layer: 0
+  m_Name: Spell
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5642049919332684171
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4943593471305193214}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.29713118, y: -0.010805368, z: 0}
+  m_LocalScale: {x: 0.25, y: 0.25, z: 0.25}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3476241287222627529}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6935325417366569090
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4582661814052162905}
+  m_Layer: 0
+  m_Name: SpellSpawnPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4582661814052162905
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6935325417366569090}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.427, y: -0.08, z: 0}
+  m_LocalScale: {x: 0.25, y: 0.25, z: 0.25}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3476241287222627529}
