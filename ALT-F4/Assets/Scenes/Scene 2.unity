@@ -8558,6 +8558,11 @@ PrefabInstance:
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
       propertyPath: m_LocalPosition.y
       value: 3.06
+      value: -50.79
+      objectReference: {fileID: 0}
+    - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 8.41
       objectReference: {fileID: 0}
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
       propertyPath: m_LocalPosition.z
@@ -9250,6 +9255,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1965003554}
+  - component: {fileID: 1965003555}
   m_Layer: 3
   m_Name: BaslangicNoktasi
   m_TagString: Untagged
@@ -9272,6 +9278,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1965003555
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965003553}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d97a3ebc6eff61647be3d80f15ffcde6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OyunBaslangicSinematigi
+  oyuncu: {fileID: 0}
+  leftBorder: {fileID: 0}
+  yurumeHizi: 3.5
+  hedefMesafe: 2
+  acilisSuresi: 1.6
 --- !u!1 &1990673817
 GameObject:
   m_ObjectHideFlags: 0

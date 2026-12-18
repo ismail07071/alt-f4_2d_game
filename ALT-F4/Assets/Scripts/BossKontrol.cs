@@ -74,6 +74,8 @@ public class BossKontrol : MonoBehaviour
 
     private Vector2 baslangicNoktasi;
     private Color orijinalRenk;
+    private bool baslangicSagaBakiyor = false;
+    private bool baslangicFlipX = false;
     private bool sagaBakiyor = true;
     private float sonSaldiriZamani = -10f;
     private float sonBuyuZamani = -10f;
@@ -84,6 +86,8 @@ public class BossKontrol : MonoBehaviour
     private bool isinlaniyorMu = false;
     private bool buyuYapiyorMu = false;
     private float saldiriNoktasiBaslangicX;
+    private float saldiriNoktasiBaslangicOlcekX = 1f;
+    private float kenarKontrolBaslangicX;
     private float gorselBaslangicX;
     private Coroutine renkCoroutine;
 
@@ -96,26 +100,32 @@ public class BossKontrol : MonoBehaviour
         sr = GetComponentInChildren<SpriteRenderer>();
         kendiCollider = GetComponent<Collider2D>();
 
+        baslangicSagaBakiyor = !varsayilanSolaBakiyor;
+        sagaBakiyor = baslangicSagaBakiyor;
+
         if (sr != null)
         {
             orijinalRenk = sr.color;
+            baslangicFlipX = sr.flipX;
             if (sr.transform != transform)
             {
-                gorselBaslangicX = Mathf.Abs(sr.transform.localPosition.x);
+                gorselBaslangicX = sr.transform.localPosition.x;
             }
         }
 
         if (saldiriNoktasi != null)
         {
-            saldiriNoktasiBaslangicX = Mathf.Abs(saldiriNoktasi.localPosition.x);
+            saldiriNoktasiBaslangicX = saldiriNoktasi.localPosition.x;
+            saldiriNoktasiBaslangicOlcekX = saldiriNoktasi.localScale.x;
             saldiriAlaniCollider = saldiriNoktasi.GetComponent<Collider2D>();
         }
 
-        if (varsayilanSolaBakiyor)
+        if (kenarKontrolNoktasi != null)
         {
-            sagaBakiyor = false;
-            NoktalariYoneGoreGuncelle();
+            kenarKontrolBaslangicX = kenarKontrolNoktasi.localPosition.x;
         }
+
+        NoktalariYoneGoreGuncelle();
 
         GameObject oyuncuObj = GameObject.FindGameObjectWithTag("Player");
         if (oyuncuObj != null)
@@ -240,6 +250,13 @@ public class BossKontrol : MonoBehaviour
         }
     }
 
+    // Animator değerlendirmesi bittikten sonra çalışır; kliplerdeki flipX/Write Defaults ezmelerini engeller
+    void LateUpdate()
+    {
+        if (olduMu) return;
+        NoktalariYoneGoreGuncelle();
+    }
+
     IEnumerator IsinlanmaSekansi()
     {
         isinlaniyorMu = true;
@@ -267,19 +284,21 @@ public class BossKontrol : MonoBehaviour
             bool solaIsinlan = Random.value < 0.5f;
             float[] yonler = solaIsinlan ? new float[] { -1f, 1f } : new float[] { 1f, -1f };
 
+            float kontrolY = kendiCollider != null ? kendiCollider.bounds.center.y : transform.position.y;
+            bool isinlandi = false;
+
             foreach (float yon in yonler)
             {
                 float hedefX = Mathf.Clamp(oyuncuX + (yon * secilenMesafe), minX, maxX);
 
-                // Seçilen tarafta oyuncudan yeterince uzakta alan yoksa diğer tarafı dene
                 if (Mathf.Abs(hedefX - oyuncuX) < 2.2f) continue;
 
-                // Bulunduğu konumdan hedefe duvar kontrolü (ek güvenlik)
+                // Bulunduğu konumdan hedefe duvar kontrolü
                 float fark = hedefX - transform.position.x;
                 if (Mathf.Abs(fark) > 0.1f)
                 {
                     Vector2 rayYonu = fark > 0f ? Vector2.right : Vector2.left;
-                    RaycastHit2D duvarEngeli = Physics2D.Raycast(transform.position, rayYonu, Mathf.Abs(fark), zeminKatmani);
+                    RaycastHit2D duvarEngeli = Physics2D.Raycast(new Vector2(transform.position.x, kontrolY), rayYonu, Mathf.Abs(fark), zeminKatmani);
                     if (duvarEngeli.collider != null)
                     {
                         hedefX = Mathf.Clamp(duvarEngeli.point.x - (rayYonu.x * duvarGuvenlikPayi), minX, maxX);
@@ -288,21 +307,29 @@ public class BossKontrol : MonoBehaviour
 
                 if (Mathf.Abs(hedefX - oyuncuX) < 2.2f) continue;
 
-                Vector2 adayKonum = new Vector2(hedefX, transform.position.y);
-
-                // 1) Hedef noktada duvarın/engelin içine gömülmüyor mu?
-                Vector2 kontrolBoyutu = kendiCollider != null ? (Vector2)kendiCollider.bounds.size * 0.85f : new Vector2(0.8f, 1.8f);
-                Collider2D icerdeEngel = Physics2D.OverlapBox(adayKonum, kontrolBoyutu, 0f, zeminKatmani);
+                // 1) Duvar/engel kontrolünü zemine değmeyecek şekilde collider merkezinden biraz yukarıda yap
+                Vector2 kontrolMerkezi = new Vector2(hedefX, kontrolY + 0.15f);
+                Vector2 kontrolBoyutu = kendiCollider != null
+                    ? new Vector2(kendiCollider.bounds.size.x * 0.8f, kendiCollider.bounds.size.y * 0.65f)
+                    : new Vector2(0.8f, 1.2f);
+                Collider2D icerdeEngel = Physics2D.OverlapBox(kontrolMerkezi, kontrolBoyutu, 0f, zeminKatmani);
                 if (icerdeEngel != null) continue;
 
-                // 2) Altında basabileceği sağlam zemin var mı?
-                RaycastHit2D altZemin = Physics2D.Raycast(adayKonum, Vector2.down, 3f, zeminKatmani);
+                // 2) Altında sağlam zemin var mı?
+                RaycastHit2D altZemin = Physics2D.Raycast(kontrolMerkezi, Vector2.down, 4f, zeminKatmani);
                 if (altZemin.collider != null)
                 {
-                    transform.position = adayKonum;
-                    YuzunuOyuncuyaDon();
+                    transform.position = new Vector2(hedefX, transform.position.y);
+                    Physics2D.SyncTransforms();
+                    YuzunuOyuncuyaDon(true);
+                    isinlandi = true;
                     break;
                 }
+            }
+
+            if (!isinlandi)
+            {
+                Debug.Log("Boss ışınlanacak uygun nokta bulamadı (minX:" + minX + " maxX:" + maxX + ")");
             }
         }
 
@@ -311,6 +338,11 @@ public class BossKontrol : MonoBehaviour
         if (anim != null)
         {
             anim.speed = 1f;
+        }
+
+        if (!olduMu && oyuncuHedef != null)
+        {
+            YuzunuOyuncuyaDon(true);
         }
 
         isinlaniyorMu = false;
@@ -418,7 +450,7 @@ public class BossKontrol : MonoBehaviour
             PlayerController oyuncu = vurulanOyuncu.GetComponent<PlayerController>();
             if (oyuncu != null)
             {
-                oyuncu.HasarAlVeSek(kilicHasari, transform.position, geriSekmeGucu);
+                oyuncu.HasarAlVeSek(kilicHasari, transform.position, geriSekmeGucu, true);
             }
         }
     }
@@ -526,59 +558,71 @@ public class BossKontrol : MonoBehaviour
             PlayerController oyuncu = carpisma.gameObject.GetComponent<PlayerController>();
             if (oyuncu != null)
             {
-                oyuncu.HasarAlVeSek(temasHasari, transform.position, geriSekmeGucu);
+                oyuncu.HasarAlVeSek(temasHasari, transform.position, geriSekmeGucu, true);
             }
         }
     }
 
-    void YuzunuOyuncuyaDon()
+    void YuzunuOyuncuyaDon(bool esikYokSay = false)
     {
         if (oyuncuHedef == null) return;
-        float xFarki = oyuncuHedef.position.x - transform.position.x;
-        if (Mathf.Abs(xFarki) < 0.35f) return;
+        float oyuncuX = oyuncuCollider != null ? oyuncuCollider.bounds.center.x : oyuncuHedef.position.x;
+        float bossX = kendiCollider != null ? kendiCollider.bounds.center.x : transform.position.x;
+        float xFarki = oyuncuX - bossX;
 
-        if (xFarki > 0f && !sagaBakiyor) YonuCevir();
-        else if (xFarki < 0f && sagaBakiyor) YonuCevir();
+        float esik = esikYokSay ? 0.05f : 0.35f;
+        if (Mathf.Abs(xFarki) < esik) return;
+
+        bool hedefSagaBakiyor = xFarki > 0f;
+        if (hedefSagaBakiyor != sagaBakiyor)
+        {
+            YonuCevir();
+        }
+        else
+        {
+            NoktalariYoneGoreGuncelle();
+        }
     }
 
     void YonuCevir()
     {
         sonDonusZamani = Time.time;
         sagaBakiyor = !sagaBakiyor;
-
-        if (sr != null)
-        {
-            sr.flipX = varsayilanSolaBakiyor ? sagaBakiyor : !sagaBakiyor;
-        }
         NoktalariYoneGoreGuncelle();
     }
 
     void NoktalariYoneGoreGuncelle()
     {
-        float yon = sagaBakiyor ? 1f : -1f;
+        bool tersCevrildi = (sagaBakiyor != baslangicSagaBakiyor);
+        float carpan = tersCevrildi ? -1f : 1f;
 
-        if (sr != null && sr.transform != transform && gorselBaslangicX > 0f)
+        if (sr != null)
         {
-            Vector3 gorselPos = sr.transform.localPosition;
-            gorselPos.x = (varsayilanSolaBakiyor ? -yon : yon) * gorselBaslangicX;
-            sr.transform.localPosition = gorselPos;
+            sr.flipX = tersCevrildi ? !baslangicFlipX : baslangicFlipX;
+
+            if (sr.transform != transform && Mathf.Abs(gorselBaslangicX) > 0.001f)
+            {
+                Vector3 gorselPos = sr.transform.localPosition;
+                gorselPos.x = gorselBaslangicX * carpan;
+                sr.transform.localPosition = gorselPos;
+            }
         }
 
         if (saldiriNoktasi != null)
         {
             Vector3 pos = saldiriNoktasi.localPosition;
-            pos.x = yon * saldiriNoktasiBaslangicX;
+            pos.x = saldiriNoktasiBaslangicX * carpan;
             saldiriNoktasi.localPosition = pos;
 
             Vector3 olcek = saldiriNoktasi.localScale;
-            float hedefOlcekX = (varsayilanSolaBakiyor ? -yon : yon) * Mathf.Abs(olcek.x);
-            saldiriNoktasi.localScale = new Vector3(hedefOlcekX, olcek.y, olcek.z);
+            olcek.x = saldiriNoktasiBaslangicOlcekX * carpan;
+            saldiriNoktasi.localScale = olcek;
         }
 
         if (kenarKontrolNoktasi != null)
         {
             Vector3 kenarPos = kenarKontrolNoktasi.localPosition;
-            kenarPos.x = yon * Mathf.Abs(kenarPos.x);
+            kenarPos.x = kenarKontrolBaslangicX * carpan;
             kenarKontrolNoktasi.localPosition = kenarPos;
         }
     }

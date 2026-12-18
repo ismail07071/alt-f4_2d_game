@@ -118,6 +118,11 @@ public class CheckpointNoktasi : MonoBehaviour
         kayitliDogusKonumu = Vector3.zero;
     }
 
+    public static bool AktifCheckpointVarMi()
+    {
+        return checkpointAktif && kayitliSahneAdi == SceneManager.GetActiveScene().name;
+    }
+
     IEnumerator BildirimGoster()
     {
         GameObject canvasObj = new GameObject("CheckpointCanvas");

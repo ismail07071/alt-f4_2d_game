@@ -29,7 +29,7 @@ public class BossBuyu : MonoBehaviour
             PlayerController oyuncu = sonuclar[0].GetComponent<PlayerController>();
             if (oyuncu != null)
             {
-                oyuncu.HasarAlVeSek(hasar, transform.position, geriSekmeGucu);
+                oyuncu.HasarAlVeSek(hasar, transform.position, geriSekmeGucu, true);
             }
         }
     }

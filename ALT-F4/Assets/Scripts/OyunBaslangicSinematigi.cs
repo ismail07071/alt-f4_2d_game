@@ -20,6 +20,11 @@ public class OyunBaslangicSinematigi : MonoBehaviour
 
     IEnumerator BaslangicSekansi()
     {
+        if (CheckpointNoktasi.AktifCheckpointVarMi())
+        {
+            yield break;
+        }
+
         if (oyuncu == null) oyuncu = FindAnyObjectByType<PlayerController>();
         if (leftBorder == null)
         {
