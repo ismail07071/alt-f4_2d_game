@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class PlayerController : MonoBehaviour
 {
@@ -12,6 +13,9 @@ public class PlayerController : MonoBehaviour
     private bool olduMu = false;
     private bool dokunulmazMi = false;
     private float geriSekmeKontrolKilidi = 0f;
+
+    [Header("Ölüm ve Yeniden Doğma Ayarları")]
+    public float yenidenDogmaGecikmesi = 1.5f;
 
     [Header("Hareket ve Zıplama Ayarları")]
     public float hareketHizi = 6f;
@@ -575,11 +579,11 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    public void HasarAlVeSek(int hasar, Vector2 tehlikeKonumu, float sekmeGucu)
+    public void HasarAlVeSek(int hasar, Vector2 tehlikeKonumu, float sekmeGucu, bool bossHasariMi = false)
     {
         if (olduMu || dokunulmazMi) return;
 
-        HasarAl(hasar);
+        HasarAl(hasar, bossHasariMi);
 
         if (!olduMu)
         {
@@ -607,7 +611,7 @@ public class PlayerController : MonoBehaviour
         dokunulmazMi = false;
     }
 
-    public void HasarAl(int hasar)
+    public void HasarAl(int hasar, bool bossHasariMi = false)
     {
         if (olduMu) return;
 
@@ -626,6 +630,8 @@ public class PlayerController : MonoBehaviour
                 anim.speed = 1f;
                 anim.SetBool("IsDead", true);
             }
+
+            StartCoroutine(YenidenDogmaSekansi(bossHasariMi));
         }
         else
         {
@@ -635,6 +641,18 @@ public class PlayerController : MonoBehaviour
                 anim.SetTrigger("Hurt");
             }
         }
+    }
+
+    IEnumerator YenidenDogmaSekansi(bool bossHasariMi)
+    {
+        yield return new WaitForSeconds(yenidenDogmaGecikmesi);
+
+        if (!bossHasariMi)
+        {
+            CheckpointNoktasi.CheckpointSifirla();
+        }
+
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
     public void AnindaOldur()

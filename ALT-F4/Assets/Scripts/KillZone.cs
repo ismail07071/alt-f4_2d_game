@@ -15,6 +15,7 @@ public class KillZone : MonoBehaviour
         {
             if (bolumuYenidenBaslat)
             {
+                CheckpointNoktasi.CheckpointSifirla();
                 SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
             }
             else if (dogusNoktasi != null)
