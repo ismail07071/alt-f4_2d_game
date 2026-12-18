@@ -2180,7 +2180,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 8.771027, y: -0.20079058}
+  m_Offset: {x: 8.771027, y: 0.3043678}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -2190,7 +2190,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 17.207092, y: 1.4015805}
+  m_Size: {x: 17.207092, y: 0.39136368}
   m_EdgeRadius: 0
 --- !u!1 &753031356
 GameObject:
@@ -6366,11 +6366,11 @@ PrefabInstance:
       objectReference: {fileID: 6200000, guid: 8c9072cf5f547b04499dc1402571d3cd, type: 2}
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -27.34
+      value: -27.35
       objectReference: {fileID: 0}
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.64
+      value: -0.82
       objectReference: {fileID: 0}
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
       propertyPath: m_LocalPosition.z
