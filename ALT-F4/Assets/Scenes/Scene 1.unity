@@ -2965,11 +2965,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 105.64
+      value: -92.26
       objectReference: {fileID: 0}
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.19
+      value: 0.17
       objectReference: {fileID: 0}
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
       propertyPath: m_LocalPosition.z
@@ -26610,7 +26610,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1965003554
 Transform:
   m_ObjectHideFlags: 0

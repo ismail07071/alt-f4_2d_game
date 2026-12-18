@@ -45,6 +45,7 @@ GameObject:
   - component: {fileID: 797245951710325870}
   - component: {fileID: 2954843774760760309}
   - component: {fileID: 8172917884568840028}
+  - component: {fileID: 5775498446066244590}
   m_Layer: 6
   m_Name: Skeleton
   m_TagString: Untagged
@@ -227,6 +228,8 @@ MonoBehaviour:
   oyuncuKatmani:
     serializedVersion: 2
     m_Bits: 128
+  spellPrefab: {fileID: 0}
+  spellSpawnPoint: {fileID: 0}
   ikinciSaldiriVarMi: 1
   saldiridaSersemlemez: 1
   kalkanVarMi: 1
@@ -267,6 +270,33 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &5775498446066244590
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4428868447860210136}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d88a6afffc13744487e5d423d03f867, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DusmanSesleri
+  hasarSesleri:
+  - {fileID: 8300000, guid: 79e69eb21fea1ba44ab3363c3e3b221a, type: 3}
+  - {fileID: 8300000, guid: c47533ddf34e37d41af02057fd671ecb, type: 3}
+  - {fileID: 8300000, guid: 38fc972e743ef12459b2f13889497a7d, type: 3}
+  - {fileID: 8300000, guid: e1ba78393989820479e4c6529ed9dfc7, type: 3}
+  olumSesleri:
+  - {fileID: 8300000, guid: 97932defe5401824ea66287258b45b91, type: 3}
+  blokSesleri:
+  - {fileID: 8300000, guid: 86541955ba862b7479b4e13c426abed7, type: 3}
+  - {fileID: 8300000, guid: 7a40525681de27545a73fba60b654b39, type: 3}
+  hasarSesSeviyesi: 0.8
+  olumSesSeviyesi: 0.9
+  blokSesSeviyesi: 0.9
+  perdeVaryasyonu: 0.06
+  duyulmaMesafesi: 14
 --- !u!1 &8498265907769742470
 GameObject:
   m_ObjectHideFlags: 0

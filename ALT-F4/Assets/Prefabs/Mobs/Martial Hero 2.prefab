@@ -45,6 +45,8 @@ GameObject:
   - component: {fileID: 2790279057122913168}
   - component: {fileID: 2225891079363061322}
   - component: {fileID: 6373290263256518735}
+  - component: {fileID: 5924725026470301833}
+  - component: {fileID: 3298922996896672171}
   m_Layer: 7
   m_Name: Martial Hero 2
   m_TagString: Player
@@ -210,6 +212,8 @@ MonoBehaviour:
   dokunulmazlikSuresi: 1
   hareketHizi: 12
   ziplamaGucu: 9
+  rampaCikisHizi: 1.6
+  tirmanmaHizi: 5
   ziplamaTamponSuresi: 0.15
   kenarToleransSuresi: 0.1
   dusmeCarpani: 3.5
@@ -221,6 +225,7 @@ MonoBehaviour:
   normalSaldiriHasari: 25
   havadaSaldiriHasari: 15
   ikinciKomboEkstraHasar: 5
+  komboBeklemeSuresi: 0.4
   havadaSaldiriAktif: 1
   havadaSaldiriAnimHizi: 1.5
   havadaSaldiriSekmesi: 0
@@ -229,6 +234,10 @@ MonoBehaviour:
   zeminKatmani:
     serializedVersion: 2
     m_Bits: 8
+  dashAktifMi: 0
+  dashHizi: 18
+  dashSuresi: 0.18
+  dashBeklemeSuresi: 0.8
 --- !u!95 &6373290263256518735
 Animator:
   serializedVersion: 7
@@ -251,6 +260,177 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!82 &5924725026470301833
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4102682363654622556}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &3298922996896672171
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4102682363654622556}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b8d14196a0d6f1448f4ddb8f70e3b31, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerSesleri
+  adimSesleri:
+  - {fileID: 8300000, guid: c294a319dc645af4d918fd190e3e19eb, type: 3}
+  - {fileID: 8300000, guid: 24a7215443579384c8451c22cba0954e, type: 3}
+  - {fileID: 8300000, guid: afe0a3d88d313ec4ca18fb3d858a1643, type: 3}
+  - {fileID: 8300000, guid: f788e1c9574949c4a97dbac311cd43e5, type: 3}
+  - {fileID: 8300000, guid: 417333db97a3a844497949284e2d464d, type: 3}
+  - {fileID: 8300000, guid: ccefb1cf867d9b745b7a2c8d466b93d3, type: 3}
+  - {fileID: 8300000, guid: 36ec161ec0cf1a942a740873d5b782df, type: 3}
+  - {fileID: 8300000, guid: f5f006fcb22d3924da1ab1e1b0c241e2, type: 3}
+  ziplamaSesleri:
+  - {fileID: 8300000, guid: b2c4e387cdf65474abae598254fceaf2, type: 3}
+  - {fileID: 8300000, guid: 0bc83dfeea569a34a8f34620893bf6f7, type: 3}
+  - {fileID: 8300000, guid: 0a2f570a37c8db94ebb184d51c822914, type: 3}
+  - {fileID: 8300000, guid: f0975f897cd1e4641b7c72031accfc84, type: 3}
+  - {fileID: 8300000, guid: e4a2dff20c8fa7547858ec05164be831, type: 3}
+  - {fileID: 8300000, guid: 5e8e0c01c6806d24e8ab158311fd38a6, type: 3}
+  - {fileID: 8300000, guid: 9ee58d4e1207a7d4ba0aab48f4312c56, type: 3}
+  - {fileID: 8300000, guid: 00a4894c1441d074380959eee3bfd88a, type: 3}
+  inisSesleri:
+  - {fileID: 8300000, guid: 383f198ae8c59c749a4aac67858d67f0, type: 3}
+  - {fileID: 8300000, guid: 2fe35ff88bcb0cd46a269847a9676738, type: 3}
+  - {fileID: 8300000, guid: bee08fe76e5728f478c4df00e0a567e7, type: 3}
+  - {fileID: 8300000, guid: b1c76f248235cdf4987bbccbb8f8c99a, type: 3}
+  - {fileID: 8300000, guid: 494f901f2a02f934c84bc9b4b18f9487, type: 3}
+  - {fileID: 8300000, guid: ba55414102bc3b54f83be2d66279cdce, type: 3}
+  - {fileID: 8300000, guid: a94b357eb7114854b9b84691688aa897, type: 3}
+  - {fileID: 8300000, guid: c3b123cdb6bde2948bb4fcaf476ad125, type: 3}
+  hasarSesleri:
+  - {fileID: 8300000, guid: 8b63be3134f11394a948a69dccd2b322, type: 3}
+  - {fileID: 8300000, guid: dc85306e522f5714695b43c08f4bac47, type: 3}
+  - {fileID: 8300000, guid: adbb54e0f9f098a45b472272f75159fa, type: 3}
+  - {fileID: 8300000, guid: e2813cacf23b03647b8bfdd741894dca, type: 3}
+  olumSesleri:
+  - {fileID: 8300000, guid: 9dfedebb5c978c44bae8d620a2a37bec, type: 3}
+  savurmaSesleri:
+  - {fileID: 8300000, guid: 8f64be24d63233c4fb649064d7722bbd, type: 3}
+  - {fileID: 8300000, guid: baf7cc3c3f67bf147b2575de21ea256f, type: 3}
+  degdirmeSesleri:
+  - {fileID: 8300000, guid: 8ba0b3664155b4646a0b9a9a46f72d65, type: 3}
+  eforSesleri:
+  - {fileID: 8300000, guid: 5692926f873526f4097ff41aa6be995c, type: 3}
+  - {fileID: 8300000, guid: 0d5a6c44f1483c74c933aaae86ede78c, type: 3}
+  - {fileID: 8300000, guid: 95bd2bbd237a5df4bbd84a18d3f2e8a3, type: 3}
+  merdivenSesleri:
+  - {fileID: 8300000, guid: 661ef5d02c4c7da46b149c6c773f368e, type: 3}
+  - {fileID: 8300000, guid: 6a232decbf1a7c543b2abc5372181bf0, type: 3}
+  - {fileID: 8300000, guid: 0d8104c4b9f2fb347869c9ffbba26f0c, type: 3}
+  - {fileID: 8300000, guid: 90f864f99c9cc88469a11362b1456fb3, type: 3}
+  hasarSesSeviyesi: 0.9
+  olumSesSeviyesi: 1
+  savurmaSesSeviyesi: 0.15
+  degdirmeSesSeviyesi: 0.2
+  eforSesSeviyesi: 0.8
+  eforIhtimali: 0.6
+  merdivenSesSeviyesi: 0.5
+  adimSesSeviyesi: 0.6
+  ziplamaSesSeviyesi: 0.7
+  inisSesSeviyesi: 0.8
+  perdeVaryasyonu: 0.05
+  adimAraligi: 0.32
+  merdivenAdimAraligi: 0.3
+  minimumHavaSuresi: 0.12
 --- !u!1 &7324945263684056968
 GameObject:
   m_ObjectHideFlags: 0
