@@ -20,19 +20,15 @@ public class CheckpointNoktasi : MonoBehaviour
     private static bool checkpointAktif = false;
     private static string kayitliSahneAdi = "";
     private static Vector3 kayitliDogusKonumu;
-    private static bool oyunIcindenYenidenYukleniyor = false;
+    private static int kalanDogmaHakki = 1; // Toplam 1 kere checkpoint'te doğma hakkı
 
     private bool buTabelaTetiklendi = false;
     private SpriteRenderer sr;
 
-    // Unity Editör'de Play tuşuna her bastığında veya oyun ilk açıldığında hafızayı sıfırlar
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     static void EditordePlayBaslayincaSifirla()
     {
-        checkpointAktif = false;
-        kayitliSahneAdi = "";
-        kayitliDogusKonumu = Vector3.zero;
-        oyunIcindenYenidenYukleniyor = false;
+        CheckpointSifirla();
     }
 
     void Awake()
@@ -50,7 +46,6 @@ public class CheckpointNoktasi : MonoBehaviour
     {
         string aktifSahne = SceneManager.GetActiveScene().name;
 
-        // Yalnızca karakter öldükten sonra sahne yeniden yüklendiyse checkpoint'te başlat
         if (checkpointAktif && kayitliSahneAdi == aktifSahne)
         {
             buTabelaTetiklendi = true;
@@ -103,12 +98,15 @@ public class CheckpointNoktasi : MonoBehaviour
         }
     }
 
-    // UI'daki "Yeniden Başlat" veya "Ana Menü" butonlarının OnClick() olayına bu fonksiyonu bağlayabilirsin
-    public void BolumuSifirlaVeYenidenBaslat()
+    // Ölüm anında çağrılır: Checkpoint varsa ve 1 hakkı duruyorsa hakkı harcayıp true döner
+    public static bool CheckpointHakkiKullan()
     {
-        CheckpointSifirla();
-        Time.timeScale = 1f;
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        if (checkpointAktif && kayitliSahneAdi == SceneManager.GetActiveScene().name && kalanDogmaHakki > 0)
+        {
+            kalanDogmaHakki--;
+            return true;
+        }
+        return false;
     }
 
     public static void CheckpointSifirla()
@@ -116,11 +114,19 @@ public class CheckpointNoktasi : MonoBehaviour
         checkpointAktif = false;
         kayitliSahneAdi = "";
         kayitliDogusKonumu = Vector3.zero;
+        kalanDogmaHakki = 1;
     }
 
     public static bool AktifCheckpointVarMi()
     {
         return checkpointAktif && kayitliSahneAdi == SceneManager.GetActiveScene().name;
+    }
+
+    public void BolumuSifirlaVeYenidenBaslat()
+    {
+        CheckpointSifirla();
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
     IEnumerator BildirimGoster()

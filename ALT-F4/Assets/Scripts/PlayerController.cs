@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class PlayerController : MonoBehaviour
 {
@@ -16,6 +17,8 @@ public class PlayerController : MonoBehaviour
 
     [Header("Ölüm ve Yeniden Doğma Ayarları")]
     public float yenidenDogmaGecikmesi = 1.5f;
+    [Tooltip("Checkpoint hakkı bittiğinde yüklenecek ilk sahne indexi")]
+    public int yeniOyunSahneIndexi = 0;
 
     [Header("Hareket ve Zıplama Ayarları")]
     public float hareketHizi = 6f;
@@ -122,7 +125,6 @@ public class PlayerController : MonoBehaviour
             ziplamaKorumaSayaci -= Time.deltaTime;
         }
 
-        // 1. Yatay ve Dikey hareket girdileri
         yatayGirdi = 0f;
         if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
         {
@@ -143,7 +145,6 @@ public class PlayerController : MonoBehaviour
             dikeyGirdi = -1f;
         }
 
-        // Merdiven tırmanma durumu kontrolü (W ile yukarı, S ile aşağı)
         if (merdivenAlanindaMi && Mathf.Abs(dikeyGirdi) > 0.01f && ziplamaKorumaSayaci <= 0f)
         {
             tirmaniyorMu = true;
@@ -153,7 +154,6 @@ public class PlayerController : MonoBehaviour
             tirmaniyorMu = false;
         }
 
-        // 2. Zemin kontrolü (Çarpışması kapalı katmanları zemin sayma)
         yerdeMi = false;
         if (zeminKontrolNoktasi != null)
         {
@@ -178,7 +178,6 @@ public class PlayerController : MonoBehaviour
             kenarToleransSayaci -= Time.deltaTime;
         }
 
-        // 3. Zıplama (Sadece Space)
         bool ziplamaBasildi = Keyboard.current.spaceKey.wasPressedThisFrame;
 
         if (ziplamaBasildi)
@@ -206,7 +205,6 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // 4. Kombo ve Havada Saldırı
         bool saldiriBasildi = Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame;
 
         if (saldiriBasildi && anim != null && Time.time >= sonrakiSaldiriZamani && !tirmaniyorMu)
@@ -238,7 +236,6 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // 5. Yön çevirme
         bool saldiriOynuyorSuAn = false;
         if (anim != null)
         {
@@ -258,7 +255,6 @@ public class PlayerController : MonoBehaviour
             }
         }
 
-        // 6. Animator parametreleri
         if (anim != null)
         {
             float animHiz = tirmaniyorMu ? Mathf.Max(Mathf.Abs(yatayGirdi), Mathf.Abs(dikeyGirdi)) : Mathf.Abs(yatayGirdi);
@@ -293,7 +289,6 @@ public class PlayerController : MonoBehaviour
 
         if (geriSekmeKontrolKilidi <= 0f)
         {
-            // Merdiven tırmanma fiziği
             if (tirmaniyorMu)
             {
                 rb.gravityScale = 0f;
@@ -301,7 +296,6 @@ public class PlayerController : MonoBehaviour
                 return;
             }
 
-            // Eğimli taş merdivende durunca kaymayı engelle (S basılıyken platformdan inebilmesi için kilitleme)
             if (yerdeMi && Mathf.Abs(yatayGirdi) < 0.01f && dikeyGirdi >= 0f && ziplamaKorumaSayaci <= 0f)
             {
                 rb.gravityScale = 0f;
@@ -410,13 +404,12 @@ public class PlayerController : MonoBehaviour
         canvas.sortingOrder = 50;
 
         RectTransform cRt = canvas.GetComponent<RectTransform>();
-        cRt.sizeDelta = new Vector2(3.6f, 0.85f);
         baloncuk.transform.localScale = Vector3.one * 0.012f;
         cRt.sizeDelta = new Vector2(320f, 75f);
 
         GameObject bg = new GameObject("ArkaPlan");
         bg.transform.SetParent(baloncuk.transform, false);
-        var bgImg = bg.AddComponent<UnityEngine.UI.Image>();
+        var bgImg = bg.AddComponent<Image>();
         bgImg.color = new Color(0.08f, 0.08f, 0.14f, 0.9f);
         RectTransform bgRt = bgImg.rectTransform;
         bgRt.anchorMin = Vector2.zero;
@@ -426,7 +419,7 @@ public class PlayerController : MonoBehaviour
 
         GameObject txtObj = new GameObject("Yazi");
         txtObj.transform.SetParent(bg.transform, false);
-        var txt = txtObj.AddComponent<UnityEngine.UI.Text>();
+        var txt = txtObj.AddComponent<Text>();
         txt.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         txt.text = "Dash Açıldı! [SHIFT] ile Atıl";
         txt.alignment = TextAnchor.MiddleCenter;
@@ -631,7 +624,7 @@ public class PlayerController : MonoBehaviour
                 anim.SetBool("IsDead", true);
             }
 
-            StartCoroutine(YenidenDogmaSekansi(bossHasariMi));
+            StartCoroutine(YenidenDogmaSekansi());
         }
         else
         {
@@ -643,16 +636,20 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    IEnumerator YenidenDogmaSekansi(bool bossHasariMi)
+    IEnumerator YenidenDogmaSekansi()
     {
         yield return new WaitForSeconds(yenidenDogmaGecikmesi);
 
-        if (!bossHasariMi)
+        // 1 kere checkpoint'te doğma hakkı varsa orada doğ
+        if (CheckpointNoktasi.CheckpointHakkiKullan())
         {
-            CheckpointNoktasi.CheckpointSifirla();
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            yield break;
         }
 
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        // Hak bittiyse veya hiç checkpoint alınmadıysa oyunu baştan başlat
+        CheckpointNoktasi.CheckpointSifirla();
+        SceneManager.LoadScene(yeniOyunSahneIndexi);
     }
 
     public void AnindaOldur()

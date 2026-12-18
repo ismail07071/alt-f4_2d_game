@@ -1,22 +1,22 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class KillZone : MonoBehaviour
 {
     [Header("Ölüm Sonrasý Davranýþ")]
-    [Tooltip("Ýþaretliyse bölümü baþtan baþlatýr. Ýþaretsizse karakteri Doðuþ Noktasýna ýþýnlar.")]
+    [Tooltip("Ýþaretliyse oyuncuyu öldürür (checkpoint hakký varsa orada doðar, yoksa You're DEAD ekraný çýkar).")]
     public bool bolumuYenidenBaslat = true;
     public Transform dogusNoktasi;
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        // Çarpan obje karakterimiz mi kontrol et
-        if (other.CompareTag("Player") || other.GetComponent<PlayerController>() != null)
+        PlayerController oyuncu = other.GetComponent<PlayerController>();
+        if (oyuncu == null) oyuncu = other.GetComponentInParent<PlayerController>();
+
+        if (oyuncu != null && other.CompareTag("Player"))
         {
             if (bolumuYenidenBaslat)
             {
-                CheckpointNoktasi.CheckpointSifirla();
-                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+                oyuncu.AnindaOldur();
             }
             else if (dogusNoktasi != null)
             {

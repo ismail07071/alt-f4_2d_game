@@ -8553,16 +8553,11 @@ PrefabInstance:
       objectReference: {fileID: 6200000, guid: 8c9072cf5f547b04499dc1402571d3cd, type: 2}
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 47.57
+      value: -50.88
       objectReference: {fileID: 0}
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.06
-      value: -50.79
-      objectReference: {fileID: 0}
-    - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 8.41
+      value: 8.69
       objectReference: {fileID: 0}
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
       propertyPath: m_LocalPosition.z
