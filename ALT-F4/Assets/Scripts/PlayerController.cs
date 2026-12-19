@@ -17,7 +17,7 @@ public class PlayerController : MonoBehaviour
 
     [Header("Ölüm ve Yeniden Doğma Ayarları")]
     public float yenidenDogmaGecikmesi = 1.5f;
-    [Tooltip("Checkpoint hakkı bittiğinde yüklenecek ilk sahne indexi")]
+    [Tooltip("Artık aktif sahne yeniden yükleniyor (fallback olarak bırakıldı)")]
     public int yeniOyunSahneIndexi = 0;
 
     [Header("Hareket ve Zıplama Ayarları")]
@@ -642,9 +642,10 @@ public class PlayerController : MonoBehaviour
                 anim.SetBool("IsDead", true);
             }
 
-            StartCoroutine(YenidenDogmaSekansi());
             PlayerSesleri olumSesleri = GetComponent<PlayerSesleri>();
             if (olumSesleri != null) olumSesleri.OlumSesiCal();
+
+            StartCoroutine(YenidenDogmaSekansi());
         }
         else
         {
@@ -663,16 +664,17 @@ public class PlayerController : MonoBehaviour
     {
         yield return new WaitForSeconds(yenidenDogmaGecikmesi);
 
-        // 1 kere checkpoint'te doğma hakkı varsa orada doğ
+        // 1 kere checkpoint'te doğma hakkı varsa o sahnedeki son checkpoint'te doğ
         if (CheckpointNoktasi.CheckpointHakkiKullan())
         {
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
             yield break;
         }
 
-        // Hak bittiyse veya hiç checkpoint alınmadıysa oyunu baştan başlat
+        // Hak bittiyse veya bu sahnede hiç checkpoint alınmadıysa:
+        // Bir önceki sahneye (Scene 1) DÖNME, aktif sahneyi baştan yükle
         CheckpointNoktasi.CheckpointSifirla();
-        SceneManager.LoadScene(yeniOyunSahneIndexi);
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
     public void AnindaOldur()

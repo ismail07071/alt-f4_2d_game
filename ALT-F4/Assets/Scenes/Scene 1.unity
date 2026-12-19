@@ -2973,11 +2973,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.4
-      value: -92.26
-      objectReference: {fileID: 0}
-    - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
-      propertyPath: m_LocalPosition.y
       value: 0.17
       objectReference: {fileID: 0}
     - target: {fileID: 8174127186840287277, guid: d94fdc0a01fc1ea4199791a4bd2ead5e, type: 3}
@@ -27038,7 +27033,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1965003554
 Transform:
   m_ObjectHideFlags: 0
@@ -30066,7 +30061,6 @@ PrefabInstance:
     - target: {fileID: 2384847375748914023, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
       propertyPath: maksimumCan
       value: 400
-      value: 150
       objectReference: {fileID: 0}
     - target: {fileID: 2384847375748914023, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
       propertyPath: gorusMenzili
@@ -30082,7 +30076,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2384847375748914023, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
       propertyPath: saldiriMenzili
-      value: 2.8
+      value: 3.5
       objectReference: {fileID: 0}
     - target: {fileID: 2384847375748914023, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
       propertyPath: saldiriNoktasi
@@ -30094,7 +30088,7 @@ PrefabInstance:
       objectReference: {fileID: 988625842}
     - target: {fileID: 2384847375748914023, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
       propertyPath: saldiriAnimHizi
-      value: 1
+      value: 0.65
       objectReference: {fileID: 0}
     - target: {fileID: 2384847375748914023, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
       propertyPath: solSinirNoktasi
@@ -30139,6 +30133,26 @@ PrefabInstance:
     - target: {fileID: 2384847375748914023, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
       propertyPath: isinlanmaBeklemeSuresi
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6179811753524066170, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
+      propertyPath: olumSesSeviyesi
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6179811753524066170, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
+      propertyPath: hasarSesSeviyesi
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6179811753524066170, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
+      propertyPath: yurumeSesSeviyesi
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6179811753524066170, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
+      propertyPath: belirmeSesSeviyesi
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6179811753524066170, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
+      propertyPath: saldiriSesSeviyesi
+      value: 0.6
       objectReference: {fileID: 0}
     - target: {fileID: 7178863811307091956, guid: e67538d954831fb4b9f1ba6eb24004d4, type: 3}
       propertyPath: m_LocalScale.x
@@ -30227,5 +30241,4 @@ SceneRoots:
   - {fileID: 1644244774}
   - {fileID: 590025463}
   - {fileID: 2045075418}
-  - {fileID: 1917404715}
   - {fileID: 1791620400}
