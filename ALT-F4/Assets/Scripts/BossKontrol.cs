@@ -90,9 +90,11 @@ public class BossKontrol : MonoBehaviour
     private float kenarKontrolBaslangicX;
     private float gorselBaslangicX;
     private Coroutine renkCoroutine;
+    private BossSesleri sesler;
 
     void Start()
     {
+        sesler = GetComponent<BossSesleri>();
         mevcutCan = maksimumCan;
         baslangicNoktasi = transform.position;
         rb = GetComponent<Rigidbody2D>();
@@ -323,6 +325,9 @@ public class BossKontrol : MonoBehaviour
                     Physics2D.SyncTransforms();
                     YuzunuOyuncuyaDon(true);
                     isinlandi = true;
+                    transform.position = adayKonum;
+                    YuzunuOyuncuyaDon();
+                    if (sesler != null) sesler.BelirmeSesiCal();
                     break;
                 }
             }
@@ -382,6 +387,7 @@ public class BossKontrol : MonoBehaviour
 
             Vector2 dogumKonumu = new Vector2(hedefX, hedefY);
             Instantiate(buyuPrefab, dogumKonumu, Quaternion.identity);
+            if (sesler != null) sesler.SaldiriSesiCal();
         }
 
         yield return new WaitForSeconds(0.45f);
@@ -412,6 +418,8 @@ public class BossKontrol : MonoBehaviour
             anim.speed = saldiriAnimHizi;
             anim.SetTrigger("Attack");
         }
+
+        if (sesler != null) sesler.SaldiriSesiCal();
 
         CancelInvoke(nameof(SaldiriKilidiniAc));
         Invoke(nameof(SaldiriKilidiniAc), 1.0f / Mathf.Max(0.2f, saldiriAnimHizi));
@@ -470,9 +478,13 @@ public class BossKontrol : MonoBehaviour
         if (mevcutCan <= 0)
         {
             mevcutCan = 0;
+            if (sesler != null) sesler.OlumSesiCal();
+            if (MuzikYoneticisi.Ornek != null) MuzikYoneticisi.Ornek.BossMuzigiBitir();
             Ol();
             return;
         }
+
+        if (sesler != null) sesler.HasarSesiCal();
 
         if ((saldiriyorMu || isinlaniyorMu || buyuYapiyorMu) && saldiridaSersemlemez)
         {

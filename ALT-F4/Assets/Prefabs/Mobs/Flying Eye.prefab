@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 7594082649731531555}
   - component: {fileID: 3533621260683423552}
   - component: {fileID: 8652809026550192717}
+  - component: {fileID: 1734216814754660107}
   m_Layer: 6
   m_Name: Flying Eye
   m_TagString: Untagged
@@ -238,6 +239,34 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1734216814754660107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3047321457357031119}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d88a6afffc13744487e5d423d03f867, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DusmanSesleri
+  hasarSesleri:
+  - {fileID: 8300000, guid: cb03c04c9cd7b2f4a92c540373009c4a, type: 3}
+  - {fileID: 8300000, guid: e9954409f27bc514aa303ef96998c515, type: 3}
+  - {fileID: 8300000, guid: f1733144e6d0f7747af6bcf0681736df, type: 3}
+  - {fileID: 8300000, guid: f5cee7e892c2e9a488aff9118c887c06, type: 3}
+  - {fileID: 8300000, guid: efa9455a7f73a9f4f8bb71eb745eedd9, type: 3}
+  - {fileID: 8300000, guid: 547880438242025478f69025ff28d7dc, type: 3}
+  - {fileID: 8300000, guid: 23405c1f90a3a3e4f9d79c0a63bf72b8, type: 3}
+  olumSesleri:
+  - {fileID: 8300000, guid: 3a3145356045c814c93bccba4c5bdc4b, type: 3}
+  blokSesleri: []
+  hasarSesSeviyesi: 1
+  olumSesSeviyesi: 0.9
+  blokSesSeviyesi: 0.9
+  perdeVaryasyonu: 0.06
+  duyulmaMesafesi: 14
 --- !u!1 &6937242631505510372
 GameObject:
   m_ObjectHideFlags: 0

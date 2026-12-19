@@ -45,6 +45,7 @@ GameObject:
   - component: {fileID: 4172811901440075284}
   - component: {fileID: 3591947963477451453}
   - component: {fileID: 3577898229557806173}
+  - component: {fileID: 7860061986764535921}
   m_Layer: 6
   m_Name: Goblin
   m_TagString: Untagged
@@ -227,6 +228,8 @@ MonoBehaviour:
   oyuncuKatmani:
     serializedVersion: 2
     m_Bits: 128
+  spellPrefab: {fileID: 0}
+  spellSpawnPoint: {fileID: 0}
   ikinciSaldiriVarMi: 1
   saldiridaSersemlemez: 1
   kalkanVarMi: 0
@@ -267,6 +270,33 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7860061986764535921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3905259340353669456}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d88a6afffc13744487e5d423d03f867, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DusmanSesleri
+  hasarSesleri:
+  - {fileID: 8300000, guid: 2709a0dde22e77947b0a78274b06d461, type: 3}
+  - {fileID: 8300000, guid: a6e8130e0957b0e4cb7a3cd55922c2c7, type: 3}
+  - {fileID: 8300000, guid: da7d3a333b3e838419e53b10b1548755, type: 3}
+  - {fileID: 8300000, guid: a5bee7ef306e3ce43a6422733777bff3, type: 3}
+  - {fileID: 8300000, guid: c355d7b34c0e5a2448b7e7d85ff97e36, type: 3}
+  - {fileID: 8300000, guid: 1723cf5c957cc26488afc9fac28405bf, type: 3}
+  olumSesleri:
+  - {fileID: 8300000, guid: e642b45cc7652a44085ad51433e84c8a, type: 3}
+  blokSesleri: []
+  hasarSesSeviyesi: 1
+  olumSesSeviyesi: 0.9
+  blokSesSeviyesi: 0.9
+  perdeVaryasyonu: 0.06
+  duyulmaMesafesi: 14
 --- !u!1 &5703332947284237130
 GameObject:
   m_ObjectHideFlags: 0

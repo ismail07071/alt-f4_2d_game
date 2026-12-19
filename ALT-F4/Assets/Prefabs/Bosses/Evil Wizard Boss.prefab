@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 6040632103473977867}
   - component: {fileID: 1672511189804774798}
   - component: {fileID: 2384847375748914023}
+  - component: {fileID: 6179811753524066170}
   m_Layer: 6
   m_Name: Evil Wizard Boss
   m_TagString: Untagged
@@ -239,6 +240,36 @@ MonoBehaviour:
   geriSekmeGucu: 3.5
   hasarRengi: {r: 1, g: 0, b: 0, a: 1}
   renkSuresi: 0.12
+--- !u!114 &6179811753524066170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2091574425268578021}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0fa9a21e4746d024283a044d2ebde768, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossSesleri
+  yurumeSesleri:
+  - {fileID: 8300000, guid: 1b15904efe433f84a89e26758169f6e0, type: 3}
+  saldiriSesleri:
+  - {fileID: 8300000, guid: 955ac26744bd6dd44834f6db7918b4a8, type: 3}
+  hasarSesleri:
+  - {fileID: 8300000, guid: 39708d300d4362d4aaa17ce8c0f23f6e, type: 3}
+  olumSesleri:
+  - {fileID: 8300000, guid: c6cd03d447f82dd40ab99f88a5da22b0, type: 3}
+  belirmeSesleri:
+  - {fileID: 8300000, guid: b589f8f441937904faf3174a39a77abd, type: 3}
+  yurumeSesSeviyesi: 1
+  saldiriSesSeviyesi: 1
+  hasarSesSeviyesi: 1
+  olumSesSeviyesi: 1
+  belirmeSesSeviyesi: 1
+  perdeVaryasyonu: 0.04
+  hasarSesiAraligi: 0.4
+  duyulmaMesafesi: 40
 --- !u!1 &3538695486384379017
 GameObject:
   m_ObjectHideFlags: 0

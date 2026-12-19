@@ -45,6 +45,7 @@ GameObject:
   - component: {fileID: 1755792180337285096}
   - component: {fileID: 7067922061614056086}
   - component: {fileID: 1193864320349599339}
+  - component: {fileID: 7578470982032512291}
   m_Layer: 6
   m_Name: Mushroom
   m_TagString: Untagged
@@ -269,6 +270,32 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7578470982032512291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6897126329191661374}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d88a6afffc13744487e5d423d03f867, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DusmanSesleri
+  hasarSesleri:
+  - {fileID: 8300000, guid: e35fe25dc16f09f46a820da4f4703084, type: 3}
+  - {fileID: 8300000, guid: 173c160ec14aef847adfde8e389adf63, type: 3}
+  - {fileID: 8300000, guid: ddd213d2e01986a4ab2acd2657d11b46, type: 3}
+  - {fileID: 8300000, guid: 5bc02f264b5562c4e9c4e227189b37e2, type: 3}
+  - {fileID: 8300000, guid: d6e29b9c7accc664d801dfdb7f15770e, type: 3}
+  olumSesleri:
+  - {fileID: 8300000, guid: 25609c3f545087d4882e8db5e040d2c8, type: 3}
+  blokSesleri: []
+  hasarSesSeviyesi: 1
+  olumSesSeviyesi: 0.9
+  blokSesSeviyesi: 0.9
+  perdeVaryasyonu: 0.06
+  duyulmaMesafesi: 14
 --- !u!1 &8383473051625659389
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -217,6 +217,7 @@ public class PlayerController : MonoBehaviour
             {
                 anim.ResetTrigger("Attack1");
                 anim.SetTrigger("Attack2");
+                SavurmaSesiCal(1);
                 sonSaldiriHasari = yerdeMi ? (normalSaldiriHasari + ikinciKomboEkstraHasar) : havadaSaldiriHasari;
                 sonrakiSaldiriZamani = Time.time + komboBeklemeSuresi;
                 YakindakiDusmanlariUyar();
@@ -225,6 +226,7 @@ public class PlayerController : MonoBehaviour
             {
                 anim.ResetTrigger("Attack2");
                 anim.SetTrigger("Attack1");
+                SavurmaSesiCal(0);
                 sonSaldiriHasari = yerdeMi ? normalSaldiriHasari : havadaSaldiriHasari;
                 YakindakiDusmanlariUyar();
 
@@ -368,20 +370,36 @@ public class PlayerController : MonoBehaviour
 
         Collider2D[] vurulanDusmanlar = Physics2D.OverlapBoxAll(saldiriNoktasi.position, saldiriAlaniBoyutu, 0f, dusmanKatmani);
 
+        bool birseyVurdu = false;
+
         foreach (Collider2D col in vurulanDusmanlar)
         {
             Dusman dusman = col.GetComponent<Dusman>();
             if (dusman != null)
             {
                 dusman.HasarAl(sonSaldiriHasari, transform.position);
+                birseyVurdu = true;
             }
 
             BossKontrol boss = col.GetComponent<BossKontrol>();
             if (boss != null)
             {
                 boss.HasarAl(sonSaldiriHasari, transform.position);
+                birseyVurdu = true;
             }
         }
+
+        if (birseyVurdu)
+        {
+            PlayerSesleri degdirmeSesleri = GetComponent<PlayerSesleri>();
+            if (degdirmeSesleri != null) degdirmeSesleri.DegdirmeSesiCal();
+        }
+    }
+
+    void SavurmaSesiCal(int vurusNo)
+    {
+        PlayerSesleri savurmaSesleri = GetComponent<PlayerSesleri>();
+        if (savurmaSesleri != null) savurmaSesleri.SavurmaSesiCal(vurusNo);
     }
 
     public int GuncelSaldiriHasariniAl()
@@ -625,6 +643,8 @@ public class PlayerController : MonoBehaviour
             }
 
             StartCoroutine(YenidenDogmaSekansi());
+            PlayerSesleri olumSesleri = GetComponent<PlayerSesleri>();
+            if (olumSesleri != null) olumSesleri.OlumSesiCal();
         }
         else
         {
@@ -633,6 +653,9 @@ public class PlayerController : MonoBehaviour
                 anim.speed = 1f;
                 anim.SetTrigger("Hurt");
             }
+
+            PlayerSesleri hasarSesleri = GetComponent<PlayerSesleri>();
+            if (hasarSesleri != null) hasarSesleri.HasarSesiCal();
         }
     }
 

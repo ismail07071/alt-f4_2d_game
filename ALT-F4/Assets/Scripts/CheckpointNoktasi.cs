@@ -17,6 +17,11 @@ public class CheckpointNoktasi : MonoBehaviour
     public string bildirimMetni = "Checkpoint Kaydedildi";
     public Color aktifTabelaRengi = new Color(0.75f, 1f, 0.85f, 1f);
 
+    [Header("Ses")]
+    [Tooltip("Checkpoint'e ilk kez gelince calinir. Bos birakilirsa ses calmaz.")]
+    public AudioClip checkpointSesi;
+    [Range(0f, 1f)] public float checkpointSesSeviyesi = 0.5f;
+
     private static bool checkpointAktif = false;
     private static string kayitliSahneAdi = "";
     private static Vector3 kayitliDogusKonumu;
@@ -96,6 +101,21 @@ public class CheckpointNoktasi : MonoBehaviour
         {
             StartCoroutine(BildirimGoster());
         }
+
+        SesCal();
+    }
+
+    void SesCal()
+    {
+        if (checkpointSesi == null) return;
+
+        GameObject gecici = new GameObject("CheckpointSesi");
+        AudioSource kaynak = gecici.AddComponent<AudioSource>();
+        kaynak.spatialBlend = 0f;
+        kaynak.volume = checkpointSesSeviyesi;
+        kaynak.clip = checkpointSesi;
+        kaynak.Play();
+        Destroy(gecici, checkpointSesi.length + 0.1f);
     }
 
     // Ölüm anında çağrılır: Checkpoint varsa ve 1 hakkı duruyorsa hakkı harcayıp true döner

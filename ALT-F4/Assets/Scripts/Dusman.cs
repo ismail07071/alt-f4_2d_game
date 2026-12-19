@@ -483,6 +483,9 @@ public class Dusman : MonoBehaviour
 
             if (saldiriOndenGeliyor)
             {
+                DusmanSesleri blokSesleri = GetComponent<DusmanSesleri>();
+                if (blokSesleri != null) blokSesleri.BlokSesiCal();
+
                 if (sr != null)
                 {
                     StopAllCoroutines();
@@ -500,12 +503,17 @@ public class Dusman : MonoBehaviour
             StartCoroutine(RenkParlamasi(hasarRengi));
         }
 
+        DusmanSesleri sesler = GetComponent<DusmanSesleri>();
+
         if (mevcutCan <= 0)
         {
             mevcutCan = 0;
+            if (sesler != null) sesler.OlumSesiCal();
             Ol();
             return;
         }
+
+        if (sesler != null) sesler.HasarSesiCal();
 
         if (saldiriyorMu && saldiridaSersemlemez)
         {
