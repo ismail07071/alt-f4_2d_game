@@ -324,10 +324,8 @@ public class BossKontrol : MonoBehaviour
                     transform.position = new Vector2(hedefX, transform.position.y);
                     Physics2D.SyncTransforms();
                     YuzunuOyuncuyaDon(true);
-                    isinlandi = true;
-                    transform.position = adayKonum;
-                    YuzunuOyuncuyaDon();
                     if (sesler != null) sesler.BelirmeSesiCal();
+                    isinlandi = true;
                     break;
                 }
             }
