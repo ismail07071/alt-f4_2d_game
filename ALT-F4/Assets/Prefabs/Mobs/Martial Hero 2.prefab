@@ -403,24 +403,31 @@ MonoBehaviour:
   - {fileID: 8300000, guid: e2813cacf23b03647b8bfdd741894dca, type: 3}
   olumSesleri:
   - {fileID: 8300000, guid: 9dfedebb5c978c44bae8d620a2a37bec, type: 3}
+  - {fileID: 8300000, guid: 1796efc5b746a7a45bf6d6ada9148148, type: 3}
+  - {fileID: 8300000, guid: 9de94ed432ab4ac49a6216a6a514eaf8, type: 3}
   savurmaSesleri:
   - {fileID: 8300000, guid: 8f64be24d63233c4fb649064d7722bbd, type: 3}
   - {fileID: 8300000, guid: baf7cc3c3f67bf147b2575de21ea256f, type: 3}
   degdirmeSesleri:
-  - {fileID: 8300000, guid: 8ba0b3664155b4646a0b9a9a46f72d65, type: 3}
+  - {fileID: 8300000, guid: 1331bd6cace38bb4bab5b349e828b3d8, type: 3}
+  - {fileID: 8300000, guid: d8fdd4261d9663a4e9c58617bccf7d18, type: 3}
   eforSesleri:
   - {fileID: 8300000, guid: 5692926f873526f4097ff41aa6be995c, type: 3}
   - {fileID: 8300000, guid: 0d5a6c44f1483c74c933aaae86ede78c, type: 3}
   - {fileID: 8300000, guid: 95bd2bbd237a5df4bbd84a18d3f2e8a3, type: 3}
+  kanSesleri:
+  - {fileID: 8300000, guid: 66212e38cfc88d04b8ff2f2935fb3fe4, type: 3}
   merdivenSesleri:
   - {fileID: 8300000, guid: 661ef5d02c4c7da46b149c6c773f368e, type: 3}
   - {fileID: 8300000, guid: 6a232decbf1a7c543b2abc5372181bf0, type: 3}
   - {fileID: 8300000, guid: 0d8104c4b9f2fb347869c9ffbba26f0c, type: 3}
   - {fileID: 8300000, guid: 90f864f99c9cc88469a11362b1456fb3, type: 3}
   hasarSesSeviyesi: 0.9
-  olumSesSeviyesi: 1
+  olumSesSeviyesi: 0.9
   savurmaSesSeviyesi: 0.15
-  degdirmeSesSeviyesi: 0.2
+  degdirmeSesSeviyesi: 0.7
+  kanSesSeviyesi: 0.45
+  kanGecikmesi: 0.08
   eforSesSeviyesi: 0.8
   eforIhtimali: 0.6
   merdivenSesSeviyesi: 0.5

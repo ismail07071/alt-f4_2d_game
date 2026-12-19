@@ -14,13 +14,17 @@ public class PlayerSesleri : MonoBehaviour
     public AudioClip[] savurmaSesleri;
     public AudioClip[] degdirmeSesleri;
     public AudioClip[] eforSesleri;
+    public AudioClip[] kanSesleri;
     public AudioClip[] merdivenSesleri;
 
     [Header("Ses Ayarlari")]
     [Range(0f, 1f)] public float hasarSesSeviyesi = 0.9f;
     [Range(0f, 1f)] public float olumSesSeviyesi = 1f;
     [Range(0f, 1f)] public float savurmaSesSeviyesi = 0.15f;
-    [Range(0f, 1f)] public float degdirmeSesSeviyesi = 0.2f;
+    [Range(0f, 1f)] public float degdirmeSesSeviyesi = 0.7f;
+    [Tooltip("Et kesme sesinin ardindan hafifce gelen kan damlasi")]
+    [Range(0f, 1f)] public float kanSesSeviyesi = 0.45f;
+    public float kanGecikmesi = 0.08f;
     [Range(0f, 1f)] public float eforSesSeviyesi = 0.8f;
     [Tooltip("Her savurmada efor sesinin cikma ihtimali")]
     [Range(0f, 1f)] public float eforIhtimali = 0.6f;
@@ -51,6 +55,7 @@ public class PlayerSesleri : MonoBehaviour
     private int sonSavurma = -1;
     private int sonDegdirme = -1;
     private int sonEfor = -1;
+    private int sonKan = -1;
     private int sonMerdiven = -1;
     private float merdivenSayaci;
 
@@ -154,6 +159,17 @@ public class PlayerSesleri : MonoBehaviour
     public void DegdirmeSesiCal()
     {
         Cal(degdirmeSesleri, ref sonDegdirme, degdirmeSesSeviyesi);
+
+        if (kanSesleri != null && kanSesleri.Length > 0)
+        {
+            CancelInvoke(nameof(KanSesiCal));
+            Invoke(nameof(KanSesiCal), kanGecikmesi);
+        }
+    }
+
+    void KanSesiCal()
+    {
+        Cal(kanSesleri, ref sonKan, kanSesSeviyesi);
     }
 
     void Cal(AudioClip[] klipler, ref int sonIndex, float ses)

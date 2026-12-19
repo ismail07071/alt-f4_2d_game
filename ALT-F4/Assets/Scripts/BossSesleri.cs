@@ -14,16 +14,17 @@ public class BossSesleri : MonoBehaviour
 
     [Header("Ses Seviyeleri (dosyalarin kendi gurultusune gore dengelendi)")]
     [Range(0f, 1f)] public float yurumeSesSeviyesi = 1f;
-    [Range(0f, 1f)] public float saldiriSesSeviyesi = 0.5f;
-    [Range(0f, 1f)] public float hasarSesSeviyesi = 0.5f;
-    [Range(0f, 1f)] public float olumSesSeviyesi = 0.9f;
-    [Range(0f, 1f)] public float belirmeSesSeviyesi = 0.9f;
+    [Range(0f, 1f)] public float saldiriSesSeviyesi = 1f;
+    [Range(0f, 1f)] public float hasarSesSeviyesi = 1f;
+    [Range(0f, 1f)] public float olumSesSeviyesi = 1f;
+    [Range(0f, 1f)] public float belirmeSesSeviyesi = 1f;
     [Range(0f, 0.2f)] public float perdeVaryasyonu = 0.04f;
 
     [Header("Zamanlama ve Mesafe")]
     [Tooltip("Hasar sesi bu sureden sik calmaz (hizli vuruslarda ust uste binmesin)")]
     public float hasarSesiAraligi = 0.4f;
-    public float duyulmaMesafesi = 20f;
+    [Tooltip("Buyuk deger = uzaklikla az kisilir. Boss sesleri muzigin altinda kalmasin diye genis tutuldu.")]
+    public float duyulmaMesafesi = 40f;
 
     private Animator anim;
     private AudioSource yurumeKaynagi;

@@ -445,6 +445,7 @@ public class BossKontrol : MonoBehaviour
         {
             mevcutCan = 0;
             if (sesler != null) sesler.OlumSesiCal();
+            if (MuzikYoneticisi.Ornek != null) MuzikYoneticisi.Ornek.BossMuzigiBitir();
             Ol();
             return;
         }

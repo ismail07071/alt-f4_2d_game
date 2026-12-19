@@ -56,6 +56,8 @@ public class BossGirisSinematigi : MonoBehaviour
 
             BossSesleri bossSesleri = boss.GetComponent<BossSesleri>();
             if (bossSesleri != null) bossSesleri.BelirmeSesiCal();
+
+            if (MuzikYoneticisi.Ornek != null) MuzikYoneticisi.Ornek.BossMuzigiBaslat();
         }
 
         // Letterbox UI oluştur
